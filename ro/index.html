@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="ro" dir="ltr" id="ro" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, tabla albă online open source</title>
+    <link rel="canonical" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Mai multe persoane scriu în același timp pe aceeași tablă. Gratuit, open source și conceput ținând cont de dreptul european.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, tabla albă online open source">
+    <meta property="og:description" content="Mai multe persoane scriu în același timp pe aceeași tablă. Gratuit, open source și conceput ținând cont de dreptul european.">
+    <meta property="og:url" content="https://zukumi.app/ro/">
+    <meta property="og:locale" content="ro">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="O tablă de culoare petrol cu notițe adezive și cursoarele a trei persoane, lângă logo și textul în engleză: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../ro/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Capitole</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Capitole">
+        <ul>
+          <li><a href="#hidden">Scris ascuns</a></li>
+          <li><a href="#law">Dreptul UE</a></li>
+          <li><a href="#together">Împreună</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">Pe tablă</a></li>
+          <li><a href="#free">Gratuit</a></li>
+          <li><a href="#missing">Ce lipsește</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Limba">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Română</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro" aria-current="page">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Această pagină a fost tradusă automat și nu a citit-o încă niciun vorbitor nativ. Deocamdată, Zukumi în sine există doar în engleză și germană. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>O tablă albă online pentru echipe. <span>Gratuită și open source.</span> <span>Dumneavoastră decideți unde stau datele.</span></h1>
+          <p>Adunați idei, planificați și țineți workshopuri împreună, cu toată lumea pe aceeași tablă în același timp.</p>
+          <p>Punem accentul pe dreptul european, în primul rând pe protecția datelor și accesibilitate.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Vedeți pe GitHub</a>
+            <a class="button quiet" href="#start">Cum începeți</a>
+          </p>
+          <p class="small">Versiunea 0.1.0 este pentru testare. <a href="#missing">Ce lipsește</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Tablă demonstrativă de încercat" data-text="Textul notiței" data-move="Mutați notița, inclusiv cu tastele săgeată" data-moved="Notiță mutată" data-typed="Un radio din 1974|Blugi rupți în genunchi">
+          <div class="frame" aria-hidden="true"><span>Până sâmbătă</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Mutați notița, inclusiv cu tastele săgeată"></button><div class="text">Prăjitoare de pâine. Mereu prăjitoare.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Mutați notița, inclusiv cu tastele săgeată"></button><div class="text">O cutie muzicală care cântă prea lent</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Mutați notița, inclusiv cu tastele săgeată"></button><div class="text">Cine aduce unelte?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Mutați notița, inclusiv cu tastele săgeată"></button><div class="text">Cafea și prăjituri</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Mutați notița, inclusiv cu tastele săgeată"></button><div class="text">De găsit o a doua mașină de cusut</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Mutați notița, inclusiv cu tastele săgeată"></button><div class="text">Un radio din 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Notiță nouă</button>
+          <button type="button" class="pause" data-pause="Opriți-i pe ceilalți" data-go="Lăsați-i pe ceilalți să continue">Opriți-i pe ceilalți</button>
+          <button type="button" class="depth" aria-pressed="true">Notițe 3D</button>
+          <p>Încercați: trageți notițele și scrieți pe ele. Este o demonstrație, nimic nu iese din browser.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Mai întâi fiecare scrie separat.</span> <span>Apoi toată lumea vede tot.</span></h2>
+            <div>
+              <p>Ideile nu se mai iau după cine scrie primul sau vorbește cel mai tare. Într-o rundă ascunsă, ceilalți văd doar spatele notiței dumneavoastră până când toate notițele sunt dezvăluite deodată.</p>
+              <p>Dumneavoastră alegeți dacă apoi apar nume pe notițe. Într-o rundă anonimă, Zukumi nu stochează cine ce a scris.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Notița dvs." data-hidden="Notiță ascunsă" data-counts="0 notițe|1 notiță|2 notițe|3 notițe|4 notițe|5 notițe|6 notițe|7 notițe|8 notițe|9 notițe" data-shown="Toate cele 8 dezvăluite">
+            <div class="strip">
+              <p class="task">Ce ar trebui să facem altfel data viitoare?</p>
+              <p class="count">Toate cele 8 dezvăluite</p>
+              <button type="button" class="reveal" data-reveal="Dezvăluiți tot" data-again="Ascundeți din nou" hidden>Dezvăluiți tot</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Să începem cu cafeaua, nu cu șuruburile</div><p>Dvs.</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Două persoane la masa de cusut</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Mai multă lumină în spate</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Un colț liniștit</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Aduceți-vă cana de acasă</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Mai multe căni pentru cafea</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Un afiș mai mare pentru numere</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Să începem cu o oră mai târziu</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Nimeni nu vede cine unde scrie</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Cine se uită?</legend>
+                <label><input type="radio" name="view" value="own" checked>Dvs.</label>
+                <label><input type="radio" name="view" value="others">Ceilalți</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Opriți-i pe ceilalți" data-go="Lăsați-i pe ceilalți să continue" hidden>Opriți-i pe ceilalți</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Serverul nu trimite nimănui altcuiva textele ascunse înainte de dezvăluire. Cine administrează serverul le poate citi.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Ținem cont de dreptul european.</span> <span>Datele rămân la dumneavoastră.</span> <span>Nimeni nu are nevoie de mouse.</span></h2>
+            <div>
+              <p>Cerințele UE privind protecția datelor și accesibilitatea influențează ce construim și în ce ordine.</p>
+              <p>Încercați chiar aici: mai întâi tabla fără mouse, apoi drepturile de acces la o tablă.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Lăsați mouse-ul deoparte</h3>
+            <p>Zukumi arată aceeași tablă în două feluri: ca suprafață cu notițe și ca listă. O modificare făcută într-o parte apare imediat și în cealaltă. În ambele puteți scrie, muta și vota de la tastatură.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Tablă și listă de încercat de la tastatură" data-solved="„Luat cheia” este la „Gata”, pe tablă și în listă." data-note="Notiță, {color}: {text}. În „{frame}”, {n} din {count}." data-outside="Notiță, {color}: {text}. În afara cadrelor." data-selected="{note} Este selectată, o puteți muta cu tastele săgeată." data-released="{note} Nu mai este selectată." data-first="Nu este nimic selectat. Bara de spațiu selectează notița." data-moved="„{text}” se află acum în „{frame}”." data-writing="Scrieți în notiță. Tasta Escape încheie scrierea." data-added="Notiță adăugată, lângă „{text}”." data-empty="Notiță goală" data-move="Mutare în „{frame}”" data-straw="galben" data-sky="albastru" data-mint="verde" data-lilac="mov">
+            <div class="goal">
+              <p data-task="Mutați „Luat cheia” la „Gata”, fără mouse.">Mutați „Luat cheia” la „Gata”, fără mouse.</p>
+              <button type="button" class="begin" data-start="Start" data-again="Încă o dată" hidden>Start</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>De făcut</span></div>
+                <div class="lane done" data-frame="done"><span>Gata</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Împrumutat 40 de scaune</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Luat cheia</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Tipărit numerele</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Rezervat depoul</span></div>
+              </div>
+              <div class="outline">
+                <h4>Listă</h4>
+                <p id="list-open">De făcut</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Împrumutat 40 de scaune</li><li>Luat cheia</li><li>Tipărit numerele</li></ul>
+                <p id="list-done">Gata</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Rezervat depoul</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Text pentru cititoare de ecran</b><p>Apăsați „Start” sau tastele de mai jos.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>următorul</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Spațiu</button><span>selectare</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>mutare</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>scriere</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>notiță nouă</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Dumneavoastră decideți cine ce vede</h2>
+              <div>
+                <p>Fiecare tablă are propriile drepturi de acces. Alegeți ce poate face Jonas și uitați-vă la ecranul lui.</p>
+                <p>Istoricul tablei consemnează fiecare modificare a accesului. Nu consemnează cine cât a lucrat.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Acces pentru Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich nu are acces">Fără acces</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich poate vizualiza tabla">Poate vizualiza</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich poate comenta" checked>Poate comenta</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich poate edita tabla">Poate edita</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Ce vede Jonas</p>
+                <div class="window">
+                  <p class="shut">Nu mai aveți acces la această tablă.</p>
+                  <div class="open-board">
+                    <p class="title">Ziua reparațiilor</p>
+                    <div class="slip straw">Prăjitoare de pâine. Mereu prăjitoare.</div>
+                    <div class="slip sky">Cine aduce unelte?</div>
+                    <div class="slip mint">Cafea și prăjituri</div>
+                    <div class="slip white own">Un radio din 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Mai am o trusă de scule.</p>
+                    <p class="only">Puteți doar vizualiza această tablă.</p>
+                    <p class="write">Scrieți un comentariu</p>
+                    <ul class="toolbar"><li>Notiță</li><li>Text</li><li>Formă</li><li>Creion</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Istoricul tablei</p>
+                <ol data-by="Dvs., {time}"><li>Jonas Perlich poate comenta<span>Dvs.</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Ce ștergeți nu rămâne pentru totdeauna</h3>
+              <p>Trageți glisorul zilelor și vedeți ce dispare definitiv. Unele dintre aceste termene pot fi scurtate de administratori.</p>
+            </div>
+            <div class="keep" data-day="Ziua {n}" data-gone="nu mai există">
+              <div class="days" hidden>
+                <label for="days">Zile</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Jurnalul modificărilor</span><i aria-hidden="true"></i><b>7 zile</b></li>
+                <li class="d30" data-days="30"><span>Table în coșul de gunoi</span><i aria-hidden="true"></i><b>30 de zile</b></li>
+                <li class="d30" data-days="30"><span>Notițe și comentarii șterse</span><i aria-hidden="true"></i><b>30 de zile</b></li>
+                <li class="d30" data-days="30"><span>Versiuni fără nume</span><i aria-hidden="true"></i><b>30 de zile</b></li>
+                <li class="d30" data-days="30"><span>Linkuri expirate și persoanele invitate prin ele</span><i aria-hidden="true"></i><b>30 de zile</b></li>
+                <li class="d90" data-days="90"><span>Notificări</span><i aria-hidden="true"></i><b>90 de zile</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Ce face Zukumi pentru asta</h3>
+              <ul><li>Zukumi nu încarcă nimic de la alte firme și nu are trackere.</li><li>Cursoarele și prezența nu sunt stocate niciodată. Nimeni nu poate obține evaluări ale unor persoane anume, nici măcar administratorii.</li><li>Administratorii trebuie să indice un motiv înainte de a deschide o tablă a unei echipe din care nu fac parte. Accesul durează 60 de minute și apare în jurnalul de audit.</li><li>Textul are un contrast de cel puțin 4,5:1. Un test verifică fiecare pereche de culori.</li></ul>
+              <p><strong>Dreptul european este ținta noastră. Zukumi nu a fost certificat de nimeni.</strong> <a href="#missing">Ce lipsește</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Toată lumea scrie în același timp, chiar și în aceeași frază.</h2>
+            <div>
+              <p>Trei persoane lucrează chiar acum la această notiță. Faceți clic în text și scrieți și dumneavoastră: nimeni nu trebuie să aștepte și nicio literă nu se pierde.</p>
+              <p>Pe tablă vedeți cursorul fiecăruia, însoțit de nume. Puteți urmări pe cineva, puteți comenta și reacționa.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="O notiță pentru toată lumea">
+            <div class="same" data-label="Textul notiței, în care scriu și alții" data-start="Sâmbătă| reparăm ce aduceți|." data-parts=" de la 10 la 16| la vechiul depou de tramvaie| Prăjitoare, lămpi, chiar și cutii muzicale.">Sâmbătă de la 10 la 16 reparăm ce aduceți la vechiul depou de tramvaie. Prăjitoare, lămpi, chiar și cutii muzicale.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reacționați la notiță" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Apreciere</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Inimă</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Sărbătorire</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Opriți-i pe ceilalți" data-go="Lăsați-i pe ceilalți să continue">Opriți-i pe ceilalți</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Conexiunea cade.</span> <span>Dumneavoastră scrieți mai departe.</span></h2>
+            <div>
+              <p>O tablă deschisă funcționează și fără conexiune. Modificările așteaptă în browser și sunt trimise imediat ce conexiunea revine.</p>
+              <p>Întrerupeți conexiunea, modificați ceva pe ecranul dvs. și reconectați-vă.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Două ecrane cu aceleași notițe" data-saved="Salvat" data-off="Offline" data-counts="Offline, 0 obiecte încă nesalvate|Offline, 1 obiect încă nesalvat|Offline, 2 obiecte încă nesalvate|Offline, 3 obiecte încă nesalvate|Offline, 4 obiecte încă nesalvate|Offline, 5 obiecte încă nesalvate|Offline, 6 obiecte încă nesalvate|Offline, 7 obiecte încă nesalvate|Offline, 8 obiecte încă nesalvate|Offline, 9 obiecte încă nesalvate" data-back="Se reconectează" data-text="Textul notiței" data-new="Becuri pentru lămpi|Lapte|Pahare de hârtie">
+            <div class="device mine">
+              <p>Ecranul dvs.</p>
+              <p class="state" role="status">Salvat</p>
+              <ul><li class="straw">Cafea, două pachete</li><li class="mint">Prăjitură cu prune, trei tăvi</li><li class="sky">Aliaj de lipit</li></ul>
+              <button type="button" class="more" hidden>Notiță nouă</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Întrerupeți conexiunea" data-join="Reconectați-vă" hidden>Întrerupeți conexiunea</button>
+            </div>
+            <div class="device theirs">
+              <p>Ecranul lui Aylin</p>
+              <p class="state">Salvat</p>
+              <ul><li class="straw">Cafea, două pachete</li><li class="mint">Prăjitură cu prune, trei tăvi</li><li class="sky">Aliaj de lipit</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Dumneavoastră conduceți.</span> <span>Zukumi urmărește timpul și numără voturile.</span></h2>
+            <div>
+              <p>Pregătiți etapele unui workshop, apoi porniți-le pe rând: scris, votare, prezentare. Cronometrul și sarcina apar pe ecranul tuturor.</p>
+              <p>Până la final, fiecare își vede doar propriile voturi. Zukumi nu arată niciodată cine ce a votat.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="O votare de încercat" data-step="1" data-left="Voturi rămase: {n} din 3" data-done="Gata: {n} din 4" data-over="Votarea s-a încheiat." data-votes="0 voturi|1 vot|2 voturi|3 voturi|4 voturi|5 voturi|6 voturi|7 voturi|8 voturi|9 voturi" data-given="Vot acordat. Voturi rămase: {n} din 3." data-taken="Vot retras. Voturi rămase: {n} din 3." data-none="Nu mai aveți voturi." data-winner="Votarea s-a încheiat. Pe primul loc: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Sarcină</li><li>Votare</li><li>Clasament</li></ol>
+              <p class="question">Ce reparăm mai întâi?</p>
+              <div class="clock">
+                <p class="spoken">Timp rămas</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pauză" data-go="Reluare">Pauză</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Fiecare are trei voturi, cel mult unul pe notiță.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Cutia muzicală</span></li>
+                <li class="sky"><span>Aparatul de cafea</span></li>
+                <li class="mint"><span>Trei biciclete</span></li>
+                <li class="lilac"><span>Radioul din 1974</span></li>
+                <li class="salmon"><span>O pereche de blugi</span></li>
+                <li class="straw"><span>Ceasul bunicii</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Porniți votarea" data-end="Încheiați votarea" data-again="De la început" hidden>Porniți votarea</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Tot ce ține de un proiect încape pe o tablă</h2>
+            <div>
+              <p>Adunați, sortați, decideți și împărțiți sarcinile fără să schimbați instrumentul. Pe o tablă încap 20.000 de obiecte.</p>
+              <p>Aceasta este o tablă adevărată. Alegeți ce doriți să vedeți.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Tot ce ține de un proiect încape pe o tablă" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Notițe, o schemă logică, sarcini, un tabel și o hartă mentală pentru o zi a reparațiilor, una lângă alta.">Toată tabla</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Scrieți, comentați și încercuiți cu creionul ce merge împreună.">Notițe</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Conectorii rămân prinși când mutați o formă.">Schemă logică</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Cardurile au un termen și o persoană care se ocupă de ele. Jonas tocmai a ales un card.">Tablă Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Formele dintr-un cadru devin un plan al depoului. Lotte arată spre spațiul liber.">Planul sălii</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Rândurile și coloanele pot fi mutate, iar mai multe persoane scriu în celule.">Tabel</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tasta Tab adaugă un subiect, iar Enter adaugă unul alături.">Hartă mentală</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="O tablă în Zukumi numită Ziua reparațiilor: notițe adezive cu lucruri de reparat, o schemă logică, o tablă Kanban, planul sălii, un tabel și o hartă mentală. Alte trei persoane au cursoarele pe ea.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Ziua reparațiilor</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Sâmbătă, 16 ianuarie, 10–16, în vechiul depou de tramvaie</span></div>
+                <div class="part at-2 heading"><span class="f-18">Ce aduc oamenii</span></div>
+                <div class="part at-3 paper straw"><span class="f-22">Prăjitoare. Mereu prăjitoare.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-22">Lampa cu contact slăbit</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-22">O cutie muzicală prea lentă</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-24">Blugi rupți în genunchi</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-26">Un radio din 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-22">Biciclete, dar numai cu pană</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Ceasul bunicii. E mai înalt decât mine</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Cine știe să le repare?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Cum decurge</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Luați un număr</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Spuneți ce e stricat</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Se poate salva?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Reparăm împreună</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Testare</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Cutie cu piese de schimb</span></div>
+                <div class="part at-20 caption"><span class="f-11">da</span></div>
+                <div class="part at-21 caption"><span class="f-11">nu</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Până sâmbătă</span></div>
+                <div class="part at-23 column"><span class="f-11">De făcut</span></div>
+                <div class="part at-24 column"><span class="f-11">În lucru</span></div>
+                <div class="part at-25 column"><span class="f-11">Gata</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Împrumutat 40 de scaune de la școală</span><small>8 ian. 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Tipărit numerele</span><small>14 ian. 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Sortat cutia cu șuruburi</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Găsit o a doua mașină de cusut</span><small>12 ian. 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Luat cheia depoului</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Depou, parter</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Electrice</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Lemn</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Cusut</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Biciclete</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Cafea și prăjituri</span></div>
+                <div class="part at-39 box white"><span class="f-13">Ușă</span></div>
+                <div class="part at-40 heading"><span class="f-18">La tejghea</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Ce</span><span class="f-11">Cât</span><span class="f-11">Cine</span><span class="f-11">Supă</span><span class="f-11">2 oale</span><span class="f-11">Lotte</span><span class="f-11">Prăjitură cu prune</span><span class="f-11">3 tăvi</span><span class="f-11">Jonas</span><span class="f-11">Cafea</span><span class="f-11">până se termină</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Grădini</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Din gură în gură</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Anunțăm</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Afișe</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Ziarul local</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Scări de bloc</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">La brutărie</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Ziua reparațiilor</b><small>Personal</small></span><small>Salvat</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Dvs.</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Partajare</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Selectare</span></span><span class="tool"><i></i><span class="f-12">Notiță</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Text</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Formă</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Conector</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Creion</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Comentariu</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Mai multe</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66 %</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Notițe, o schemă logică, sarcini, un tabel și o hartă mentală pentru o zi a reparațiilor, una lângă alta.</p><p class="small">Exemplu de tablă: „Ziua reparațiilor”</p></figcaption>
+          </figure>
+          <h3 class="more-title">Ce mai conține Zukumi</h3>
+          <dl class="also">
+            <div><dt>Versiuni</dt><dd>Reveniți la o stare anterioară a tablei.</dd></div>
+            <div><dt>Căutare</dt><dd>Găsiți un text pe tablă sau în toate tablele dvs.</dd></div>
+            <div><dt>Export</dt><dd>Luați-vă munca cu dvs. ca PDF, PNG, SVG, CSV sau fișier de tablă.</dd></div>
+            <div><dt>Șabloane</dt><dd>Porniți de la o tablă gata făcută sau salvați-o pe a dvs. ca șablon.</dd></div>
+            <div><dt>Prezentare</dt><dd>Fiecare cadru devine un diapozitiv, iar ceilalți vă urmăresc.</dd></div>
+            <div><dt>Invitați</dt><dd>Invitați persoane printr-un link pe care îl puteți revoca.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Nu costă nimic.</span> <span>Vă păstrați independența.</span></h2>
+          <div>
+            <p>Zukumi este open source, sub licența Apache-2.0. Îl puteți folosi, modifica și distribui mai departe, inclusiv în scopuri comerciale.</p>
+            <p>Administrați Zukumi chiar dumneavoastră. Niciun furnizor nu îl poate opri, nu poate mări prețul și nu vă poate vedea tablele.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Ce lipsește</h2>
+            <div>
+              <p><strong>Nu rulați încă Zukumi într-o rețea sau cu date reale.</strong></p>
+              <ul>
+                <li>Deocamdată, Zukumi rulează doar pe calculatorul dumneavoastră, nu și pe un server pentru alte persoane.</li>
+                <li>Nu există o autentificare reală, alegeți o persoană inventată.</li>
+                <li>Conturile pot fi blocate, dar nu șterse.</li>
+                <li>Securitatea a fost verificată de agenți AI, încă nu și de un specialist uman.</li>
+                <li>Nimeni nu a încercat Zukumi manual în Safari, cu un cititor de ecran real sau pe o tabletă.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Toate problemele cunoscute (în engleză)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Începeți și contribuiți</h2>
+          <div>
+            <p>Aveți nevoie de Git și de Docker cu Docker Compose. Apoi trei comenzi sunt de ajuns.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Cele trei comenzi pe GitHub (în engleză)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Raportați o problemă sau propuneți ceva</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Configurați proiectul și modificați codul</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Raportați confidențial o vulnerabilitate</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi este disponibil sub licența <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Fontul este Figtree, publicat sub <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Zu înseamnă în japoneză desen, iar kumi înseamnă grup. Din cele două am făcut Zukumi.</p>
+          <p>Textele și imaginile de pe acest site au fost create cu AI, la fel și traducerea.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Mențiuni legale (engleză)</a></li>
+          <li><a href="../privacy/" hreflang="en">Confidențialitate (engleză)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

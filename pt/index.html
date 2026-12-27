@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pt" dir="ltr" id="pt" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, o quadro branco online de código aberto</title>
+    <link rel="canonical" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Várias pessoas escrevem ao mesmo tempo no mesmo quadro. Gratuito, de código aberto e a pensar no direito europeu.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, o quadro branco online de código aberto">
+    <meta property="og:description" content="Várias pessoas escrevem ao mesmo tempo no mesmo quadro. Gratuito, de código aberto e a pensar no direito europeu.">
+    <meta property="og:url" content="https://zukumi.app/pt/">
+    <meta property="og:locale" content="pt">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Um quadro azul-petróleo com notas autocolantes e os cursores de três pessoas, ao lado do logótipo e das palavras em inglês: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../pt/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Capítulos</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Capítulos">
+        <ul>
+          <li><a href="#hidden">Escrita oculta</a></li>
+          <li><a href="#law">Direito da UE</a></li>
+          <li><a href="#together">Em conjunto</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">No quadro</a></li>
+          <li><a href="#free">Grátis</a></li>
+          <li><a href="#missing">O que falta</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Idioma">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Português</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt" aria-current="page">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Esta página foi traduzida por uma máquina e ainda não foi lida por nenhum falante nativo. Por enquanto, o próprio Zukumi só está disponível em inglês e alemão. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Um quadro branco online para equipas. <span>Gratuito e de código aberto.</span> <span>Escolha onde ficam os seus dados.</span></h1>
+          <p>Reúna ideias, planeie e realize workshops em conjunto, com todos no mesmo quadro ao mesmo tempo.</p>
+          <p>O nosso foco é o direito europeu, a começar pela proteção de dados e pela acessibilidade.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Ver no GitHub</a>
+            <a class="button quiet" href="#start">Como começar</a>
+          </p>
+          <p class="small">A versão 0.1.0 serve para experimentar. <a href="#missing">O que falta</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Quadro de demonstração para experimentar" data-text="Texto da nota" data-move="Mover a nota, também com as teclas de seta" data-moved="Nota movida" data-typed="Um rádio de 1974|Calças de ganga rotas no joelho">
+          <div class="frame" aria-hidden="true"><span>Antes de sábado</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Mover a nota, também com as teclas de seta"></button><div class="text">Torradeiras. Sempre torradeiras.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Mover a nota, também com as teclas de seta"></button><div class="text">Uma caixa de música que toca demasiado devagar</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Mover a nota, também com as teclas de seta"></button><div class="text">Quem traz ferramentas?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Mover a nota, também com as teclas de seta"></button><div class="text">Café e bolo</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Mover a nota, também com as teclas de seta"></button><div class="text">Procurar outra máquina de costura</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Mover a nota, também com as teclas de seta"></button><div class="text">Um rádio de 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Nova nota</button>
+          <button type="button" class="pause" data-pause="Pausar os outros" data-go="Deixar os outros continuar">Pausar os outros</button>
+          <button type="button" class="depth" aria-pressed="true">Notas 3D</button>
+          <p>Experimente: arraste as notas e escreva nelas. Isto é uma demonstração, nada sai do seu navegador.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Primeiro, cada um escreve sozinho.</span> <span>Depois, todos veem tudo.</span></h2>
+            <div>
+              <p>Assim, ninguém vai atrás de quem escreve primeiro ou fala mais alto. Numa ronda oculta, os outros só veem o verso da sua nota até todas serem reveladas ao mesmo tempo.</p>
+              <p>Decida se depois aparecem nomes nas notas. Numa ronda anónima, o Zukumi não guarda quem escreveu o quê.</p>
+            </div>
+          </div>
+          <div class="round" data-own="A sua nota" data-hidden="Nota oculta" data-counts="0 notas|1 nota|2 notas|3 notas|4 notas|5 notas|6 notas|7 notas|8 notas|9 notas" data-shown="Todas as 8 reveladas">
+            <div class="strip">
+              <p class="task">O que devemos fazer de diferente da próxima vez?</p>
+              <p class="count">Todas as 8 reveladas</p>
+              <button type="button" class="reveal" data-reveal="Revelar tudo" data-again="Voltar a ocultar" hidden>Revelar tudo</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Começar pelo café, não pelos parafusos</div><p>Você</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Duas pessoas na mesa de costura</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Mais luz ao fundo</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Um canto sossegado</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Trazer a própria caneca</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Mais canecas para o café</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Um cartaz maior para as senhas</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Começar uma hora mais tarde</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Ninguém vê quem escreve onde</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Quem está a ver?</legend>
+                <label><input type="radio" name="view" value="own" checked>Você</label>
+                <label><input type="radio" name="view" value="others">Os outros</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Pausar os outros" data-go="Deixar os outros continuar" hidden>Pausar os outros</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">O servidor não envia os textos ocultos a mais ninguém antes de serem revelados. Quem gere o servidor consegue lê-los.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>A pensar no direito europeu.</span> <span>Os seus dados ficam consigo.</span> <span>Ninguém precisa de rato.</span></h2>
+            <div>
+              <p>O que a UE exige em matéria de proteção de dados e acessibilidade influencia o que construímos e por que ordem.</p>
+              <p>Experimente já aqui: primeiro o quadro sem rato, depois as permissões de um quadro.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Ponha o rato de lado</h3>
+            <p>O Zukumi mostra o mesmo quadro de duas formas: como superfície com notas e como lista. O que mudar num lado muda logo no outro. Em ambos, pode escrever, mover e votar com o teclado.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Quadro e lista para experimentar com o teclado" data-solved="«Ir buscar a chave» está feito, no quadro e na lista." data-note="Nota, {color}: {text}. Em «{frame}», {n} de {count}." data-outside="Nota, {color}: {text}. Fora das molduras." data-selected="{note} Selecionada, as teclas de seta movem-na." data-released="{note} Já não está selecionada." data-first="Não há nada selecionado. A barra de espaço seleciona a nota." data-moved="«{text}» está agora em «{frame}»." data-writing="Está a escrever na nota. A tecla Escape termina a escrita." data-added="Nota adicionada, ao lado de «{text}»." data-empty="Nota vazia" data-move="Mover para «{frame}»" data-straw="amarela" data-sky="azul" data-mint="verde" data-lilac="roxa">
+            <div class="goal">
+              <p data-task="Leve «Ir buscar a chave» para «Concluído», sem rato.">Leve «Ir buscar a chave» para «Concluído», sem rato.</p>
+              <button type="button" class="begin" data-start="Começar" data-again="Outra vez" hidden>Começar</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>A fazer</span></div>
+                <div class="lane done" data-frame="done"><span>Concluído</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Pedir 40 cadeiras à escola</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Ir buscar a chave</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Imprimir as senhas</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Reservar o depósito</span></div>
+              </div>
+              <div class="outline">
+                <h4>Lista</h4>
+                <p id="list-open">A fazer</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Pedir 40 cadeiras à escola</li><li>Ir buscar a chave</li><li>Imprimir as senhas</li></ul>
+                <p id="list-done">Concluído</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Reservar o depósito</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Texto para leitores de ecrã</b><p>Prima «Começar» ou use as teclas abaixo.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>seguinte</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Espaço</button><span>selecionar</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>mover</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>escrever</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>nova nota</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Escolha quem vê o quê</h2>
+              <div>
+                <p>Cada quadro tem as suas próprias permissões. Escolha o que Jonas pode fazer e veja o ecrã dele.</p>
+                <p>O histórico do quadro regista todas as alterações de acesso. Não regista quanto trabalhou cada pessoa.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Acesso de Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich não tem acesso">Sem acesso</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich pode ver o quadro">Pode ver</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich pode comentar" checked>Pode comentar</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich pode editar o quadro">Pode editar</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">O que Jonas vê</p>
+                <div class="window">
+                  <p class="shut">Já não tem acesso a este quadro.</p>
+                  <div class="open-board">
+                    <p class="title">Dia das reparações</p>
+                    <div class="slip straw">Torradeiras. Sempre torradeiras.</div>
+                    <div class="slip sky">Quem traz ferramentas?</div>
+                    <div class="slip mint">Café e bolo</div>
+                    <div class="slip white own">Um rádio de 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Ainda tenho outra caixa de ferramentas.</p>
+                    <p class="only">Só pode ver este quadro.</p>
+                    <p class="write">Escrever um comentário</p>
+                    <ul class="toolbar"><li>Nota</li><li>Texto</li><li>Forma</li><li>Caneta</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Histórico do quadro</p>
+                <ol data-by="Você, {time}"><li>Jonas Perlich pode comentar<span>Você</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>O que elimina não fica guardado para sempre</h3>
+              <p>Arraste os dias e veja o que desaparece de vez. Os administradores podem encurtar alguns destes prazos.</p>
+            </div>
+            <div class="keep" data-day="Dia {n}" data-gone="já não há">
+              <div class="days" hidden>
+                <label for="days">Dias</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Registo das alterações</span><i aria-hidden="true"></i><b>7 dias</b></li>
+                <li class="d30" data-days="30"><span>Quadros no lixo</span><i aria-hidden="true"></i><b>30 dias</b></li>
+                <li class="d30" data-days="30"><span>Notas e comentários eliminados</span><i aria-hidden="true"></i><b>30 dias</b></li>
+                <li class="d30" data-days="30"><span>Versões sem nome</span><i aria-hidden="true"></i><b>30 dias</b></li>
+                <li class="d30" data-days="30"><span>Links expirados e respetivos convidados</span><i aria-hidden="true"></i><b>30 dias</b></li>
+                <li class="d90" data-days="90"><span>Notificações</span><i aria-hidden="true"></i><b>90 dias</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>O que o Zukumi faz por isso</h3>
+              <ul><li>O Zukumi não carrega nada de outras empresas e não tem rastreadores.</li><li>Os cursores e a presença nunca são guardados. O Zukumi não permite avaliar pessoas individualmente, nem sequer aos administradores.</li><li>Os administradores têm de indicar um motivo antes de abrirem um quadro de uma equipa a que não pertencem. O acesso dura 60 minutos e fica no registo de auditoria.</li><li>O texto tem um contraste de, pelo menos, 4,5:1. Um teste verifica cada par de cores.</li></ul>
+              <p><strong>O direito europeu é o nosso objetivo. Ninguém certificou o Zukumi.</strong> <a href="#missing">O que falta</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Todos escrevem ao mesmo tempo, até na mesma frase.</h2>
+            <div>
+              <p>Há três pessoas a trabalhar nesta nota neste momento. Clique no texto e escreva também: ninguém precisa de esperar e nenhuma letra se perde.</p>
+              <p>No quadro, vê o cursor de cada pessoa com o respetivo nome. Pode seguir alguém, comentar e reagir.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Uma nota para todos">
+            <div class="same" data-label="Texto da nota, há outras pessoas a escrever nela" data-start="No sábado| reparamos o que trouxer|." data-parts=", das 10h às 16h,| ao antigo depósito de elétricos| Torradeiras, candeeiros, até caixas de música.">No sábado, das 10h às 16h, reparamos o que trouxer ao antigo depósito de elétricos. Torradeiras, candeeiros, até caixas de música.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagir à nota" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Polegar para cima</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Coração</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Celebrar</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ideia</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pausar os outros" data-go="Deixar os outros continuar">Pausar os outros</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>A ligação cai.</span> <span>Pode continuar a escrever.</span></h2>
+            <div>
+              <p>Um quadro aberto continua a funcionar sem ligação. As suas alterações aguardam no navegador e são enviadas assim que a ligação voltar.</p>
+              <p>Corte a ligação, mude alguma coisa no seu lado e volte a ligar.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Dois ecrãs com as mesmas notas" data-saved="Guardado" data-off="Offline" data-counts="Offline, 0 objetos por guardar|Offline, 1 objeto por guardar|Offline, 2 objetos por guardar|Offline, 3 objetos por guardar|Offline, 4 objetos por guardar|Offline, 5 objetos por guardar|Offline, 6 objetos por guardar|Offline, 7 objetos por guardar|Offline, 8 objetos por guardar|Offline, 9 objetos por guardar" data-back="A restabelecer a ligação" data-text="Texto da nota" data-new="Lâmpadas para os candeeiros|Leite|Copos de papel">
+            <div class="device mine">
+              <p>O seu ecrã</p>
+              <p class="state" role="status">Guardado</p>
+              <ul><li class="straw">Café, dois pacotes</li><li class="mint">Bolo de ameixa, três tabuleiros</li><li class="sky">Solda</li></ul>
+              <button type="button" class="more" hidden>Nova nota</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Cortar a ligação" data-join="Voltar a ligar" hidden>Cortar a ligação</button>
+            </div>
+            <div class="device theirs">
+              <p>Ecrã de Aylin</p>
+              <p class="state">Guardado</p>
+              <ul><li class="straw">Café, dois pacotes</li><li class="mint">Bolo de ameixa, três tabuleiros</li><li class="sky">Solda</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Conduza o workshop.</span> <span>O Zukumi controla o tempo e conta os votos.</span></h2>
+            <div>
+              <p>Prepare as etapas de um workshop e inicie-as uma a uma: escrever, votar, apresentar. O temporizador e as instruções aparecem no ecrã de todos.</p>
+              <p>Até ao fim, cada pessoa vê apenas os seus próprios votos. O Zukumi nunca mostra quem votou em quê.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Uma votação para experimentar" data-step="1" data-left="Votos restantes: {n} de 3" data-done="Terminaram: {n} de 4" data-over="A votação terminou." data-votes="0 votos|1 voto|2 votos|3 votos|4 votos|5 votos|6 votos|7 votos|8 votos|9 votos" data-given="Voto registado, votos restantes: {n} de 3." data-taken="Voto retirado, votos restantes: {n} de 3." data-none="Já não tem votos." data-winner="A votação terminou. Em primeiro lugar: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Instruções</li><li>Votação</li><li>Classificação</li></ol>
+              <p class="question">O que reparamos primeiro?</p>
+              <div class="clock">
+                <p class="spoken">Tempo restante</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pausar" data-go="Retomar">Pausar</button>
+                <button type="button" class="longer">+1 minuto</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Cada pessoa tem três votos, no máximo um por nota.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>A caixa de música</span></li>
+                <li class="sky"><span>A máquina de café</span></li>
+                <li class="mint"><span>Três bicicletas</span></li>
+                <li class="lilac"><span>O rádio de 1974</span></li>
+                <li class="salmon"><span>Umas calças de ganga</span></li>
+                <li class="straw"><span>O relógio da avó</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Iniciar votação" data-end="Terminar votação" data-again="Recomeçar" hidden>Iniciar votação</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Um projeto inteiro cabe num quadro</h2>
+            <div>
+              <p>Recolha, organize, decida e distribua as tarefas sem mudar de ferramenta. Num quadro cabem 20 000 objetos.</p>
+              <p>Este é um quadro verdadeiro. Escolha o que quer ver.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Um projeto inteiro cabe num quadro" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Notas, um fluxograma, tarefas, uma tabela e um mapa mental para um dia de reparações, lado a lado.">Quadro inteiro</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Escreva, comente e rodeie com a caneta o que está relacionado.">Notas</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Os conectores continuam ligados quando move uma forma.">Fluxograma</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Os cartões têm um prazo e uma pessoa responsável. Jonas acabou de escolher um cartão.">Quadro Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Formas numa moldura tornam-se uma planta do depósito. Lotte está a apontar para o espaço livre.">Planta da sala</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="As linhas e colunas podem ser movidas e várias pessoas escrevem nas células.">Tabela</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tab adiciona um subtópico, Enter adiciona um tópico ao lado.">Mapa mental</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Um quadro no Zukumi chamado Dia das reparações: notas autocolantes com coisas para reparar, um fluxograma, um quadro Kanban, uma planta da sala, uma tabela e um mapa mental. Veem-se também os cursores de outras três pessoas.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Dia das reparações</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Sábado, 16 de janeiro, das 10h às 16h, no antigo depósito de elétricos</span></div>
+                <div class="part at-2 heading"><span class="f-18">O que as pessoas vão trazer</span></div>
+                <div class="part at-3 paper straw"><span class="f-18">Torradeiras. Sempre torradeiras.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-18">O candeeiro com mau contacto</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-15">Uma caixa de música que toca demasiado devagar</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-18">Calças de ganga rotas no joelho</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">Um rádio de 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-20">Bicicletas, mas só com furos</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">O relógio da avó. É mais alto do que eu</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Quem sabe arranjar isto?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Como funciona</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Tirar senha</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Dizer o que está avariado</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Tem arranjo?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Reparar em conjunto</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Testar</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Caixa de peças sobresselentes</span></div>
+                <div class="part at-20 caption"><span class="f-11">sim</span></div>
+                <div class="part at-21 caption"><span class="f-11">não</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Antes de sábado</span></div>
+                <div class="part at-23 column"><span class="f-11">A fazer</span></div>
+                <div class="part at-24 column"><span class="f-11">Em curso</span></div>
+                <div class="part at-25 column"><span class="f-11">Concluído</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Pedir 40 cadeiras à escola</span><small>8 de jan. de 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Imprimir as senhas</span><small>14 de jan. de 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Separar a caixa de parafusos</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Procurar outra máquina de costura</span><small>12 de jan. de 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Ir buscar a chave do depósito</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Depósito, rés do chão</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Eletricidade</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Madeira</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Costura</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Bicicletas</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Café e bolo</span></div>
+                <div class="part at-39 box white"><span class="f-13">Porta</span></div>
+                <div class="part at-40 heading"><span class="f-18">Ao balcão</span></div>
+                <div class="part at-41 table-part"><span class="f-11">O quê</span><span class="f-11">Quanto</span><span class="f-11">Quem</span><span class="f-11">Sopa</span><span class="f-11">2 panelas</span><span class="f-11">Lotte</span><span class="f-11">Bolo de ameixa</span><span class="f-11">3 tabuleiros</span><span class="f-11">Jonas</span><span class="f-11">Café</span><span class="f-11">até acabar</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Hortas</span></div>
+                <div class="part at-43 topic brick"><span class="f-10">Passa-palavra</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Divulgar</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Cartazes</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Jornal local</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Prédios</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Padaria</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Dia das reparações</b><small>Pessoal</small></span><small>Guardado</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Você</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Partilhar</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Selecionar</span></span><span class="tool"><i></i><span class="f-12">Nota</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Texto</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Forma</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Conector</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Caneta</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Comentário</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Mais</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Notas, um fluxograma, tarefas, uma tabela e um mapa mental para um dia de reparações, lado a lado.</p><p class="small">Quadro de exemplo «Dia das reparações»</p></figcaption>
+          </figure>
+          <h3 class="more-title">Também incluído</h3>
+          <dl class="also">
+            <div><dt>Versões</dt><dd>Volte a um estado anterior do quadro.</dd></div>
+            <div><dt>Pesquisa</dt><dd>Encontre um texto no quadro ou em todos os seus quadros.</dd></div>
+            <div><dt>Exportação</dt><dd>Leve o seu trabalho em PDF, PNG, SVG, CSV ou num ficheiro de quadro.</dd></div>
+            <div><dt>Modelos</dt><dd>Comece com um quadro pronto ou guarde o seu como modelo.</dd></div>
+            <div><dt>Apresentação</dt><dd>Cada moldura torna-se um diapositivo e os outros acompanham.</dd></div>
+            <div><dt>Convidados</dt><dd>Convide pessoas através de um link que pode revogar.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Não custa nada.</span> <span>A sua independência mantém-se.</span></h2>
+          <div>
+            <p>O Zukumi é de código aberto sob a licença Apache-2.0. Pode usá-lo, alterá-lo e distribuí-lo, também para fins comerciais.</p>
+            <p>A gestão do Zukumi está nas suas mãos. Nenhum fornecedor pode desligá-lo, aumentar o preço ou ver os seus quadros.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>O que falta</h2>
+            <div>
+              <p><strong>Por enquanto, não utilize o Zukumi numa rede nem com dados reais.</strong></p>
+              <ul>
+                <li>O Zukumi só funciona no seu próprio computador, ainda não num servidor para outras pessoas.</li>
+                <li>Não há um verdadeiro início de sessão, escolhe-se uma pessoa fictícia.</li>
+                <li>As contas podem ser bloqueadas, mas não eliminadas.</li>
+                <li>A segurança foi verificada por agentes de IA, mas ainda não por um especialista humano.</li>
+                <li>Ainda ninguém experimentou o Zukumi manualmente no Safari, com um leitor de ecrã real ou num tablet.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Todos os problemas conhecidos (em inglês)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Começar e participar</h2>
+          <div>
+            <p>Precisa do Git e do Docker com o Docker Compose. Depois, bastam três comandos.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Os três comandos no GitHub (em inglês)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Comunicar um problema ou sugerir algo</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Configurar o projeto e alterar o código</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Comunicar uma vulnerabilidade em privado</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>O Zukumi é disponibilizado sob a licença <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>O tipo de letra é o Figtree, sob a <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Em japonês, zu significa desenho e kumi significa grupo. Dos dois fizemos Zukumi.</p>
+          <p>Os textos e as imagens deste site foram criados com IA, tal como a tradução.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Aviso legal (inglês)</a></li>
+          <li><a href="../privacy/" hreflang="en">Privacidade (inglês)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -136,7 +136,9 @@ function add(place) {
   play.append(paper);
   taken.add(paper);
   enable(paper);
-  put(paper, place ?? { x: 46 + ((made * 7) % 28), y: 30 + ((made * 9) % 30) });
+  const beside = 46 + ((made * 7) % 28);
+  const x = document.dir === 'rtl' ? 100 - beside - (paper.offsetWidth / play.clientWidth) * 100 : beside;
+  put(paper, place ?? { x, y: 30 + ((made * 9) % 30) });
   made += 1;
   paper.querySelector('.text').focus({ preventScroll: true });
 }

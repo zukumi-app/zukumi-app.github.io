@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="hu" dir="ltr" id="hu" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, a nyílt forráskódú online tábla</title>
+    <link rel="canonical" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Többen írnak egyszerre ugyanarra a táblára. Ingyenes, nyílt forráskódú, és szem előtt tartja az európai jogot.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, a nyílt forráskódú online tábla">
+    <meta property="og:description" content="Többen írnak egyszerre ugyanarra a táblára. Ingyenes, nyílt forráskódú, és szem előtt tartja az európai jogot.">
+    <meta property="og:url" content="https://zukumi.app/hu/">
+    <meta property="og:locale" content="hu">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Petrolkék tábla cetlikkel és három ember kurzorával, mellette a logó és az angol szöveg: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../hu/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Fejezetek</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Fejezetek">
+        <ul>
+          <li><a href="#hidden">Rejtett írás</a></li>
+          <li><a href="#law">Uniós jog</a></li>
+          <li><a href="#together">Közösen</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">A táblán</a></li>
+          <li><a href="#free">Ingyenes</a></li>
+          <li><a href="#missing">Ami még hiányzik</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Nyelv">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Magyar</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu" aria-current="page">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Ezt az oldalt gép fordította, és magyar anyanyelvű még nem olvasta. Maga a Zukumi egyelőre csak angolul és németül érhető el. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Online tábla csapatoknak. <span>Ingyenes és nyílt forráskódú.</span> <span>Ön dönti el, hol tárolja az adatait.</span></h1>
+          <p>Gyűjtsenek ötleteket, tervezzenek és tartsanak workshopokat együtt, mindenki egyszerre, ugyanazon a táblán.</p>
+          <p>A középpontban az európai jog áll, elsőként az adatvédelem és az akadálymentesség.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Megtekintés a GitHubon</a>
+            <a class="button quiet" href="#start">Így indíthatja el</a>
+          </p>
+          <p class="small">Kipróbálásra szánt verzió: 0.1.0. <a href="#missing">Ami még hiányzik</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Kipróbálható demótábla" data-text="A cetli szövege" data-move="Cetli áthelyezése, a nyílbillentyűkkel is" data-moved="Cetli áthelyezve" data-typed="Egy 1974-es rádió|Térdnél szakadt farmer">
+          <div class="frame" aria-hidden="true"><span>Szombatig</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Cetli áthelyezése, a nyílbillentyűkkel is"></button><div class="text">Kenyérpirító. Mindig kenyérpirító.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Cetli áthelyezése, a nyílbillentyűkkel is"></button><div class="text">Egy zenedoboz, ami túl lassan játszik</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Cetli áthelyezése, a nyílbillentyűkkel is"></button><div class="text">Ki hoz szerszámot?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Cetli áthelyezése, a nyílbillentyűkkel is"></button><div class="text">Kávé és sütemény</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Cetli áthelyezése, a nyílbillentyűkkel is"></button><div class="text">Második varrógép beszerzése</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Cetli áthelyezése, a nyílbillentyűkkel is"></button><div class="text">Egy 1974-es rádió</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Új cetli</button>
+          <button type="button" class="pause" data-pause="A többiek megállítása" data-go="A többiek folytathatják">A többiek megállítása</button>
+          <button type="button" class="depth" aria-pressed="true">3D-s cetlik</button>
+          <p>Próbálja ki: húzza arrébb a cetliket, és írjon rájuk. Ez egy demó, semmi sem hagyja el a böngészőjét.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Először mindenki magában ír.</span> <span>Aztán mindenki mindent lát.</span></h2>
+            <div>
+              <p>Az ötletek így nem ahhoz igazodnak, aki elsőként ír vagy a leghangosabban beszél. Rejtett körben a többiek az Ön cetlijének csak a hátoldalát látják, amíg az összes cetlit egyszerre fel nem fedik.</p>
+              <p>Ön dönti el, hogy utána szerepeljenek-e nevek a cetliken. Névtelen körben a Zukumi nem tárolja, ki mit írt.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Az Ön cetlije" data-hidden="Rejtett cetli" data-counts="0 cetli|1 cetli|2 cetli|3 cetli|4 cetli|5 cetli|6 cetli|7 cetli|8 cetli|9 cetli" data-shown="Mind a 8 felfedve">
+            <div class="strip">
+              <p class="task">Mit csináljunk legközelebb másképp?</p>
+              <p class="count">Mind a 8 felfedve</p>
+              <button type="button" class="reveal" data-reveal="Összes felfedése" data-again="Elrejtés újra" hidden>Összes felfedése</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">A kávéval kezdjünk, ne a csavarokkal</div><p>Ön</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Ketten a varróasztalnál</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Több fény hátul</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Egy csendes sarok</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Hozzunk saját bögrét</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Több bögre a kávéhoz</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Nagyobb felirat a sorszámokhoz</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Kezdjünk egy órával később</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Senki sem látja, ki hová ír</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Ki nézi?</legend>
+                <label><input type="radio" name="view" value="own" checked>Ön</label>
+                <label><input type="radio" name="view" value="others">A többiek</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="A többiek megállítása" data-go="A többiek folytathatják" hidden>A többiek megállítása</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">A felfedés előtt a szerver senki másnak nem küldi el a rejtett szövegeket. Aki a szervert üzemelteti, el tudja olvasni őket.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Szem előtt tartjuk az európai jogot.</span> <span>Az adatai Önnél maradnak.</span> <span>Egérre senkinek sincs szüksége.</span></h2>
+            <div>
+              <p>Az, amit az EU az adatvédelem és az akadálymentesség terén megkövetel, befolyásolja, hogy mit és milyen sorrendben fejlesztünk.</p>
+              <p>Próbálja ki itt helyben: először a táblát egér nélkül, aztán a táblához tartozó jogosultságokat.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Tegye félre az egeret</h3>
+            <p>A Zukumi kétféleképpen mutatja ugyanazt a táblát: cetlikkel teli felületként és listaként. Ami az egyik oldalon változik, azonnal megváltozik a másikon is. Mindkettőn írhat, cetliket helyezhet át és szavazhat a billentyűzettel.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Billentyűzettel kipróbálható tábla és lista" data-solved="A „Kulcs átvétele” kész, a táblán és a listában is." data-note="Cetli, {color}: {text}. Keret: „{frame}”, {n}. hely, összesen {count}." data-outside="Cetli, {color}: {text}. Kereten kívül." data-selected="{note} Kijelölve, a nyílbillentyűkkel áthelyezhető." data-released="{note} Már nincs kijelölve." data-first="Nincs semmi kijelölve. A szóközbillentyű kijelöli a cetlit." data-moved="„{text}”, új helye: „{frame}”." data-writing="Szöveg írása a cetlire. Kilépés az Escape billentyűvel." data-added="Új cetli hozzáadva emellé: „{text}”." data-empty="Üres cetli" data-move="Áthelyezés ide: „{frame}”" data-straw="sárga" data-sky="kék" data-mint="zöld" data-lilac="lila">
+            <div class="goal">
+              <p data-task="Tegye át a „Kulcs átvétele” cetlit a „Kész” keretbe, egér nélkül.">Tegye át a „Kulcs átvétele” cetlit a „Kész” keretbe, egér nélkül.</p>
+              <button type="button" class="begin" data-start="Indítás" data-again="Még egyszer" hidden>Indítás</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Teendő</span></div>
+                <div class="lane done" data-frame="done"><span>Kész</span></div>
+                <div class="slip straw" data-id="b"><span class="words">40 szék kölcsönzése</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Kulcs átvétele</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Sorszámok nyomtatása</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Remíz lefoglalása</span></div>
+              </div>
+              <div class="outline">
+                <h4>Lista</h4>
+                <p id="list-open">Teendő</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>40 szék kölcsönzése</li><li>Kulcs átvétele</li><li>Sorszámok nyomtatása</li></ul>
+                <p id="list-done">Kész</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Remíz lefoglalása</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Szöveg képernyőolvasóknak</b><p>Nyomja meg az „Indítás” gombot vagy az alábbi billentyűket.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>tovább</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Szóköz</button><span>kijelölés</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>áthelyezés</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>írás</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>új cetli</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Ön dönti el, ki mit lát</h2>
+              <div>
+                <p>Minden táblának saját jogosultságai vannak. Válassza ki, mit tehet Jonas, és nézze meg az ő képernyőjét.</p>
+                <p>A tábla előzményei a hozzáférés minden változását rögzítik. Azt nem, hogy ki mennyit dolgozott.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Jonas Perlich hozzáférése</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlichnek nincs hozzáférése">Nincs hozzáférés</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich megtekintheti a táblát">Megtekintheti</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich megjegyzést írhat" checked>Megjegyzést írhat</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich szerkesztheti a táblát">Szerkesztheti</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Amit Jonas lát</p>
+                <div class="window">
+                  <p class="shut">Már nincs hozzáférése ehhez a táblához.</p>
+                  <div class="open-board">
+                    <p class="title">Javítónap</p>
+                    <div class="slip straw">Kenyérpirító. Mindig kenyérpirító.</div>
+                    <div class="slip sky">Ki hoz szerszámot?</div>
+                    <div class="slip mint">Kávé és sütemény</div>
+                    <div class="slip white own">Egy 1974-es rádió</div>
+                    <p class="remark"><b>Jonas Perlich</b> Van még egy szerszámosládám.</p>
+                    <p class="only">Ezt a táblát csak megtekintheti.</p>
+                    <p class="write">Megjegyzés írása</p>
+                    <ul class="toolbar"><li>Cetli</li><li>Szöveg</li><li>Alakzat</li><li>Toll</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>A tábla előzményei</p>
+                <ol data-by="Ön, {time}"><li>Jonas Perlich megjegyzést írhat<span>Ön</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Amit töröl, nem marad meg örökre</h3>
+              <p>Húzza el a napok csúszkáját, és nézze meg, mi tűnik el végleg. Néhány megőrzési időt az adminisztrátorok lerövidíthetnek.</p>
+            </div>
+            <div class="keep" data-day="{n}. nap" data-gone="törölve">
+              <div class="days" hidden>
+                <label for="days">Napok</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>A módosítások naplója</span><i aria-hidden="true"></i><b>7 nap</b></li>
+                <li class="d30" data-days="30"><span>Táblák a lomtárban</span><i aria-hidden="true"></i><b>30 nap</b></li>
+                <li class="d30" data-days="30"><span>Törölt cetlik és megjegyzések</span><i aria-hidden="true"></i><b>30 nap</b></li>
+                <li class="d30" data-days="30"><span>Név nélküli verziók</span><i aria-hidden="true"></i><b>30 nap</b></li>
+                <li class="d30" data-days="30"><span>Lejárt linkek és vendégeik</span><i aria-hidden="true"></i><b>30 nap</b></li>
+                <li class="d90" data-days="90"><span>Értesítések</span><i aria-hidden="true"></i><b>90 nap</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Amit a Zukumi ezért tesz</h3>
+              <ul><li>A Zukumi semmit sem tölt be más cégektől, és nem használ nyomkövetőket.</li><li>A kurzorokat és a jelenlétet a Zukumi soha nem tárolja. Egyes személyekről senki sem készíttethet kiértékelést, az adminisztrátorok sem.</li><li>Ha egy adminisztrátor olyan csapat tábláját akarja megnyitni, amelynek nem tagja, előbb meg kell adnia az okát. A hozzáférés 60 percig tart, és bekerül az auditnaplóba.</li><li>A szövegek kontrasztaránya legalább 4,5:1. Egy teszt minden színpárt ellenőriz.</li></ul>
+              <p><strong>Célunk az európai jognak való megfelelés. A Zukumit senki sem tanúsította.</strong> <a href="#missing">Ami még hiányzik</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Mindenki egyszerre ír, akár ugyanabba a mondatba is.</h2>
+            <div>
+              <p>Ezen a cetlin most hárman dolgoznak. Kattintson a szövegbe, és írjon velük: senkinek sem kell várnia, és egyetlen betű sem vész el.</p>
+              <p>A táblán mindenkinek látja a kurzorát, névvel együtt. Követhet valakit, megjegyzést írhat és reagálhat.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Egy cetli mindenkinek">
+            <div class="same" data-label="A cetli szövege, mások is írják" data-start="Szombaton| megjavítjuk|, amit elhoznak." data-parts=" 10-től 16 óráig| a régi villamosremízben| Kenyérpirítót, lámpát, akár zenedobozt is.">Szombaton 10-től 16 óráig megjavítjuk a régi villamosremízben, amit elhoznak. Kenyérpirítót, lámpát, akár zenedobozt is.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagálás a cetlire" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tetszik</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Szív</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Ünneplés</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ötlet</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="A többiek megállítása" data-go="A többiek folytathatják">A többiek megállítása</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Megszakad a kapcsolat.</span> <span>Ön tovább ír.</span></h2>
+            <div>
+              <p>A megnyitott tábla kapcsolat nélkül is működik. A módosításai a böngészőben várnak, és amint helyreáll a kapcsolat, a böngésző elküldi őket.</p>
+              <p>Bontsa a kapcsolatot, módosítson valamit a saját képernyőjén, majd csatlakozzon újra.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Két képernyő ugyanazokkal a cetlikkel" data-saved="Mentve" data-off="Offline" data-counts="Offline, 0 objektum még nincs mentve|Offline, 1 objektum még nincs mentve|Offline, 2 objektum még nincs mentve|Offline, 3 objektum még nincs mentve|Offline, 4 objektum még nincs mentve|Offline, 5 objektum még nincs mentve|Offline, 6 objektum még nincs mentve|Offline, 7 objektum még nincs mentve|Offline, 8 objektum még nincs mentve|Offline, 9 objektum még nincs mentve" data-back="Újracsatlakozás folyamatban" data-text="A cetli szövege" data-new="Izzók a lámpákba|Tej|Papírpoharak">
+            <div class="device mine">
+              <p>Az Ön képernyője</p>
+              <p class="state" role="status">Mentve</p>
+              <ul><li class="straw">Kávé, két csomag</li><li class="mint">Szilvás lepény, három tepsi</li><li class="sky">Forrasztóón</li></ul>
+              <button type="button" class="more" hidden>Új cetli</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Kapcsolat bontása" data-join="Újracsatlakozás" hidden>Kapcsolat bontása</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin képernyője</p>
+              <p class="state">Mentve</p>
+              <ul><li class="straw">Kávé, két csomag</li><li class="mint">Szilvás lepény, három tepsi</li><li class="sky">Forrasztóón</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Ön vezet.</span> <span>A Zukumi figyeli az időt, és számolja a szavazatokat.</span></h2>
+            <div>
+              <p>Készítse elő a workshop lépéseit, majd indítsa el őket egymás után: írás, szavazás, bemutatás. Az időzítő és a feladat mindenkinek ott van a képernyőjén.</p>
+              <p>A szavazás végéig mindenki csak a saját szavazatait látja. A Zukumi soha nem mutatja meg, ki mire szavazott.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Kipróbálható szavazás" data-step="1" data-left="3-ból {n} szavazat maradt" data-done="4-ből {n} kész" data-over="A szavazás lezárult." data-votes="0 szavazat|1 szavazat|2 szavazat|3 szavazat|4 szavazat|5 szavazat|6 szavazat|7 szavazat|8 szavazat|9 szavazat" data-given="Szavazat leadva, 3-ból {n} maradt." data-taken="Szavazat visszavonva, 3-ból {n} maradt." data-none="Nem maradt több szavazata." data-winner="A szavazás lezárult. Az első helyen: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Feladat</li><li>Szavazás</li><li>Rangsor</li></ol>
+              <p class="question">Mit javítsunk meg először?</p>
+              <div class="clock">
+                <p class="spoken">Hátralévő idő</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Szünet" data-go="Folytatás">Szünet</button>
+                <button type="button" class="longer">+1 perc</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Mindenkinek három szavazata van, cetlinként legfeljebb egy.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>A zenedoboz</span></li>
+                <li class="sky"><span>A kávéfőző</span></li>
+                <li class="mint"><span>Három kerékpár</span></li>
+                <li class="lilac"><span>Az 1974-es rádió</span></li>
+                <li class="salmon"><span>Egy farmernadrág</span></li>
+                <li class="straw"><span>Nagymama órája</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Szavazás indítása" data-end="Szavazás lezárása" data-again="Újrakezdés" hidden>Szavazás indítása</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Egy egész projekt elfér egyetlen táblán</h2>
+            <div>
+              <p>Gyűjtsön, rendezzen, döntsön, és ossza ki a feladatokat eszközváltás nélkül. Egy táblán 20 000 objektum fér el.</p>
+              <p>Ez egy valódi tábla. Válassza ki, mit szeretne megnézni.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Egy egész projekt elfér egyetlen táblán" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Cetlik, folyamatábra, feladatok, táblázat és gondolattérkép egy javítónaphoz, egymás mellett.">Teljes tábla</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Írjon, fűzzön hozzá megjegyzést, és karikázza be a tollal, ami összetartozik.">Cetlik</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Ha áthelyez egy alakzatot, az összekötők hozzá kapcsolva maradnak.">Folyamatábra</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="A kártyáknak határidejük és felelősük van. Jonas épp most választott ki egyet.">Kanban-tábla</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Egy keretben alakzatokból áll össze a remíz alaprajza. Lotte a szabad helyre mutat.">Alaprajz</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="A sorok és oszlopok áthelyezhetők, a cellákba pedig többen is írnak.">Táblázat</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="A Tab altémát ad hozzá, az Enter egy új témát mellé.">Gondolattérkép</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Egy Javítónap nevű tábla a Zukumiban: cetlik a javítanivalókkal, folyamatábra, Kanban-tábla, alaprajz, táblázat és gondolattérkép. Három másik ember kurzora is látható rajta.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Javítónap</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Január 16., szombat, 10–16 óra, a régi villamosremízben</span></div>
+                <div class="part at-2 heading"><span class="f-18">Amit az emberek hoznak</span></div>
+                <div class="part at-3 paper straw"><span class="f-17">Kenyérpirító. Mindig kenyérpirító.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-18">A kontakthibás lámpa</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-16">Egy zenedoboz, ami túl lassan játszik</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-24">Térdnél szakadt farmer</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">Egy 1974-es rádió</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-18">Kerékpárok, de csak defektesek</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Nagymama állóórája. Magasabb nálam</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Ki ért ezekhez?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Így zajlik</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Sorszámhúzás</span></div>
+                <div class="part at-15 box mist"><span class="f-12">A hiba elmondása</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-11">Megmenthető?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Közös javítás</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Kipróbálás</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Alkatrészes doboz</span></div>
+                <div class="part at-20 caption"><span class="f-11">igen</span></div>
+                <div class="part at-21 caption"><span class="f-11">nem</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Szombatig</span></div>
+                <div class="part at-23 column"><span class="f-11">Teendő</span></div>
+                <div class="part at-24 column"><span class="f-11">Folyamatban</span></div>
+                <div class="part at-25 column"><span class="f-11">Kész</span></div>
+                <div class="part at-26 card straw"><span class="f-11">40 szék kölcsönzése az iskolából</span><small>2027. jan. 8.<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Sorszámok nyomtatása</span><small>2027. jan. 14.</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">A csavarosdoboz rendezése</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Második varrógép beszerzése</span><small>2027. jan. 12.<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">A remíz kulcsának átvétele</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Remíz, földszint</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Elektromos</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Fa</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Varrás</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Kerékpárok</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Kávé és sütemény</span></div>
+                <div class="part at-39 box white"><span class="f-13">Ajtó</span></div>
+                <div class="part at-40 heading"><span class="f-18">A pultnál</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Mi</span><span class="f-11">Mennyi</span><span class="f-11">Ki</span><span class="f-11">Leves</span><span class="f-11">2 fazék</span><span class="f-11">Lotte</span><span class="f-11">Szilvás lepény</span><span class="f-11">3 tepsi</span><span class="f-11">Jonas</span><span class="f-11">Kávé</span><span class="f-11">amíg el nem fogy</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Kiskertek</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Szájról szájra</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Hírverés</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Plakátok</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Helyi újság</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Lépcsőházak</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Pékség kirakata</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Javítónap</b><small>Személyes</small></span><small>Mentve</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Ön</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Megosztás</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Kijelölés</span></span><span class="tool"><i></i><span class="f-12">Cetli</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Szöveg</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Alakzat</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Összekötő</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Toll</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Megjegyzés</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Továbbiak</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Cetlik, folyamatábra, feladatok, táblázat és gondolattérkép egy javítónaphoz, egymás mellett.</p><p class="small">Példatábla: „Javítónap”</p></figcaption>
+          </figure>
+          <h3 class="more-title">Ami még benne van</h3>
+          <dl class="also">
+            <div><dt>Verziók</dt><dd>Térjen vissza a tábla egy korábbi állapotához.</dd></div>
+            <div><dt>Keresés</dt><dd>Keressen szöveget a táblán vagy az összes tábláján.</dd></div>
+            <div><dt>Exportálás</dt><dd>Vigye magával a munkáját PDF-, PNG-, SVG-, CSV- vagy táblafájlként.</dd></div>
+            <div><dt>Sablonok</dt><dd>Kezdjen egy kész táblával, vagy mentse a sajátját sablonként.</dd></div>
+            <div><dt>Bemutatás</dt><dd>Minden keretből dia lesz, a többiek pedig követik a bemutatót.</dd></div>
+            <div><dt>Vendégek</dt><dd>Hívjon meg másokat egy linkkel, amelyet visszavonhat.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Nem kerül semmibe.</span> <span>Ön független marad.</span></h2>
+          <div>
+            <p>A Zukumi nyílt forráskódú, a licence: Apache-2.0. Használhatja, módosíthatja és továbbadhatja, üzleti célra is.</p>
+            <p>A Zukumit Ön üzemelteti. Nincs olyan szolgáltató, amely lekapcsolhatná, megemelhetné az árát vagy belenézhetne a tábláiba.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Ami még hiányzik</h2>
+            <div>
+              <p><strong>Egyelőre ne futtassa a Zukumit hálózaton, és ne használja valódi adatokkal.</strong></p>
+              <ul>
+                <li>A Zukumi egyelőre csak az Ön saját számítógépén fut, mások számára elérhető szerveren még nem.</li>
+                <li>Nincs valódi bejelentkezés, egy kitalált személyt kell választania.</li>
+                <li>A fiókok zárolhatók, de nem törölhetők.</li>
+                <li>A biztonságot MI-ágensek ellenőrizték, emberi szakértő még nem.</li>
+                <li>Safariban, valódi képernyőolvasóval vagy táblagépen még senki sem próbálta ki kézzel.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Minden ismert hiba (angolul)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Elindítás és közreműködés</h2>
+          <div>
+            <p>Gitre és Dockerre van szüksége, Docker Compose-zal. Ezután három parancs elég.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">A három parancs a GitHubon (angolul)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Hiba bejelentése vagy javaslat küldése</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">A projekt beállítása és a kód módosítása</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Biztonsági rés bizalmas bejelentése</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>A Zukumi licence: <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>A betűtípus a Figtree, a licence: <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>A zu japánul rajzot jelent, a kumi pedig csoportot. A kettőből alkottuk meg a Zukumi nevet.</p>
+          <p>A webhely szövegei és képei MI-vel készültek, ahogy a fordítás is.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Impresszum (angol)</a></li>
+          <li><a href="../privacy/" hreflang="en">Adatvédelem (angol)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

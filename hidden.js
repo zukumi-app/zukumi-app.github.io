@@ -32,7 +32,7 @@ function show() {
   const here = cards.filter((card) => !card.classList.contains('away')).length;
   count.textContent = isRevealed
     ? round.dataset.shown
-    : round.dataset.count.replace('{n}', String(here));
+    : round.dataset.counts.split('|')[here];
   button.textContent = isRevealed ? button.dataset.again : button.dataset.reveal;
   view.hidden = isRevealed;
   halt.hidden = !isRevealed || calm.matches;
@@ -72,7 +72,7 @@ function react(card, emoji) {
   card.append(reaction);
 }
 
-/** Until its left edge covers the right one of the note before it. */
+/** Until it covers the edge of the note before it. */
 function pushed(card) {
   const gap = parseFloat(getComputedStyle(card.parentElement).columnGap);
   return gap + card.offsetWidth * 0.1;
@@ -99,7 +99,7 @@ const works = [
     await time.wait(200);
     mugs.classList.add('moved');
     const { x, y } = on(mugs, 0.66, 0.66);
-    const way = pushed(mugs);
+    const way = document.dir === 'rtl' ? -pushed(mugs) : pushed(mugs);
     await go(lotte, { x: x - (way / table.clientWidth) * 100, y }, (moved) => {
       mugs.style.translate = `${(moved * table.clientWidth) / 100}px`;
     });

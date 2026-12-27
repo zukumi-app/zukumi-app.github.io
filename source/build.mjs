@@ -1,8 +1,12 @@
 // Writes the finished pages: node source/build.mjs
-// A new language needs only a file with its texts in source/texts, named after its code.
+// A new language needs a file with its texts in source/texts, named after its code. source/check.mjs says what is wrong with it.
+// What only exists in the languages people have read is in source/originals: the legal notice, privacy and the missing page.
+// source/translated.json holds the English texts the translations were made from.
 // The legal notice comes from imprint-source.txt in a folder above: name and address, last the e-mail address.
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { check, countable, lettersOf, rulesOf } from './check.mjs';
+import { scene } from './scene.mjs';
 
 /** Links for search engines and previews have to be absolute, all others are relative. */
 const site = 'https://zukumi.app/';
@@ -28,8 +32,10 @@ function fill(template, values) {
 
 /** Gives every sentence of a heading its own element, so that a line can end between them. */
 const sentences = (html) =>
-  html.replace(/<h2>([^<]+[.:?] [^<]+)<\/h2>/g, (_, text) =>
-    `<h2>${text.split(/(?<=[.:?]) /).map((each) => `<span>${each}</span>`).join(' ')}</h2>`);
+  html.replace(/<h2>([^<]+)<\/h2>/g, (whole, text) => {
+    const parts = text.split(/(?<=[.:?؟।]) |(?<=[。？：])(?=.)/);
+    return parts.length === 1 ? whole : `<h2>${parts.map((each) => `<span>${each}</span>`).join(' ')}</h2>`;
+  });
 
 /** Keeps the last two words and numbers with their unit together, so that nothing stands alone on a line. */
 const keepTogether = (html) =>
@@ -40,31 +46,35 @@ const keepTogether = (html) =>
     return tag + kept.replace(/(\d) (?=\p{L})/gu, '$1\u00a0');
   });
 
-const codes = readdirSync(new URL('texts', import.meta.url))
-  .filter((name) => name.endsWith('.json'))
-  .map((name) => name.slice(0, -'.json'.length))
-  .sort((one, other) => (other === source) - (one === source) || one.localeCompare(other));
+const textsIn = (folder) =>
+  new Map(
+    readdirSync(new URL(folder, import.meta.url))
+      .filter((name) => name.endsWith('.json'))
+      .map((name) => [name.slice(0, -'.json'.length), JSON.parse(read(`${folder}/${name}`))]),
+  );
+const originals = textsIn('originals');
+const collator = new Intl.Collator(source);
 
-const languages = codes.map((code) => {
-  const name = new Intl.DisplayNames(code, { type: 'language' }).of(code);
-  return {
-    code,
-    name: name.charAt(0).toLocaleUpperCase(code) + name.slice(1),
-    dir: new Intl.Locale(code).getTextInfo().direction,
-    path: code === source ? '' : `${code}/`,
-    texts: JSON.parse(read(`texts/${code}.json`)),
-  };
-});
-
+const languages = [...textsIn('texts')]
+  .map(([code, texts]) => {
+    const name = new Intl.DisplayNames(code, { type: 'language' }).of(code);
+    return {
+      code,
+      name: name.charAt(0).toLocaleUpperCase(code) + name.slice(1),
+      dir: new Intl.Locale(code).getTextInfo().direction,
+      letters: lettersOf(code),
+      path: code === source ? '' : `${code.toLowerCase()}/`,
+      texts,
+      original: originals.get(code),
+    };
+  })
+  .sort((one, other) => (other.code === source) - (one.code === source) || collator.compare(one.name, other.name));
 const [first] = languages;
-const expected = Object.keys(first.texts).sort().join();
-for (const { code, texts } of languages) {
-  if (Object.keys(texts).sort().join() !== expected) {
-    throw new Error(`The texts of ${code} do not have the same keys as those of ${source}`);
-  }
-  const empty = Object.keys(texts).find((key) => texts[key].trim() === '');
-  if (empty !== undefined) throw new Error(`The text ${empty} of ${code} is empty`);
-}
+/** The languages in which people have read the texts. All others are marked as translated by a machine. */
+const proofread = languages.filter(({ original }) => original !== undefined);
+
+const problems = check(languages, JSON.parse(read('translated.json')));
+if (problems.length > 0) throw new Error(`The texts are not ready:\n${problems.join('\n')}`);
 
 /** Lies outside of the website, so that it is never published as a file. */
 function imprintFile(folder = new URL('../../', import.meta.url)) {
@@ -98,56 +108,60 @@ const script = read('language.js')
   .trim()
   .replace(
     '{{paths}}',
-    JSON.stringify(Object.fromEntries(languages.map(({ code, path }) => [code, path]))),
+    JSON.stringify(Object.fromEntries([
+      ...languages.map(({ code, path }) => [code.toLowerCase(), path]),
+      // Browsers name Norwegian in three ways.
+      ...languages.filter(({ code }) => code === 'nb').flatMap(({ path }) => [['no', path], ['nn', path]]),
+    ])),
   );
 
-/** Widths of the pictures, largest first. The largest is for looking at a part of it. */
-const pictures = {
-  board: { width: 1600, height: 900, widths: [4800, 2400, 1600, 1000], sizes: '90vw' },
-};
-function pictureOf(name, language, up, alt, indent) {
-  const { width, height, widths, sizes } = pictures[name];
-  const file = (scheme, size, type) => `${up}img/${name}-${language}-${scheme}-${size}.${type}`;
-  const sources = ['dark', 'light'].map((scheme) => {
-    const set = widths.map((size) => `${file(scheme, size, 'avif')} ${size}w`).join(', ');
-    const media = scheme === 'dark' ? ' media="(prefers-color-scheme: dark)"' : '';
-    return `<source type="image/avif" srcset="${set}" sizes="${sizes}"${media} width="${width}" height="${height}">`;
-  });
-  return [
-    '<picture>',
-    ...sources.map((source) => `  ${source}`),
-    `  <img src="${file('light', widths.at(-2), 'webp')}" alt="${alt}" width="${width}" height="${height}" loading="lazy">`,
-    '</picture>',
-  ]
-    .map((line) => ' '.repeat(indent) + line)
-    .join('\n');
+const scenes = new Map(languages.map((language) => [language.code, scene(language, escape)]));
+write('scene.css', scenes.get(source).styles);
+
+const globe =
+  '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg>';
+/** Side by side while they fit into the header, otherwise behind the name of the current one. */
+const longest = 4;
+function choiceOf(entries, { name }) {
+  const list = `<ul class="languages">\n${entries.join('\n')}\n        </ul>`;
+  if (entries.length <= longest) return `        ${list}`;
+  return `        <button type="button" class="open-languages" popovertarget="languages">${globe}<span>${name}</span></button>\n        <div class="offer" id="languages" popover>\n        ${list}\n        </div>`;
 }
 
-/** Every page in every language. The legal notice stays out of search engines. */
+/** The finished forms for the numbers from 0 to 9, so that the browser needs no grammar. */
+function formsOf(forms, code) {
+  const rules = rulesOf(code);
+  return countable.map((number) => forms[rules.select(number)].replace('{n}', String(number))).join('|');
+}
+
+/** The start page is in every language, the others only where people have read them. The legal notice stays out of search engines. */
 const pages = {
-  home: { folder: () => '', meta: read('home-meta.html') },
+  home: { folder: () => '', meta: read('home-meta.html'), offered: languages },
   legal: {
-    folder: (texts) => `${texts.legalPath}/`,
+    folder: ({ legalPath }) => `${legalPath}/`,
     meta: '    <meta name="robots" content="noindex">',
+    offered: proofread,
   },
-  privacy: { folder: (texts) => `${texts.privacyPath}/`, meta: '' },
+  privacy: { folder: ({ privacyPath }) => `${privacyPath}/`, meta: '', offered: proofread },
 };
 const scripts = {
   home: read('demos.html'),
   legal: '    <script src="{{up}}mail.js" defer></script>',
 };
-const pathOf = (page, { path, texts }) => path + pages[page].folder(texts);
+const pathOf = (page, { path, original }) => path + pages[page].folder(original);
+const written = new Map();
 
-for (const [page, { meta }] of Object.entries(pages)) {
-  const alternates = [...languages, { ...first, code: 'x-default' }]
+for (const [page, { meta, offered }] of Object.entries(pages)) {
+  const alternates = [...offered, { ...first, code: 'x-default' }]
     .map(
       (language) =>
         `    <link rel="alternate" hreflang="${language.code}" href="${site}${pathOf(page, language)}">`,
     )
     .join('\n');
 
-  for (const language of languages) {
-    const { code, dir, texts } = language;
+  for (const language of offered) {
+    const { code, dir, letters, texts, original } = language;
+    const legalLanguage = original === undefined ? first : language;
     const path = pathOf(page, language);
     const up = '../'.repeat(path.split('/').length - 1);
     // The anchor tells the start page that this language was chosen, so it does not send anybody away.
@@ -156,24 +170,37 @@ for (const [page, { meta }] of Object.entries(pages)) {
       return `${up}${pathOf(target, other)}${anchor}` || './';
     };
     const values = Object.fromEntries(
-      Object.entries(texts).map(([key, text]) => [key, escape(text)]),
+      Object.entries({ ...texts, ...original }).map(([key, text]) => [
+        key,
+        escape(typeof text === 'string' ? text : formsOf(text, code)),
+      ]),
     );
+    const english = new Intl.DisplayNames(code, { type: 'language' }).of(source);
     Object.assign(values, {
       lang: code,
       dir,
+      letters,
+      preload: letters === 'figtree'
+        ? `    <link rel="preload" href="${up}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`
+        : '',
       up,
       site,
       repository,
       alternates,
       address: site + path,
       home: to('home'),
-      legalHref: to('legal'),
-      privacyHref: to('privacy'),
+      legalHref: to('legal', legalLanguage),
+      privacyHref: to('privacy', legalLanguage),
+      legalLang: legalLanguage === language ? '' : ` hreflang="${source}"`,
+      inEnglish: legalLanguage === language ? '' : ` (${escape(english)})`,
+      note: original === undefined
+        ? `    <p class="translated">${values.translated} <a href="${to(page, first)}" lang="${source}" hreflang="${source}">${first.name}</a></p>\n`
+        : '',
       title: page === 'home' ? values.title : `${values[`${page}Title`]} – Zukumi`,
       status: values.status
         .replace('{version}', version)
         .replace('{missing}', link('#missing', values.statusMissing)),
-      boardPicture: pictureOf('board', code, up, values.boardAlt, 10),
+      scene: scenes.get(code).html,
       script: page === 'home' && language === first ? `    <script>${script}</script>` : '',
       scriptRule: `; script-src 'self'${page === 'home' && language === first ? ` '${hashOf(script)}'` : ''}`,
       demos: scripts[page]?.replaceAll('{{up}}', up).trimEnd() ?? '',
@@ -181,18 +208,21 @@ for (const [page, { meta }] of Object.entries(pages)) {
         page === 'home'
           ? fill(read('chapters.html'), values)
           : '',
-      switch: languages
-        .map((other) => {
-          const current = other.code === code ? ' aria-current="page"' : '';
-          return `          <li><a href="${to(page, other)}" lang="${other.code}" hreflang="${other.code}"${current}>${other.name}</a></li>`;
-        })
-        .join('\n'),
+      switch: choiceOf(
+        offered.map((other) => {
+            const current = other.code === code ? ' aria-current="page"' : '';
+            return `          <li><a href="${to(page, other)}" lang="${other.code}" dir="${other.dir}" hreflang="${other.code}"${current}>${other.name}</a></li>`;
+          }),
+        language,
+      ),
       free: values.free.replace('{licence}', licence),
       licence: values.licence.replace('{apache}', link(`${repository}/blob/main/LICENSE`, licence)),
       typeface: values.typeface.replace('{ofl}', link(`${up}fonts/OFL.txt`, 'SIL Open Font License 1.1')),
-      hostingMore: values.hostingMore.replace('{statement}', link(statement, values.statement)),
-      rightsContact: values.rightsContact.replace('{legal}', link(to('legal'), values.legalTitle)),
     });
+    if (page === 'privacy') {
+      values.hostingMore = values.hostingMore.replace('{statement}', link(statement, values.statement));
+      values.rightsContact = values.rightsContact.replace('{legal}', link(to('legal'), values.legalTitle));
+    }
     if (page === 'legal') {
       values.imprint = imprint.map(escape).join('<br>');
       values.mail = spelled(mail);
@@ -200,8 +230,21 @@ for (const [page, { meta }] of Object.entries(pages)) {
     values.meta = fill(meta, values);
     values.content = fill(read(`${page}.html`), values);
     if (path !== '') mkdirSync(new URL(`../${path}`, import.meta.url), { recursive: true });
-    const html = fill(read('page.html'), values).replace(/\n\n(?=    <)/g, '\n');
-    write(`${path}index.html`, keepTogether(sentences(html)));
+    const html = keepTogether(sentences(fill(read('page.html'), values).replace(/\n\n(?=    <)/g, '\n')));
+    write(`${path}index.html`, html);
+    written.set(path, html);
+  }
+}
+
+/** Every link inside of the website has to lead to a page and a place that exist. */
+for (const [path, html] of written) {
+  for (const [, href] of html.matchAll(/<a [^>]*?href="(?!https:|mailto:)([^"]*)"/g)) {
+    const { pathname, hash } = new URL(href, site + path);
+    const target = written.get(pathname.slice(1));
+    const isThere = target === undefined
+      ? existsSync(new URL(`..${pathname}`, import.meta.url)) && !pathname.endsWith('/')
+      : hash === '' || target.includes(` id="${hash.slice(1)}"`);
+    if (!isThere) throw new Error(`${path || '/'} links to ${href}, which does not exist`);
   }
 }
 
@@ -220,14 +263,14 @@ write(
     icon: picture('../img/favicon.svg'),
     pictureLight: picture('mascot-search-light.svg'),
     pictureDark: picture('mascot-search-dark.svg'),
-    notFound: escape(first.texts.notFound),
-    toStart: escape(first.texts.toStart),
-    others: languages
-      .slice(1)
+    notFound: escape(first.original.notFound),
+    toStart: escape(first.original.toStart),
+    others: proofread
+      .filter((language) => language !== first)
       .map(
-        ({ code, dir, path, texts }) => `      <div lang="${code}" dir="${dir}">
-        <p>${escape(texts.notFound)}</p>
-        <p>${link(`/${path}`, escape(texts.toStart))}</p>
+        ({ code, dir, path, original }) => `      <div lang="${code}" dir="${dir}">
+        <p>${escape(original.notFound)}</p>
+        <p>${link(`/${path}`, escape(original.toStart))}</p>
       </div>`,
       )
       .join('\n'),

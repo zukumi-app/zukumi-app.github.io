@@ -9,6 +9,7 @@ const caps = desk.querySelector('.caps');
 const names = desk.dataset;
 const colors = ['straw', 'sky', 'mint', 'lilac'];
 const mostNotes = 9;
+const isRtl = document.dir === 'rtl';
 const longestText = 40;
 
 const frames = [...canvas.querySelectorAll('.lane')].map((lane) => ({
@@ -52,7 +53,8 @@ function putInto(item, { lane }) {
   const columns = Math.max(1, Math.floor((lane.offsetWidth - gap) / (size + gap)));
   const start = lane.offsetLeft + (lane.offsetWidth - columns * size - (columns - 1) * gap) / 2;
   for (let index = 0; ; index += 1) {
-    const x = start + (index % columns) * (size + gap);
+    const column = isRtl ? columns - 1 - (index % columns) : index % columns;
+    const x = start + column * (size + gap);
     const y = lane.offsetTop + gap + Math.floor(index / columns) * (size + gap);
     const isFree = items.every(({ note }) =>
       note === item.note || Math.abs(note.offsetLeft - x) > size * 0.7 || Math.abs(note.offsetTop - y) > size * 0.7);
@@ -67,7 +69,7 @@ function settle(item, frame) {
   const gap = item.note.offsetWidth * 0.12;
   put(
     item,
-    lane.offsetLeft + lane.offsetWidth - item.note.offsetWidth - gap,
+    isRtl ? lane.offsetLeft + gap : lane.offsetLeft + lane.offsetWidth - item.note.offsetWidth - gap,
     lane.offsetTop + lane.offsetHeight - item.note.offsetHeight - gap,
   );
 }
@@ -84,7 +86,9 @@ function update(moved) {
   const before = moved?.frame;
   const focused = document.activeElement;
   for (const item of items) item.frame = frameOf(item);
-  items.sort((one, other) => one.note.offsetTop - other.note.offsetTop || one.note.offsetLeft - other.note.offsetLeft);
+  const along = isRtl ? -1 : 1;
+  items.sort((one, other) =>
+    one.note.offsetTop - other.note.offsetTop || along * (one.note.offsetLeft - other.note.offsetLeft));
   for (const item of items) {
     const { note, row, entry, frame, words } = item;
     entry.textContent = wordsOf(item);

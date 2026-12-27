@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="el" dir="ltr" id="el" data-letters="system">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, ο διαδικτυακός ασπροπίνακας ανοιχτού κώδικα</title>
+    <link rel="canonical" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Πολλά άτομα γράφουν ταυτόχρονα στον ίδιο πίνακα. Δωρεάν, ανοιχτού κώδικα και με το ευρωπαϊκό δίκαιο κατά νου.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, ο διαδικτυακός ασπροπίνακας ανοιχτού κώδικα">
+    <meta property="og:description" content="Πολλά άτομα γράφουν ταυτόχρονα στον ίδιο πίνακα. Δωρεάν, ανοιχτού κώδικα και με το ευρωπαϊκό δίκαιο κατά νου.">
+    <meta property="og:url" content="https://zukumi.app/el/">
+    <meta property="og:locale" content="el">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ένας πίνακας σε χρώμα πετρόλ με αυτοκόλλητες σημειώσεις και τους δείκτες τριών ατόμων, δίπλα το λογότυπο και οι αγγλικές λέξεις: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../el/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Ενότητες</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Ενότητες">
+        <ul>
+          <li><a href="#hidden">Κρυφός γύρος</a></li>
+          <li><a href="#law">Δίκαιο της ΕΕ</a></li>
+          <li><a href="#together">Μαζί</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">Στον πίνακα</a></li>
+          <li><a href="#free">Δωρεάν</a></li>
+          <li><a href="#missing">Τι λείπει</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Γλώσσα">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Ελληνικά</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el" aria-current="page">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Αυτή τη σελίδα τη μετέφρασε μια μηχανή και δεν την έχει διαβάσει ακόμη κανείς με μητρική γλώσσα τα ελληνικά. Το ίδιο το Zukumi υπάρχει μέχρι στιγμής μόνο στα αγγλικά και στα γερμανικά. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Ένας διαδικτυακός ασπροπίνακας για ομάδες. <span>Δωρεάν και ανοιχτού κώδικα.</span> <span>Εσείς αποφασίζετε πού μένουν τα δεδομένα σας.</span></h1>
+          <p>Συγκεντρώστε ιδέες, σχεδιάστε και πραγματοποιήστε workshop μαζί, όλοι ταυτόχρονα στον ίδιο πίνακα.</p>
+          <p>Επικεντρωνόμαστε στο ευρωπαϊκό δίκαιο, πρώτα στην προστασία δεδομένων και την προσβασιμότητα.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Προβολή στο GitHub</a>
+            <a class="button quiet" href="#start">Πώς να ξεκινήσετε</a>
+          </p>
+          <p class="small">Η έκδοση 0.1.0 προορίζεται για δοκιμή. <a href="#missing">Τι λείπει ακόμη</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Πίνακας επίδειξης για δοκιμή" data-text="Κείμενο της σημείωσης" data-move="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους" data-moved="Η σημείωση μετακινήθηκε" data-typed="Ένα ραδιόφωνο του 1974|Τζιν σκισμένο στο γόνατο">
+          <div class="frame" aria-hidden="true"><span>Μέχρι το Σάββατο</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους"></button><div class="text">Τοστιέρες. Όλο τοστιέρες.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους"></button><div class="text">Ένα μουσικό κουτί που παίζει πολύ αργά</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους"></button><div class="text">Ποιος φέρνει εργαλεία;</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους"></button><div class="text">Καφές και κέικ</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους"></button><div class="text">Να βρούμε δεύτερη ραπτομηχανή</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Μετακίνηση της σημείωσης, και με τα πλήκτρα βέλους"></button><div class="text">Ένα ραδιόφωνο του 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Νέα σημείωση</button>
+          <button type="button" class="pause" data-pause="Παύση για τους άλλους" data-go="Συνέχεια για τους άλλους">Παύση για τους άλλους</button>
+          <button type="button" class="depth" aria-pressed="true">Σημειώσεις 3D</button>
+          <p>Δοκιμάστε το: σύρετε τις σημειώσεις και γράψτε πάνω τους. Είναι μια επίδειξη, τίποτα δεν φεύγει από το πρόγραμμα περιήγησής σας.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Πρώτα γράφετε χωριστά.</span> <span>Μετά τα βλέπετε όλα μαζί.</span></h2>
+            <div>
+              <p>Έτσι οι ιδέες δεν ακολουθούν όποιον γράφει πρώτος ή μιλάει πιο δυνατά. Σε έναν κρυφό γύρο οι άλλοι βλέπουν μόνο την πίσω όψη της σημείωσής σας, μέχρι να αποκαλυφθούν όλες οι σημειώσεις μαζί.</p>
+              <p>Εσείς επιλέγετε αν θα φαίνονται μετά ονόματα στις σημειώσεις. Σε έναν ανώνυμο γύρο το Zukumi δεν αποθηκεύει ποιος έγραψε τι.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Η σημείωσή σας" data-hidden="Κρυφή σημείωση" data-counts="0 σημειώσεις|1 σημείωση|2 σημειώσεις|3 σημειώσεις|4 σημειώσεις|5 σημειώσεις|6 σημειώσεις|7 σημειώσεις|8 σημειώσεις|9 σημειώσεις" data-shown="Αποκαλύφθηκαν και οι 8">
+            <div class="strip">
+              <p class="task">Τι να κάνουμε διαφορετικά την επόμενη φορά;</p>
+              <p class="count">Αποκαλύφθηκαν και οι 8</p>
+              <button type="button" class="reveal" data-reveal="Αποκάλυψη όλων" data-again="Απόκρυψη ξανά" hidden>Αποκάλυψη όλων</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Να αρχίσουμε με τον καφέ, όχι με τις βίδες</div><p>Εσείς</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Δύο άτομα στο τραπέζι ραπτικής</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Περισσότερο φως στο βάθος</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Μια ήσυχη γωνιά</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Κούπα από το σπίτι</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Περισσότερες κούπες για τον καφέ</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Μεγαλύτερη πινακίδα για τους αριθμούς</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Έναρξη μία ώρα αργότερα</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Κανείς δεν βλέπει ποιος γράφει πού</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Ποιος κοιτάζει;</legend>
+                <label><input type="radio" name="view" value="own" checked>Εσείς</label>
+                <label><input type="radio" name="view" value="others">Οι άλλοι</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Παύση για τους άλλους" data-go="Συνέχεια για τους άλλους" hidden>Παύση για τους άλλους</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Πριν από την αποκάλυψη ο διακομιστής δεν στέλνει τα κρυφά κείμενα σε κανέναν άλλον. Όποιος διαχειρίζεται τον διακομιστή μπορεί να τα διαβάσει.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Με το ευρωπαϊκό δίκαιο κατά νου.</span> <span>Τα δεδομένα σας μένουν σε εσάς.</span> <span>Κανείς δεν χρειάζεται ποντίκι.</span></h2>
+            <div>
+              <p>Όσα απαιτεί η ΕΕ για την προστασία δεδομένων και την προσβασιμότητα διαμορφώνουν τι φτιάχνουμε και με ποια σειρά.</p>
+              <p>Δοκιμάστε το εδώ: πρώτα τον πίνακα χωρίς ποντίκι, μετά τα δικαιώματα σε έναν πίνακα.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Αφήστε το ποντίκι στην άκρη</h3>
+            <p>Το Zukumi δείχνει τον ίδιο πίνακα δύο φορές: ως επιφάνεια με σημειώσεις και ως λίστα. Κάθε αλλαγή στη μία πλευρά φαίνεται αμέσως και στην άλλη. Και στις δύο μπορείτε να γράφετε, να μετακινείτε και να ψηφίζετε με το πληκτρολόγιο.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Πίνακας και λίστα για δοκιμή με το πληκτρολόγιο" data-solved="Η «Παραλαβή κλειδιού» ολοκληρώθηκε, στον πίνακα και στη λίστα." data-note="Σημείωση, {color}: {text}. Στο πλαίσιο «{frame}», {n} από {count}." data-outside="Σημείωση, {color}: {text}. Εκτός πλαισίων." data-selected="{note} Επιλέχθηκε, τα πλήκτρα βέλους τη μετακινούν." data-released="{note} Δεν είναι πλέον επιλεγμένη." data-first="Δεν έχει επιλεγεί τίποτα. Το πλήκτρο διαστήματος επιλέγει τη σημείωση." data-moved="Η «{text}» είναι τώρα στο «{frame}»." data-writing="Γράφετε στη σημείωση. Με το Escape σταματάτε." data-added="Νέα σημείωση, δίπλα στην «{text}»." data-empty="Κενή σημείωση" data-move="Μετακίνηση στο «{frame}»" data-straw="κίτρινη" data-sky="μπλε" data-mint="πράσινη" data-lilac="μοβ">
+            <div class="goal">
+              <p data-task="Φέρτε τη σημείωση «Παραλαβή κλειδιού» στο «Ολοκληρώθηκαν», χωρίς ποντίκι.">Φέρτε τη σημείωση «Παραλαβή κλειδιού» στο «Ολοκληρώθηκαν», χωρίς ποντίκι.</p>
+              <button type="button" class="begin" data-start="Έναρξη" data-again="Άλλη μία φορά" hidden>Έναρξη</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Εκκρεμούν</span></div>
+                <div class="lane done" data-frame="done"><span>Ολοκληρώθηκαν</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Δανεισμός 40 καρεκλών</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Παραλαβή κλειδιού</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Εκτύπωση αριθμών</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Κράτηση αμαξοστασίου</span></div>
+              </div>
+              <div class="outline">
+                <h4>Λίστα</h4>
+                <p id="list-open">Εκκρεμούν</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Δανεισμός 40 καρεκλών</li><li>Παραλαβή κλειδιού</li><li>Εκτύπωση αριθμών</li></ul>
+                <p id="list-done">Ολοκληρώθηκαν</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Κράτηση αμαξοστασίου</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Κείμενο για αναγνώστες οθόνης</b><p>Πατήστε «Έναρξη» ή τα πλήκτρα παρακάτω.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>επόμενο</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Διάστημα</button><span>επιλογή</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>μετακίνηση</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>γράψιμο</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>νέα σημείωση</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Εσείς αποφασίζετε ποιος βλέπει τι</h2>
+              <div>
+                <p>Κάθε πίνακας έχει τα δικά του δικαιώματα. Επιλέξτε τι επιτρέπεται στον Jonas και δείτε την οθόνη του.</p>
+                <p>Το ιστορικό του πίνακα καταγράφει κάθε αλλαγή στην πρόσβαση. Δεν καταγράφει πόσο δούλεψε ο καθένας.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Πρόσβαση του Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Ο Jonas Perlich δεν έχει πρόσβαση">Χωρίς πρόσβαση</label>
+                <label><input type="radio" name="right" value="view" data-history="Ο Jonas Perlich μπορεί να δει τον πίνακα">Προβολή</label>
+                <label><input type="radio" name="right" value="comment" data-history="Ο Jonas Perlich μπορεί να σχολιάσει" checked>Σχολιασμός</label>
+                <label><input type="radio" name="right" value="edit" data-history="Ο Jonas Perlich μπορεί να επεξεργαστεί τον πίνακα">Επεξεργασία</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Τι βλέπει ο Jonas</p>
+                <div class="window">
+                  <p class="shut">Δεν έχετε πλέον πρόσβαση σε αυτόν τον πίνακα.</p>
+                  <div class="open-board">
+                    <p class="title">Ημέρα επισκευών</p>
+                    <div class="slip straw">Τοστιέρες. Όλο τοστιέρες.</div>
+                    <div class="slip sky">Ποιος φέρνει εργαλεία;</div>
+                    <div class="slip mint">Καφές και κέικ</div>
+                    <div class="slip white own">Ένα ραδιόφωνο του 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Έχω και δεύτερη εργαλειοθήκη.</p>
+                    <p class="only">Μπορείτε μόνο να δείτε αυτόν τον πίνακα.</p>
+                    <p class="write">Γράψτε ένα σχόλιο</p>
+                    <ul class="toolbar"><li>Σημείωση</li><li>Κείμενο</li><li>Σχήμα</li><li>Πένα</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Ιστορικό του πίνακα</p>
+                <ol data-by="Εσείς, {time}"><li>Ο Jonas Perlich μπορεί να σχολιάσει<span>Εσείς</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Ό,τι διαγράφετε δεν μένει για πάντα</h3>
+              <p>Σύρετε το ρυθμιστικό των ημερών και δείτε τι χάνεται οριστικά. Ορισμένα από αυτά τα διαστήματα μπορούν να τα συντομεύσουν οι διαχειριστές.</p>
+            </div>
+            <div class="keep" data-day="Ημέρα {n}" data-gone="διαγράφηκαν">
+              <div class="days" hidden>
+                <label for="days">Ημέρες</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Καταγραφές αλλαγών</span><i aria-hidden="true"></i><b>7 ημέρες</b></li>
+                <li class="d30" data-days="30"><span>Πίνακες στον κάδο</span><i aria-hidden="true"></i><b>30 ημέρες</b></li>
+                <li class="d30" data-days="30"><span>Διαγραμμένες σημειώσεις και σχόλια</span><i aria-hidden="true"></i><b>30 ημέρες</b></li>
+                <li class="d30" data-days="30"><span>Εκδόσεις χωρίς όνομα</span><i aria-hidden="true"></i><b>30 ημέρες</b></li>
+                <li class="d30" data-days="30"><span>Ληγμένοι σύνδεσμοι και οι επισκέπτες τους</span><i aria-hidden="true"></i><b>30 ημέρες</b></li>
+                <li class="d90" data-days="90"><span>Ειδοποιήσεις</span><i aria-hidden="true"></i><b>90 ημέρες</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Τι κάνει το Zukumi γι’ αυτό</h3>
+              <ul><li>Το Zukumi δεν φορτώνει τίποτα από άλλες εταιρείες και δεν παρακολουθεί κανέναν.</li><li>Οι δείκτες και η παρουσία δεν αποθηκεύονται ποτέ. Κανείς δεν μπορεί να αναλύσει τη δραστηριότητα μεμονωμένων ατόμων, ούτε οι διαχειριστές.</li><li>Οι διαχειριστές πρέπει να δηλώσουν τον λόγο πριν ανοίξουν πίνακα ομάδας στην οποία δεν ανήκουν. Η πρόσβαση διαρκεί 60 λεπτά και γράφεται στο αρχείο καταγραφής ελέγχου.</li><li>Το κείμενο έχει αντίθεση τουλάχιστον 4,5:1. Ένα τεστ ελέγχει κάθε ζεύγος χρωμάτων.</li></ul>
+              <p><strong>Στόχος μας είναι να τηρούμε το δίκαιο της ΕΕ. Το Zukumi δεν έχει πιστοποιηθεί.</strong> <a href="#missing">Τι λείπει ακόμη</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Όλοι γράφουν ταυτόχρονα, ακόμη και στην ίδια πρόταση.</h2>
+            <div>
+              <p>Τρία άτομα δουλεύουν τώρα σε αυτή τη σημείωση. Κάντε κλικ στο κείμενο και γράψτε κι εσείς: κανείς δεν χρειάζεται να περιμένει και κανένα γράμμα δεν χάνεται.</p>
+              <p>Στον πίνακα βλέπετε τους δείκτες όλων με το όνομά τους. Μπορείτε να ακολουθήσετε κάποιο άτομο, να σχολιάσετε και να αντιδράσετε.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Μια σημείωση για όλους">
+            <div class="same" data-label="Κείμενο της σημείωσης, γράφουν και άλλοι σε αυτό" data-start="Το Σάββατο| επισκευάζουμε ό,τι φέρετε|." data-parts=" από τις 10 έως τις 4| στο παλιό αμαξοστάσιο του τραμ| Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.">Το Σάββατο από τις 10 έως τις 4 επισκευάζουμε ό,τι φέρετε στο παλιό αμαξοστάσιο του τραμ. Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Αντίδραση στη σημείωση" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Αντίχειρας πάνω</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Καρδιά</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Γιορτή</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ιδέα</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Παύση για τους άλλους" data-go="Συνέχεια για τους άλλους">Παύση για τους άλλους</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Η σύνδεση διακόπτεται.</span> <span>Εσείς συνεχίζετε να γράφετε.</span></h2>
+            <div>
+              <p>Ένας πίνακας που είναι ήδη ανοιχτός λειτουργεί και χωρίς σύνδεση. Οι αλλαγές σας περιμένουν στο πρόγραμμα περιήγησης και στέλνονται μόλις αποκατασταθεί η σύνδεση.</p>
+              <p>Διακόψτε τη σύνδεση, αλλάξτε κάτι στη δική σας πλευρά και συνδεθείτε ξανά.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Δύο οθόνες με τις ίδιες σημειώσεις" data-saved="Αποθηκεύτηκε" data-off="Offline" data-counts="Offline, 0 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 1 αντικείμενο δεν έχει αποθηκευτεί ακόμη|Offline, 2 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 3 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 4 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 5 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 6 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 7 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 8 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 9 αντικείμενα δεν έχουν αποθηκευτεί ακόμη" data-back="Γίνεται επανασύνδεση" data-text="Κείμενο της σημείωσης" data-new="Λάμπες για τα φωτιστικά|Γάλα|Χάρτινα ποτήρια">
+            <div class="device mine">
+              <p>Η οθόνη σας</p>
+              <p class="state" role="status">Αποθηκεύτηκε</p>
+              <ul><li class="straw">Καφές, δύο πακέτα</li><li class="mint">Κέικ με δαμάσκηνα, τρία ταψιά</li><li class="sky">Καλάι</li></ul>
+              <button type="button" class="more" hidden>Νέα σημείωση</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Διακοπή σύνδεσης" data-join="Σύνδεση ξανά" hidden>Διακοπή σύνδεσης</button>
+            </div>
+            <div class="device theirs">
+              <p>Η οθόνη της Aylin</p>
+              <p class="state">Αποθηκεύτηκε</p>
+              <ul><li class="straw">Καφές, δύο πακέτα</li><li class="mint">Κέικ με δαμάσκηνα, τρία ταψιά</li><li class="sky">Καλάι</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Εσείς συντονίζετε.</span> <span>Το Zukumi κρατάει τον χρόνο και μετράει τις ψήφους.</span></h2>
+            <div>
+              <p>Ετοιμάστε τα βήματα ενός workshop και ξεκινήστε τα ένα ένα: γράψιμο, ψηφοφορία, παρουσίαση. Το χρονόμετρο και το ζητούμενο φαίνονται στην οθόνη όλων.</p>
+              <p>Μέχρι το τέλος κάθε άτομο βλέπει μόνο τις δικές του ψήφους. Το Zukumi δεν δείχνει ποτέ ποιος ψήφισε τι.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Μια ψηφοφορία για δοκιμή" data-step="1" data-left="Ψήφοι που απομένουν: {n} από 3" data-done="Τελείωσαν: {n} από 4" data-over="Η ψηφοφορία έληξε." data-votes="0 ψήφοι|1 ψήφος|2 ψήφοι|3 ψήφοι|4 ψήφοι|5 ψήφοι|6 ψήφοι|7 ψήφοι|8 ψήφοι|9 ψήφοι" data-given="Η ψήφος δόθηκε. Απομένουν: {n} από 3." data-taken="Η ψήφος αναιρέθηκε. Απομένουν: {n} από 3." data-none="Δεν σας απομένουν ψήφοι." data-winner="Η ψηφοφορία έληξε. Στην πρώτη θέση: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Ζητούμενο</li><li>Ψηφοφορία</li><li>Κατάταξη</li></ol>
+              <p class="question">Τι επισκευάζουμε πρώτα;</p>
+              <div class="clock">
+                <p class="spoken">Απομένουν</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Παύση" data-go="Συνέχεια">Παύση</button>
+                <button type="button" class="longer">+1 λεπτό</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Κάθε άτομο έχει τρεις ψήφους, το πολύ μία ανά σημείωση.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Το μουσικό κουτί</span></li>
+                <li class="sky"><span>Η καφετιέρα</span></li>
+                <li class="mint"><span>Τρία ποδήλατα</span></li>
+                <li class="lilac"><span>Το ραδιόφωνο του 1974</span></li>
+                <li class="salmon"><span>Ένα τζιν</span></li>
+                <li class="straw"><span>Το ρολόι της γιαγιάς</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Έναρξη ψηφοφορίας" data-end="Λήξη ψηφοφορίας" data-again="Από την αρχή" hidden>Έναρξη ψηφοφορίας</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Ένα ολόκληρο έργο χωράει σε έναν πίνακα</h2>
+            <div>
+              <p>Συγκεντρώστε και ταξινομήστε ιδέες, πάρτε αποφάσεις και μοιράστε τις εργασίες χωρίς να αλλάξετε εργαλείο. Ένας πίνακας χωράει 20.000 αντικείμενα.</p>
+              <p>Αυτός είναι ένας πραγματικός πίνακας. Επιλέξτε τι θέλετε να δείτε.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Ένα ολόκληρο έργο χωράει σε έναν πίνακα" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Σημειώσεις, διάγραμμα ροής, εργασίες, πίνακας δεδομένων και νοητικός χάρτης για μια ημέρα επισκευών, όλα δίπλα δίπλα.">Όλος ο πίνακας</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Γράψτε, σχολιάστε και κυκλώστε με την πένα όσα ταιριάζουν μεταξύ τους.">Σημειώσεις</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Οι γραμμές σύνδεσης μένουν ενωμένες με το σχήμα όταν το μετακινείτε.">Διάγραμμα ροής</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Οι κάρτες έχουν προθεσμία και ένα υπεύθυνο άτομο. Ο Jonas μόλις επέλεξε μία.">Πίνακας Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Σχήματα μέσα σε ένα πλαίσιο γίνονται κάτοψη του αμαξοστασίου. Η Lotte δείχνει τον ελεύθερο χώρο.">Κάτοψη</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Οι γραμμές και οι στήλες μετακινούνται και πολλά άτομα γράφουν στα κελιά.">Πίνακας ειδών</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Το Tab προσθέτει ένα δευτερεύον θέμα, το Enter ένα θέμα στο ίδιο επίπεδο.">Νοητικός χάρτης</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Ένας πίνακας στο Zukumi με τίτλο «Ημέρα επισκευών»: αυτοκόλλητες σημειώσεις με πράγματα για επισκευή, ένα διάγραμμα ροής, ένας πίνακας Kanban, μια κάτοψη, ένας πίνακας δεδομένων και ένας νοητικός χάρτης. Επάνω του βρίσκονται οι δείκτες τριών άλλων ατόμων.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Ημέρα επισκευών</span></div>
+                <div class="part at-1 subtitle"><span class="f-16">Σάββατο 16 Ιανουαρίου, 10:00–16:00, στο παλιό αμαξοστάσιο του τραμ</span></div>
+                <div class="part at-2 heading"><span class="f-18">Τι θα φέρει ο κόσμος</span></div>
+                <div class="part at-3 paper straw"><span class="f-18">Τοστιέρες. Όλο τοστιέρες.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-18">Το φωτιστικό με την κακή επαφή</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-17">Ένα μουσικό κουτί που παίζει πολύ αργά</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-20">Τζιν σκισμένο στο γόνατο</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-20">Ένα ραδιόφωνο του 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-18">Ποδήλατα, αλλά μόνο σκασμένα λάστιχα</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-15">Το ρολόι της γιαγιάς. Είναι πιο ψηλό από μένα</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Ποιος ξέρει να τα φτιάχνει;</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Πώς γίνεται</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Πάρτε αριθμό</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Πείτε τι χάλασε</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Σώζεται;</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Επισκευάστε το μαζί</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Δοκιμάστε το</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Κουτί με ανταλλακτικά</span></div>
+                <div class="part at-20 caption"><span class="f-11">ναι</span></div>
+                <div class="part at-21 caption"><span class="f-11">όχι</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Μέχρι το Σάββατο</span></div>
+                <div class="part at-23 column"><span class="f-11">Εκκρεμούν</span></div>
+                <div class="part at-24 column"><span class="f-11">Σε εξέλιξη</span></div>
+                <div class="part at-25 column"><span class="f-11">Ολοκληρώθηκαν</span></div>
+                <div class="part at-26 card straw"><span class="f-10">Δανεισμός 40 καρεκλών από το σχολείο</span><small>8 Ιαν 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Εκτύπωση αριθμών</span><small>14 Ιαν 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Τακτοποίηση κουτιού με βίδες</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Εύρεση δεύτερης ραπτομηχανής</span><small>12 Ιαν 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Παραλαβή κλειδιού αμαξοστασίου</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Αμαξοστάσιο, ισόγειο</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Ηλεκτρικά</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Ξύλινα</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Ραπτική</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Ποδήλατα</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Καφές και κέικ</span></div>
+                <div class="part at-39 box white"><span class="f-13">Πόρτα</span></div>
+                <div class="part at-40 heading"><span class="f-18">Στον πάγκο</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Τι</span><span class="f-11">Πόσο</span><span class="f-11">Ποιος</span><span class="f-11">Σούπα</span><span class="f-11">2 κατσαρόλες</span><span class="f-11">Lotte</span><span class="f-11">Κέικ με δαμάσκηνα</span><span class="f-11">3 ταψιά</span><span class="f-11">Jonas</span><span class="f-11">Καφές</span><span class="f-11">μέχρι να τελειώσει</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-10">Λαχανόκηποι</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Στόμα με στόμα</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Ενημέρωση</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Αφίσες</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Τοπική εφημερίδα</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Είσοδοι κτιρίων</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Βιτρίνα φούρνου</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Ημέρα επισκευών</b><small>Προσωπικά</small></span><small>Αποθηκεύτηκε</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Εσείς</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Κοινή χρήση</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Επιλογή</span></span><span class="tool"><i></i><span class="f-12">Σημείωση</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Κείμενο</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Σχήμα</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-8">Γραμμή σύνδεσης</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Πένα</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Σχόλιο</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Άλλα</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Σημειώσεις, διάγραμμα ροής, εργασίες, πίνακας δεδομένων και νοητικός χάρτης για μια ημέρα επισκευών, όλα δίπλα δίπλα.</p><p class="small">Παράδειγμα πίνακα «Ημέρα επισκευών»</p></figcaption>
+          </figure>
+          <h3 class="more-title">Τι άλλο περιλαμβάνεται</h3>
+          <dl class="also">
+            <div><dt>Εκδόσεις</dt><dd>Επιστρέψτε σε μια προηγούμενη κατάσταση του πίνακα.</dd></div>
+            <div><dt>Αναζήτηση</dt><dd>Βρείτε ένα κείμενο στον πίνακα ή σε όλους τους πίνακές σας.</dd></div>
+            <div><dt>Εξαγωγή</dt><dd>Πάρτε μαζί τη δουλειά σας ως PDF, PNG, SVG, CSV ή αρχείο πίνακα.</dd></div>
+            <div><dt>Πρότυπα</dt><dd>Ξεκινήστε με έναν έτοιμο πίνακα ή αποθηκεύστε τον δικό σας ως πρότυπο.</dd></div>
+            <div><dt>Παρουσίαση</dt><dd>Κάθε πλαίσιο γίνεται διαφάνεια και οι άλλοι παρακολουθούν.</dd></div>
+            <div><dt>Επισκέπτες</dt><dd>Προσκαλέστε άτομα με έναν σύνδεσμο που μπορείτε να ανακαλέσετε.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Δεν κοστίζει τίποτα.</span> <span>Διατηρείτε την ανεξαρτησία σας.</span></h2>
+          <div>
+            <p>Το Zukumi είναι λογισμικό ανοιχτού κώδικα με άδεια Apache-2.0. Μπορείτε να το χρησιμοποιείτε, να το τροποποιείτε και να το διανέμετε, και για εμπορικούς σκοπούς.</p>
+            <p>Το Zukumi το λειτουργείτε εσείς. Κανένας πάροχος δεν μπορεί να το κλείσει, να αυξήσει την τιμή ή να δει τους πίνακές σας.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Τι λείπει ακόμη</h2>
+            <div>
+              <p><strong>Μη χρησιμοποιείτε ακόμη το Zukumi σε δίκτυο ή με πραγματικά δεδομένα.</strong></p>
+              <ul>
+                <li>Το Zukumi λειτουργεί μόνο στον δικό σας υπολογιστή, όχι ακόμη σε διακομιστή για άλλους.</li>
+                <li>Δεν υπάρχει πραγματική σύνδεση με λογαριασμό, επιλέγετε ένα φανταστικό πρόσωπο.</li>
+                <li>Οι λογαριασμοί μπορούν να κλειδωθούν, όχι να διαγραφούν.</li>
+                <li>Την ασφάλεια την έχουν ελέγξει πράκτορες τεχνητής νοημοσύνης, αλλά ακόμη κανένας ειδικός.</li>
+                <li>Κανείς δεν το έχει δοκιμάσει ακόμη χειροκίνητα στο Safari, με πραγματικό αναγνώστη οθόνης ή σε tablet.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Όλα τα γνωστά προβλήματα (στα αγγλικά)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Ξεκινήστε και πάρτε μέρος</h2>
+          <div>
+            <p>Χρειάζεστε Git και Docker με Docker Compose. Μετά αρκούν τρεις εντολές.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Οι τρεις εντολές στο GitHub (στα αγγλικά)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Αναφορά προβλήματος ή πρόταση</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Εγκατάσταση του έργου και αλλαγές στον κώδικα</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Εμπιστευτική αναφορά ευπάθειας</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Το Zukumi διατίθεται με άδεια <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Η γραμματοσειρά είναι η Figtree, με άδεια <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Στα ιαπωνικά zu σημαίνει σχέδιο και kumi σημαίνει ομάδα. Από τα δύο φτιάξαμε το Zukumi.</p>
+          <p>Τα κείμενα και οι εικόνες αυτού του ιστοτόπου δημιουργήθηκαν με τεχνητή νοημοσύνη, το ίδιο και η μετάφραση.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Νομική ανακοίνωση (Αγγλικά)</a></li>
+          <li><a href="../privacy/" hreflang="en">Πολιτική απορρήτου (Αγγλικά)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

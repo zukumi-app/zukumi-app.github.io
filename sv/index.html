@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="sv" dir="ltr" id="sv" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, en online-whiteboard med öppen källkod</title>
+    <link rel="canonical" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Flera personer skriver samtidigt på samma tavla. Gratis, med öppen källkod och med europeisk rätt i åtanke.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, en online-whiteboard med öppen källkod">
+    <meta property="og:description" content="Flera personer skriver samtidigt på samma tavla. Gratis, med öppen källkod och med europeisk rätt i åtanke.">
+    <meta property="og:url" content="https://zukumi.app/sv/">
+    <meta property="og:locale" content="sv">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="En petrolblå tavla med klisterlappar och tre personers pekare, bredvid logotypen och de engelska orden: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../sv/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Kapitel</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Kapitel">
+        <ul>
+          <li><a href="#hidden">Skriv dolt</a></li>
+          <li><a href="#law">EU-rätt</a></li>
+          <li><a href="#together">Tillsammans</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">På tavlan</a></li>
+          <li><a href="#free">Gratis</a></li>
+          <li><a href="#missing">Det som saknas</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Språk">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Svenska</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv" aria-current="page">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">En maskin har översatt den här sidan, och ingen med svenska som modersmål har läst den än. Själva Zukumi finns hittills bara på engelska och tyska. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>En online-whiteboard för team. <span>Gratis och med öppen källkod.</span> <span>Du bestämmer var dina data lagras.</span></h1>
+          <p>Samla idéer, planera och håll workshoppar tillsammans, alla på samma tavla samtidigt.</p>
+          <p>Vi sätter europeisk rätt i centrum, i första hand dataskydd och tillgänglighet.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Visa på GitHub</a>
+            <a class="button quiet" href="#start">Kom igång</a>
+          </p>
+          <p class="small">Version 0.1.0 är till för att provas. <a href="#missing">Det som saknas</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Demotavla att prova" data-text="Lappens text" data-move="Flytta lappen, även med piltangenterna" data-moved="Lappen har flyttats" data-typed="En radio från 1974|Jeans, trasiga vid knät">
+          <div class="frame" aria-hidden="true"><span>Före lördag</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Flytta lappen, även med piltangenterna"></button><div class="text">Brödrostar. Alltid brödrostar.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Flytta lappen, även med piltangenterna"></button><div class="text">En speldosa som går för långsamt</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Flytta lappen, även med piltangenterna"></button><div class="text">Vem tar med verktyg?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Flytta lappen, även med piltangenterna"></button><div class="text">Kaffe och kaka</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Flytta lappen, även med piltangenterna"></button><div class="text">Hitta en symaskin till</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Flytta lappen, även med piltangenterna"></button><div class="text">En radio från 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Ny lapp</button>
+          <button type="button" class="pause" data-pause="Pausa de andra" data-go="Låt de andra fortsätta">Pausa de andra</button>
+          <button type="button" class="depth" aria-pressed="true">3D-lappar</button>
+          <p>Prova: dra lapparna och skriv på dem. Det här är en demo, ingenting lämnar din webbläsare.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Först skriver alla var för sig.</span> <span>Sedan ser alla allt.</span></h2>
+            <div>
+              <p>Idéerna styrs inte av vem som skriver först eller hörs mest. I en dold runda ser de andra bara baksidan av din lapp tills alla lappar visas samtidigt.</p>
+              <p>Du väljer om det ska stå namn på lapparna efteråt. I en anonym runda sparar Zukumi inte vem som skrev vad.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Din lapp" data-hidden="Dold lapp" data-counts="0 lappar|1 lapp|2 lappar|3 lappar|4 lappar|5 lappar|6 lappar|7 lappar|8 lappar|9 lappar" data-shown="Alla 8 visas">
+            <div class="strip">
+              <p class="task">Vad ska vi göra annorlunda nästa gång?</p>
+              <p class="count">Alla 8 visas</p>
+              <button type="button" class="reveal" data-reveal="Visa alla" data-again="Dölj igen" hidden>Visa alla</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Börja med kaffet, inte med skruvarna</div><p>Du</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Två personer vid sybordet</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Mer ljus längst in</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Ett lugnt hörn</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Ta med egen mugg</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Fler muggar till kaffet</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">En större skylt för numren</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Börja en timme senare</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Ingen ser vem som skriver var</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Vem tittar?</legend>
+                <label><input type="radio" name="view" value="own" checked>Du</label>
+                <label><input type="radio" name="view" value="others">De andra</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Pausa de andra" data-go="Låt de andra fortsätta" hidden>Pausa de andra</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Servern skickar inte dolda texter till någon annan innan de visas. Den som driver servern kan läsa dem.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Europeisk rätt i åtanke.</span> <span>Dina data stannar hos dig.</span> <span>Ingen behöver en mus.</span></h2>
+            <div>
+              <p>Det EU kräver i fråga om dataskydd och tillgänglighet är med och avgör vad vi bygger och i vilken ordning.</p>
+              <p>Prova direkt här: först tavlan utan mus, sedan behörigheterna till en tavla.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Lägg undan musen</h3>
+            <p>Zukumi visar samma tavla på två sätt: som en yta med lappar och som en lista. En ändring på ena stället syns direkt på det andra. I båda kan du skriva, flytta och rösta med tangentbordet.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Tavla och lista att prova med tangentbordet" data-solved="”Hämta nyckeln” är klar, både på tavlan och i listan." data-note="Lapp, {color}: {text}. I ”{frame}”, {n} av {count}." data-outside="Lapp, {color}: {text}. Utanför ramarna." data-selected="{note} Markerad, piltangenterna flyttar den." data-released="{note} Inte längre markerad." data-first="Ingenting är markerat. Blanksteg markerar lappen." data-moved="”{text}” ligger nu i ”{frame}”." data-writing="Du skriver i lappen. Avsluta med Esc." data-added="En lapp har lagts till bredvid ”{text}”." data-empty="Tom lapp" data-move="Flytta till ”{frame}”" data-straw="gul" data-sky="blå" data-mint="grön" data-lilac="lila">
+            <div class="goal">
+              <p data-task="Flytta ”Hämta nyckeln” till ”Klart”, utan mus.">Flytta ”Hämta nyckeln” till ”Klart”, utan mus.</p>
+              <button type="button" class="begin" data-start="Starta" data-again="En gång till" hidden>Starta</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Att göra</span></div>
+                <div class="lane done" data-frame="done"><span>Klart</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Låna 40 stolar</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Hämta nyckeln</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Skriv ut numren</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Boka hallen</span></div>
+              </div>
+              <div class="outline">
+                <h4>Lista</h4>
+                <p id="list-open">Att göra</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Låna 40 stolar</li><li>Hämta nyckeln</li><li>Skriv ut numren</li></ul>
+                <p id="list-done">Klart</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Boka hallen</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Text för skärmläsare</b><p>Tryck på ”Starta” eller på tangenterna nedan.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tabb</button><span>nästa</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Blanksteg</button><span>markera</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>flytta</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Retur</button><span>skriv</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>ny lapp</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Du bestämmer vem som ser vad</h2>
+              <div>
+                <p>Varje tavla har sina egna behörigheter. Välj vad Jonas får göra och titta på hans skärm.</p>
+                <p>Tavlans historik noterar varje ändring av åtkomsten. Den noterar inte hur mycket var och en har arbetat.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Åtkomst för Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich har ingen åtkomst">Ingen åtkomst</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich kan visa tavlan">Kan visa</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich kan kommentera" checked>Kan kommentera</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich kan redigera tavlan">Kan redigera</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Det Jonas ser</p>
+                <div class="window">
+                  <p class="shut">Du har inte längre åtkomst till den här tavlan.</p>
+                  <div class="open-board">
+                    <p class="title">Fixardag</p>
+                    <div class="slip straw">Brödrostar. Alltid brödrostar.</div>
+                    <div class="slip sky">Vem tar med verktyg?</div>
+                    <div class="slip mint">Kaffe och kaka</div>
+                    <div class="slip white own">En radio från 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Jag har en verktygslåda till.</p>
+                    <p class="only">Du kan bara titta på den här tavlan.</p>
+                    <p class="write">Skriv en kommentar</p>
+                    <ul class="toolbar"><li>Lapp</li><li>Text</li><li>Form</li><li>Penna</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Tavlans historik</p>
+                <ol data-by="Du, {time}"><li>Jonas Perlich kan kommentera<span>Du</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Det du tar bort finns inte kvar för alltid</h3>
+              <p>Dra reglaget genom dagarna och se vad som är borta för gott. Administratörer kan förkorta vissa av tiderna.</p>
+            </div>
+            <div class="keep" data-day="Dag {n}" data-gone="raderat">
+              <div class="days" hidden>
+                <label for="days">Dagar</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Logg över ändringarna</span><i aria-hidden="true"></i><b>7 dagar</b></li>
+                <li class="d30" data-days="30"><span>Tavlor i papperskorgen</span><i aria-hidden="true"></i><b>30 dagar</b></li>
+                <li class="d30" data-days="30"><span>Borttagna lappar och kommentarer</span><i aria-hidden="true"></i><b>30 dagar</b></li>
+                <li class="d30" data-days="30"><span>Versioner utan namn</span><i aria-hidden="true"></i><b>30 dagar</b></li>
+                <li class="d30" data-days="30"><span>Utgångna länkar och deras gäster</span><i aria-hidden="true"></i><b>30 dagar</b></li>
+                <li class="d90" data-days="90"><span>Aviseringar</span><i aria-hidden="true"></i><b>90 dagar</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Vad Zukumi gör för det</h3>
+              <ul><li>Zukumi hämtar ingenting från andra företag och har inga spårare.</li><li>Pekare och närvaro sparas aldrig. Ingen kan få enskilda personer utvärderade, inte ens administratörer.</li><li>Administratörer måste ange ett skäl innan de öppnar en tavla som tillhör ett team där de inte är med. Åtkomsten gäller i 60 minuter och står i granskningsloggen.</li><li>Text har en kontrast på minst 4,5:1. Ett test kontrollerar varje färgpar.</li></ul>
+              <p><strong>Europeisk rätt är vårt mål. Ingen har certifierat Zukumi.</strong> <a href="#missing">Det som saknas</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Alla skriver samtidigt, till och med i samma mening.</h2>
+            <div>
+              <p>Tre personer arbetar med den här lappen just nu. Klicka i texten och skriv med, ingen behöver vänta och ingen bokstav går förlorad.</p>
+              <p>På tavlan ser du allas pekare med namn. Du kan följa någon, kommentera och reagera.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="En lapp för alla">
+            <div class="same" data-label="Lappens text, andra skriver också i den" data-start="På lördag| lagar vi det du tar med dig|." data-parts=" kl. 10–16| till den gamla spårvagnshallen| Brödrostar, lampor, till och med speldosor.">På lördag kl. 10–16 lagar vi det du tar med dig till den gamla spårvagnshallen. Brödrostar, lampor, till och med speldosor.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagera på lappen" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tummen upp</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjärta</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fira</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pausa de andra" data-go="Låt de andra fortsätta">Pausa de andra</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Anslutningen bryts.</span> <span>Du fortsätter skriva.</span></h2>
+            <div>
+              <p>En öppen tavla fungerar även utan anslutning. Dina ändringar väntar i webbläsaren och skickas så snart anslutningen är tillbaka.</p>
+              <p>Bryt anslutningen, ändra något på din sida och anslut igen.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Två skärmar med samma lappar" data-saved="Sparat" data-off="Offline" data-counts="Offline, 0 objekt inte sparade än|Offline, 1 objekt inte sparat än|Offline, 2 objekt inte sparade än|Offline, 3 objekt inte sparade än|Offline, 4 objekt inte sparade än|Offline, 5 objekt inte sparade än|Offline, 6 objekt inte sparade än|Offline, 7 objekt inte sparade än|Offline, 8 objekt inte sparade än|Offline, 9 objekt inte sparade än" data-back="Återansluter" data-text="Lappens text" data-new="Glödlampor till lamporna|Mjölk|Pappersmuggar">
+            <div class="device mine">
+              <p>Din skärm</p>
+              <p class="state" role="status">Sparat</p>
+              <ul><li class="straw">Kaffe, två paket</li><li class="mint">Plommonkaka, tre plåtar</li><li class="sky">Lödtenn</li></ul>
+              <button type="button" class="more" hidden>Ny lapp</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Bryt anslutningen" data-join="Anslut igen" hidden>Bryt anslutningen</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylins skärm</p>
+              <p class="state">Sparat</p>
+              <ul><li class="straw">Kaffe, två paket</li><li class="mint">Plommonkaka, tre plåtar</li><li class="sky">Lödtenn</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Du leder.</span> <span>Zukumi håller tiden och räknar rösterna.</span></h2>
+            <div>
+              <p>Förbered stegen i en workshop och starta sedan ett i taget: skriva, rösta, presentera. Timern och uppdraget syns på allas skärmar.</p>
+              <p>Fram till slutet ser alla bara sina egna röster. Zukumi visar aldrig vem som har röstat på vad.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="En omröstning att prova" data-step="1" data-left="{n} av 3 röster kvar" data-done="Klara: {n} av 4" data-over="Omröstningen är avslutad." data-votes="0 röster|1 röst|2 röster|3 röster|4 röster|5 röster|6 röster|7 röster|8 röster|9 röster" data-given="Du har lagt en röst, {n} av 3 kvar." data-taken="Du har tagit tillbaka en röst, {n} av 3 kvar." data-none="Du har inga röster kvar." data-winner="Omröstningen är avslutad. Överst: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Uppdrag</li><li>Omröstning</li><li>Rankning</li></ol>
+              <p class="question">Vad lagar vi först?</p>
+              <div class="clock">
+                <p class="spoken">Tid kvar</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pausa" data-go="Fortsätt">Pausa</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Alla har tre röster, högst en per lapp.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Speldosan</span></li>
+                <li class="sky"><span>Kaffebryggaren</span></li>
+                <li class="mint"><span>Tre cyklar</span></li>
+                <li class="lilac"><span>Radion från 1974</span></li>
+                <li class="salmon"><span>Ett par jeans</span></li>
+                <li class="straw"><span>Mormors klocka</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Starta omröstning" data-end="Avsluta omröstning" data-again="Börja om" hidden>Starta omröstning</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Allt för ett projekt får plats på en tavla</h2>
+            <div>
+              <p>Samla, sortera, besluta och dela ut uppgifterna utan att byta verktyg. På en tavla får 20 000 objekt plats.</p>
+              <p>Det här är en riktig tavla. Välj vad du vill titta på.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Allt för ett projekt får plats på en tavla" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Lappar, ett flödesschema, uppgifter, en tabell och en tankekarta för en fixardag, sida vid sida.">Hela tavlan</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Skriv, kommentera och ringa in med pennan det som hör ihop.">Lappar</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Kopplingarna sitter kvar när du flyttar en form.">Flödesschema</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Korten har ett förfallodatum och någon som ansvarar för dem. Jonas har just markerat ett kort.">Kanban-tavla</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Former i en ram blir en plan över hallen. Lotte pekar på den lediga ytan.">Planritning</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Rader och kolumner går att flytta, och flera personer skriver i cellerna.">Tabell</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tabb lägger till ett underämne, Retur ett ämne bredvid.">Tankekarta</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="En tavla i Zukumi som heter Fixardag: klisterlappar med saker att laga, ett flödesschema, en Kanban-tavla, en planritning, en tabell och en tankekarta. Tre andra personer har sina pekare på den.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Fixardag</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Lördag 16 januari kl. 10–16 i den gamla spårvagnshallen</span></div>
+                <div class="part at-2 heading"><span class="f-18">Det folk tar med sig</span></div>
+                <div class="part at-3 paper straw"><span class="f-20">Brödrostar. Alltid brödrostar.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-18">Lampan med glappkontakt</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-18">En speldosa som går för långsamt</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-24">Jeans, trasiga vid knät</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">En radio från 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-18">Cyklar, men bara punkteringar</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Mormors golvur. Det är högre än jag</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Vem kan laga sånt här?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Så går det till</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Ta en nummerlapp</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Säg vad som är trasigt</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Går den att rädda?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Laga tillsammans</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Testa</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Låda med reservdelar</span></div>
+                <div class="part at-20 caption"><span class="f-11">ja</span></div>
+                <div class="part at-21 caption"><span class="f-11">nej</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Före lördag</span></div>
+                <div class="part at-23 column"><span class="f-11">Att göra</span></div>
+                <div class="part at-24 column"><span class="f-11">Pågår</span></div>
+                <div class="part at-25 column"><span class="f-11">Klart</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Låna 40 stolar av skolan</span><small>8 jan. 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Skriv ut numren</span><small>14 jan. 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Sortera skruvlådan</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Hitta en symaskin till</span><small>12 jan. 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Hämta nyckeln till hallen</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Hallen, bottenvåningen</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">El</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Trä</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Sömnad</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Cyklar</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Kaffe och kaka</span></div>
+                <div class="part at-39 box white"><span class="f-13">Dörr</span></div>
+                <div class="part at-40 heading"><span class="f-18">Vid disken</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Vad</span><span class="f-11">Hur mycket</span><span class="f-11">Vem</span><span class="f-11">Soppa</span><span class="f-11">2 grytor</span><span class="f-11">Lotte</span><span class="f-11">Plommonkaka</span><span class="f-11">3 plåtar</span><span class="f-11">Jonas</span><span class="f-11">Kaffe</span><span class="f-11">tills det tar slut</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Kolonilotter</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Mun till mun</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Sprid ordet</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Affischer</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Lokaltidningen</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Trapphus</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Bageriet</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Fixardag</b><small>Personligt</small></span><small>Sparat</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Du</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Dela</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Markera</span></span><span class="tool"><i></i><span class="f-12">Lapp</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Text</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Form</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Koppling</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Penna</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Kommentar</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Mer</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66 %</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Lappar, ett flödesschema, uppgifter, en tabell och en tankekarta för en fixardag, sida vid sida.</p><p class="small">Exempeltavlan ”Fixardag”</p></figcaption>
+          </figure>
+          <h3 class="more-title">Det här ingår också</h3>
+          <dl class="also">
+            <div><dt>Versioner</dt><dd>Gå tillbaka till en tidigare version av tavlan.</dd></div>
+            <div><dt>Sök</dt><dd>Hitta en text på tavlan eller i alla dina tavlor.</dd></div>
+            <div><dt>Export</dt><dd>Ta med dig ditt arbete som PDF, PNG, SVG, CSV eller tavelfil.</dd></div>
+            <div><dt>Mallar</dt><dd>Börja med en färdig tavla eller spara din egen som mall.</dd></div>
+            <div><dt>Presentera</dt><dd>Varje ram blir en bild, och de andra följer med.</dd></div>
+            <div><dt>Gäster</dt><dd>Bjud in personer med en länk som du kan återkalla.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Det kostar ingenting.</span> <span>Du förblir oberoende.</span></h2>
+          <div>
+            <p>Zukumi har öppen källkod under licensen Apache-2.0. Du får använda, ändra och sprida det vidare, även kommersiellt.</p>
+            <p>Du driver Zukumi själv. Ingen leverantör kan stänga av det, höja priset eller titta i dina tavlor.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Det som saknas</h2>
+            <div>
+              <p><strong>Kör inte Zukumi i ett nätverk eller med riktiga data än.</strong></p>
+              <ul>
+                <li>Än så länge körs Zukumi bara på din egen dator, inte på en server för andra.</li>
+                <li>Det finns ingen riktig inloggning, du väljer en påhittad person.</li>
+                <li>Konton kan låsas men inte raderas.</li>
+                <li>AI-agenter har granskat säkerheten, men ingen mänsklig expert har gjort det än.</li>
+                <li>Ingen har provat det för hand i Safari, med en riktig skärmläsare eller på en surfplatta.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Alla kända problem (på engelska)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Kom igång och var med</h2>
+          <div>
+            <p>Du behöver Git och Docker med Docker Compose. Sedan räcker det med tre kommandon.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">De tre kommandona på GitHub (på engelska)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Rapportera ett problem eller föreslå något</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Sätt upp projektet och ändra i koden</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Rapportera en sårbarhet i förtroende</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi är licensierat under <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Typsnittet är Figtree, under <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Zu är japanska för teckning, kumi för grupp. Av de två orden har vi satt ihop Zukumi.</p>
+          <p>Texterna och bilderna på den här webbplatsen har gjorts med AI, och det har översättningen också.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Juridisk information (engelska)</a></li>
+          <li><a href="../privacy/" hreflang="en">Integritetspolicy (engelska)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

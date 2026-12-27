@@ -1,0 +1,19 @@
+{
+  "aboutTextTitle": "Über diesen Text",
+  "aboutText": "Dieser Datenschutzhinweis wurde mit KI erstellt und übersetzt.",
+  "notFound": "Diese Seite gibt es nicht",
+  "toStart": "Zur Startseite",
+  "legalPath": "impressum",
+  "responsible": "Verantwortlich für diese Webseite",
+  "contactTitle": "Kontakt",
+  "privacyPath": "datenschutz",
+  "privacyUs": "Wir setzen keine Cookies und zählen niemanden. Dieser Text gilt für die Webseite, nicht für die Anwendung Zukumi.",
+  "privacyLanguage": "Die Startseite schaut in die Spracheinstellung Ihres Browsers, um eine passende Sprache zu wählen. Wechseln Sie die Sprache selbst, merkt sich Ihr Browser diese Wahl. Sie bleibt auf Ihrem Gerät, bis Sie die Daten dieser Webseite im Browser löschen.",
+  "hostingTitle": "Hosting bei GitHub",
+  "hosting": "Diese Webseite liegt bei GitHub Pages, einem Dienst von GitHub. Rufen Sie eine Seite auf, speichert GitHub Ihre IP-Adresse aus Sicherheitsgründen, auch wenn Sie dort kein Konto haben.",
+  "hostingMore": "Was GitHub sonst mit Daten macht, steht in der {statement}. Sie gilt auch, wenn Sie einem Link zu GitHub folgen.",
+  "statement": "Datenschutzerklärung von GitHub (Englisch)",
+  "rightsTitle": "Ihre Rechte",
+  "rights": "Sie können Auskunft über Ihre Daten verlangen, sie berichtigen, löschen oder einschränken lassen und der Nutzung widersprechen. Außerdem können Sie sich bei einer Datenschutzbehörde beschweren.",
+  "rightsContact": "Wer verantwortlich ist, steht im {legal}."
+}

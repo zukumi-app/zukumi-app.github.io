@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{lang}}" dir="{{dir}}" id="{{lang}}">
+<html lang="{{lang}}" dir="{{dir}}" id="{{lang}}" data-letters="{{letters}}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,7 +14,7 @@
     <link rel="icon" href="{{up}}img/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="icon" href="{{up}}img/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="{{up}}img/apple-touch-icon.png">
-    <link rel="preload" href="{{up}}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+{{preload}}
     <link rel="stylesheet" href="{{up}}style.css">
     <script src="{{up}}choice.js" defer></script>
 {{demos}}
@@ -28,12 +28,10 @@
         </picture>
       </a>
 {{chapters}}      <nav aria-label="{{languages}}">
-        <ul class="languages">
 {{switch}}
-        </ul>
       </nav>
     </header>
-
+{{note}}
     <main>
 {{content}}    </main>
 
@@ -46,8 +44,8 @@
           <p>{{writtenByAi}}</p>
         </div>
         <ul>
-          <li><a href="{{legalHref}}">{{legalTitle}}</a></li>
-          <li><a href="{{privacyHref}}">{{privacyTitle}}</a></li>
+          <li><a href="{{legalHref}}"{{legalLang}}>{{legalTitle}}{{inEnglish}}</a></li>
+          <li><a href="{{privacyHref}}"{{legalLang}}>{{privacyTitle}}{{inEnglish}}</a></li>
         </ul>
       </div>
     </footer>

@@ -38,7 +38,7 @@ const notes = [...list.children].map((row, index) => {
 });
 
 const votesLeft = () => perPerson - notes.filter(({ hasMine }) => hasMine).length;
-const votesText = (count) => (count === 1 ? texts.one : texts.many.replace('{n}', String(count)));
+const votesText = (count) => texts.votes.split('|')[count];
 
 function draw() {
   session.dataset.step = String(step);
