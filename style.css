@@ -2359,6 +2359,11 @@ h2 span {
   forced-color-adjust: none;
 }
 
+.moves .scene {
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
 .scene .part {
   position: absolute;
   top: calc(var(--y) * var(--u));
@@ -3183,11 +3188,6 @@ ul {
 
   .ready .leaf {
     transition: transform 620ms cubic-bezier(0.3, 0.7, 0.2, 1);
-  }
-
-  .moves .scene {
-    transition: 900ms cubic-bezier(0.5, 0, 0.2, 1);
-    transition-property: width, transform;
   }
 
   .cable i {
