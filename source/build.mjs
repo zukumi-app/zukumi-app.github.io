@@ -194,7 +194,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
       legalLang: legalLanguage === language ? '' : ` hreflang="${source}"`,
       inEnglish: legalLanguage === language ? '' : ` (${escape(english)})`,
       note: original === undefined
-        ? `    <p class="translated">${values.translated} <a href="${to(page, first)}" lang="${source}" hreflang="${source}">${first.name}</a></p>\n`
+        ? `          <p>${values.translated} <a href="${to(page, first)}" lang="${source}" hreflang="${source}">${first.name}</a></p>\n`
         : '',
       title: page === 'home' ? values.title : `${values[`${page}Title`]} – Zukumi`,
       status: values.status
