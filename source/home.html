@@ -31,6 +31,42 @@
         <p class="spoken" role="status"></p>
       </section>
 
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{allTitle}}</h2>
+            <div>
+              <p>{{all}}</p>
+              <p>{{allHint}}</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="{{allTitle}}" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="{{aboutAll}}">{{partAll}}</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="{{aboutNotes}}">{{partNotes}}</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="{{aboutFlow}}">{{partFlow}}</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="{{aboutKanban}}">{{partKanban}}</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="{{aboutPlan}}">{{partPlan}}</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="{{aboutTable}}">{{partTable}}</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="{{aboutMap}}">{{partMap}}</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+{{scene}}
+            </div>
+            <figcaption><p class="about" role="status">{{aboutAll}}</p><p class="small">{{boardCaption}}</p></figcaption>
+          </figure>
+          <h3 class="more-title">{{moreTitle}}</h3>
+          <dl class="also">
+            <div><dt>{{versionsTitle}}</dt><dd>{{versions}}</dd></div>
+            <div><dt>{{searchTitle}}</dt><dd>{{search}}</dd></div>
+            <div><dt>{{exportTitle}}</dt><dd>{{export}}</dd></div>
+            <div><dt>{{templatesTitle}}</dt><dd>{{templates}}</dd></div>
+            <div><dt>{{presentTitle}}</dt><dd>{{present}}</dd></div>
+            <div><dt>{{guestsTitle}}</dt><dd>{{guests}}</dd></div>
+          </dl>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -283,42 +319,6 @@
             </div>
             <p class="spoken said-vote" role="status"></p>
           </div>
-        </div>
-      </section>
-
-      <section class="everything" id="everything">
-        <div class="wide">
-          <div class="lead">
-            <h2>{{allTitle}}</h2>
-            <div>
-              <p>{{all}}</p>
-              <p>{{allHint}}</p>
-            </div>
-          </div>
-          <div class="parts" role="group" aria-label="{{allTitle}}" hidden>
-            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="{{aboutAll}}">{{partAll}}</button>
-            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="{{aboutNotes}}">{{partNotes}}</button>
-            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="{{aboutFlow}}">{{partFlow}}</button>
-            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="{{aboutKanban}}">{{partKanban}}</button>
-            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="{{aboutPlan}}">{{partPlan}}</button>
-            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="{{aboutTable}}">{{partTable}}</button>
-            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="{{aboutMap}}">{{partMap}}</button>
-          </div>
-          <figure class="shot">
-            <div class="stage">
-{{scene}}
-            </div>
-            <figcaption><p class="about" role="status">{{aboutAll}}</p><p class="small">{{boardCaption}}</p></figcaption>
-          </figure>
-          <h3 class="more-title">{{moreTitle}}</h3>
-          <dl class="also">
-            <div><dt>{{versionsTitle}}</dt><dd>{{versions}}</dd></div>
-            <div><dt>{{searchTitle}}</dt><dd>{{search}}</dd></div>
-            <div><dt>{{exportTitle}}</dt><dd>{{export}}</dd></div>
-            <div><dt>{{templatesTitle}}</dt><dd>{{templates}}</dd></div>
-            <div><dt>{{presentTitle}}</dt><dd>{{present}}</dd></div>
-            <div><dt>{{guestsTitle}}</dt><dd>{{guests}}</dd></div>
-          </dl>
         </div>
       </section>
 
