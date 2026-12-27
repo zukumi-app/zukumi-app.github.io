@@ -73,11 +73,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Раздели">
         <ul>
           <li><a href="#everything">На дъската</a></li>
-          <li><a href="#hidden">Скрито писане</a></li>
-          <li><a href="#law">Право на ЕС</a></li>
           <li><a href="#together">Заедно</a></li>
+          <li><a href="#hidden">Скрито писане</a></li>
           <li><a href="#offline">Офлайн</a></li>
           <li><a href="#workshop">Уъркшоп</a></li>
+          <li><a href="#law">Право на ЕС</a></li>
           <li><a href="#free">Безплатно</a></li>
           <li><a href="#missing">Какво липсва</a></li>
         </ul>
@@ -244,6 +244,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Всички пишат едновременно, дори в едно и също изречение.</h2>
+            <div>
+              <p>В момента трима души работят по тази бележка. Щракнете в текста и пишете заедно с тях: не се налага никой да чака и нито една буква не се губи.</p>
+              <p>На дъската виждате курсорите на всички с имената им. Можете да следвате някого, да коментирате и да реагирате.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Бележка за всички">
+            <div class="same" data-label="Текст на бележката, в която пишат и други" data-start="В събота| поправяме това, което донесете|." data-parts=" от 10 до 16 часа| в старото трамвайно депо| Тостери, лампи, дори музикални кутийки.">В събота от 10 до 16 часа поправяме това, което донесете в старото трамвайно депо. Тостери, лампи, дори музикални кутийки.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Реакция на бележката" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Палец нагоре</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Сърце</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Празнуване</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Идея</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Пауза за другите" data-go="Другите да продължат">Пауза за другите</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -286,6 +311,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Преди разкриването сървърът не изпраща скритите текстове на никой друг. Който поддържа сървъра, може да ги прочете.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Връзката прекъсва.</span> <span>Вие продължавате да пишете.</span></h2>
+            <div>
+              <p>Отворената дъска продължава да работи и без връзка. Промените ви чакат в браузъра и се изпращат, веднага щом връзката се възстанови.</p>
+              <p>Прекъснете връзката, променете нещо на своя екран и се свържете отново.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Два екрана с едни и същи бележки" data-saved="Запазено" data-off="Офлайн" data-counts="Офлайн, 0 обекта още не са запазени|Офлайн, 1 обект още не е запазен|Офлайн, 2 обекта още не са запазени|Офлайн, 3 обекта още не са запазени|Офлайн, 4 обекта още не са запазени|Офлайн, 5 обекта още не са запазени|Офлайн, 6 обекта още не са запазени|Офлайн, 7 обекта още не са запазени|Офлайн, 8 обекта още не са запазени|Офлайн, 9 обекта още не са запазени" data-back="Връзката се възстановява" data-text="Текст на бележката" data-new="Крушки за лампите|Мляко|Картонени чаши">
+            <div class="device mine">
+              <p>Вашият екран</p>
+              <p class="state" role="status">Запазено</p>
+              <ul><li class="straw">Кафе, два пакета</li><li class="mint">Сливов сладкиш, три тави</li><li class="sky">Тинол</li></ul>
+              <button type="button" class="more" hidden>Нова бележка</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Прекъсване на връзката" data-join="Свързване отново" hidden>Прекъсване на връзката</button>
+            </div>
+            <div class="device theirs">
+              <p>Екранът на Aylin</p>
+              <p class="state">Запазено</p>
+              <ul><li class="straw">Кафе, два пакета</li><li class="mint">Сливов сладкиш, три тави</li><li class="sky">Тинол</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Вие водите.</span> <span>Zukumi следи времето и брои гласовете.</span></h2>
+            <div>
+              <p>Подгответе стъпките на уъркшопа и ги стартирайте една след друга: писане, гласуване, представяне. Таймерът и заданието са на екрана на всички.</p>
+              <p>До края всеки вижда само своите гласове. Zukumi никога не показва кой за какво е гласувал.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Гласуване за изпробване" data-step="1" data-left="Оставащи гласове: {n} от 3" data-done="Готови: {n} от 4" data-over="Гласуването приключи." data-votes="0 гласа|1 глас|2 гласа|3 гласа|4 гласа|5 гласа|6 гласа|7 гласа|8 гласа|9 гласа" data-given="Гласът е даден, оставащи: {n} от 3." data-taken="Гласът е оттеглен, оставащи: {n} от 3." data-none="Нямате повече гласове." data-winner="Гласуването приключи. Начело: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Задание</li><li>Гласуване</li><li>Класиране</li></ol>
+              <p class="question">Какво да поправим първо?</p>
+              <div class="clock">
+                <p class="spoken">Оставащо време</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Пауза" data-go="Продължаване">Пауза</button>
+                <button type="button" class="longer">+1 минута</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Всеки има три гласа, най-много по един на бележка.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Музикалната кутийка</span></li>
+                <li class="sky"><span>Кафемашината</span></li>
+                <li class="mint"><span>Три велосипеда</span></li>
+                <li class="lilac"><span>Радиото от 1974 година</span></li>
+                <li class="salmon"><span>Чифт дънки</span></li>
+                <li class="straw"><span>Часовникът на баба</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Старт на гласуването" data-end="Край на гласуването" data-again="Отначало" hidden>Старт на гласуването</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -402,99 +495,6 @@
               <ul><li>Zukumi не зарежда нищо от други компании и няма инструменти за проследяване.</li><li>Курсорите и присъствието никога не се запазват. Никой не може да прави анализи на отделни хора, дори администраторите.</li><li>Администраторите трябва да посочат причина, преди да отворят дъска на екип, в който не участват. Достъпът важи 60 минути и се вписва в одитния журнал.</li><li>Текстът е с контраст поне 4,5:1. Тест проверява всяка двойка цветове.</li></ul>
               <p><strong>Европейското право е нашата цел. Никой не е сертифицирал Zukumi.</strong> <a href="#missing">Какво липсва</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Всички пишат едновременно, дори в едно и също изречение.</h2>
-            <div>
-              <p>В момента трима души работят по тази бележка. Щракнете в текста и пишете заедно с тях: не се налага никой да чака и нито една буква не се губи.</p>
-              <p>На дъската виждате курсорите на всички с имената им. Можете да следвате някого, да коментирате и да реагирате.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Бележка за всички">
-            <div class="same" data-label="Текст на бележката, в която пишат и други" data-start="В събота| поправяме това, което донесете|." data-parts=" от 10 до 16 часа| в старото трамвайно депо| Тостери, лампи, дори музикални кутийки.">В събота от 10 до 16 часа поправяме това, което донесете в старото трамвайно депо. Тостери, лампи, дори музикални кутийки.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Реакция на бележката" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Палец нагоре</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Сърце</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Празнуване</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Идея</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Пауза за другите" data-go="Другите да продължат">Пауза за другите</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Връзката прекъсва.</span> <span>Вие продължавате да пишете.</span></h2>
-            <div>
-              <p>Отворената дъска продължава да работи и без връзка. Промените ви чакат в браузъра и се изпращат, веднага щом връзката се възстанови.</p>
-              <p>Прекъснете връзката, променете нещо на своя екран и се свържете отново.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Два екрана с едни и същи бележки" data-saved="Запазено" data-off="Офлайн" data-counts="Офлайн, 0 обекта още не са запазени|Офлайн, 1 обект още не е запазен|Офлайн, 2 обекта още не са запазени|Офлайн, 3 обекта още не са запазени|Офлайн, 4 обекта още не са запазени|Офлайн, 5 обекта още не са запазени|Офлайн, 6 обекта още не са запазени|Офлайн, 7 обекта още не са запазени|Офлайн, 8 обекта още не са запазени|Офлайн, 9 обекта още не са запазени" data-back="Връзката се възстановява" data-text="Текст на бележката" data-new="Крушки за лампите|Мляко|Картонени чаши">
-            <div class="device mine">
-              <p>Вашият екран</p>
-              <p class="state" role="status">Запазено</p>
-              <ul><li class="straw">Кафе, два пакета</li><li class="mint">Сливов сладкиш, три тави</li><li class="sky">Тинол</li></ul>
-              <button type="button" class="more" hidden>Нова бележка</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Прекъсване на връзката" data-join="Свързване отново" hidden>Прекъсване на връзката</button>
-            </div>
-            <div class="device theirs">
-              <p>Екранът на Aylin</p>
-              <p class="state">Запазено</p>
-              <ul><li class="straw">Кафе, два пакета</li><li class="mint">Сливов сладкиш, три тави</li><li class="sky">Тинол</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Вие водите.</span> <span>Zukumi следи времето и брои гласовете.</span></h2>
-            <div>
-              <p>Подгответе стъпките на уъркшопа и ги стартирайте една след друга: писане, гласуване, представяне. Таймерът и заданието са на екрана на всички.</p>
-              <p>До края всеки вижда само своите гласове. Zukumi никога не показва кой за какво е гласувал.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Гласуване за изпробване" data-step="1" data-left="Оставащи гласове: {n} от 3" data-done="Готови: {n} от 4" data-over="Гласуването приключи." data-votes="0 гласа|1 глас|2 гласа|3 гласа|4 гласа|5 гласа|6 гласа|7 гласа|8 гласа|9 гласа" data-given="Гласът е даден, оставащи: {n} от 3." data-taken="Гласът е оттеглен, оставащи: {n} от 3." data-none="Нямате повече гласове." data-winner="Гласуването приключи. Начело: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Задание</li><li>Гласуване</li><li>Класиране</li></ol>
-              <p class="question">Какво да поправим първо?</p>
-              <div class="clock">
-                <p class="spoken">Оставащо време</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Пауза" data-go="Продължаване">Пауза</button>
-                <button type="button" class="longer">+1 минута</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Всеки има три гласа, най-много по един на бележка.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Музикалната кутийка</span></li>
-                <li class="sky"><span>Кафемашината</span></li>
-                <li class="mint"><span>Три велосипеда</span></li>
-                <li class="lilac"><span>Радиото от 1974 година</span></li>
-                <li class="salmon"><span>Чифт дънки</span></li>
-                <li class="straw"><span>Часовникът на баба</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Старт на гласуването" data-end="Край на гласуването" data-again="Отначало" hidden>Старт на гласуването</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

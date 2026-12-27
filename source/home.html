@@ -67,6 +67,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{togetherTitle}}</h2>
+            <div>
+              <p>{{together}}</p>
+              <p>{{togetherMore}}</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="{{togetherLabel}}">
+            <div class="same" data-label="{{togetherText}}" data-start="{{togetherA}}|{{togetherB}}|{{togetherC}}" data-parts="{{togetherAylin}}|{{togetherLotte}}|{{togetherJonas}}">{{togetherA}}{{togetherAylin}}{{togetherB}}{{togetherLotte}}{{togetherC}}{{togetherJonas}}</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="{{reactLabel}}" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">{{reactThumb}}</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">{{reactHeart}}</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">{{reactParty}}</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">{{reactIdea}}</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="{{demoPause}}" data-go="{{demoGo}}">{{demoPause}}</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -109,6 +134,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">{{hiddenHonest}}</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{offlineTitle}}</h2>
+            <div>
+              <p>{{offline}}</p>
+              <p>{{offlineMore}}</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="{{offlineLabel}}" data-saved="{{offlineSaved}}" data-off="{{offlineOff}}" data-counts="{{offlineCount}}" data-back="{{offlineBack}}" data-text="{{offlineText}}" data-new="{{shopNew1}}|{{shopNew2}}|{{shopNew3}}">
+            <div class="device mine">
+              <p>{{offlineYou}}</p>
+              <p class="state" role="status">{{offlineSaved}}</p>
+              <ul><li class="straw">{{shop1}}</li><li class="mint">{{shop2}}</li><li class="sky">{{shop3}}</li></ul>
+              <button type="button" class="more" hidden>{{offlineAdd}}</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="{{offlineCut}}" data-join="{{offlineJoin}}" hidden>{{offlineCut}}</button>
+            </div>
+            <div class="device theirs">
+              <p>{{offlineAylin}}</p>
+              <p class="state">{{offlineSaved}}</p>
+              <ul><li class="straw">{{shop1}}</li><li class="mint">{{shop2}}</li><li class="sky">{{shop3}}</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{workshopTitle}}</h2>
+            <div>
+              <p>{{workshop}}</p>
+              <p>{{workshopMore}}</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="{{workshopLabel}}" data-step="1" data-left="{{workshopLeft}}" data-done="{{workshopDone}}" data-over="{{workshopHint3}}" data-votes="{{votes}}" data-given="{{voteGiven}}" data-taken="{{voteTaken}}" data-none="{{voteNone}}" data-winner="{{voteWinner}}">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">{{step1}}</li><li>{{step2}}</li><li>{{step3}}</li></ol>
+              <p class="question">{{workshopTask}}</p>
+              <div class="clock">
+                <p class="spoken">{{timerLeft}}</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="{{timerPause}}" data-go="{{timerGo}}">{{timerPause}}</button>
+                <button type="button" class="longer">{{timerMore}}</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>{{workshopHint1}}</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>{{idea1}}</span></li>
+                <li class="sky"><span>{{idea2}}</span></li>
+                <li class="mint"><span>{{idea3}}</span></li>
+                <li class="lilac"><span>{{idea4}}</span></li>
+                <li class="salmon"><span>{{idea5}}</span></li>
+                <li class="straw"><span>{{idea6}}</span></li>
+              </ul>
+              <button type="button" class="next" data-start="{{stepStart}}" data-end="{{stepEnd}}" data-again="{{stepAgain}}" hidden>{{stepStart}}</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -225,99 +318,6 @@
               <ul><li>{{today1}}</li><li>{{today2}}</li><li>{{today3}}</li><li>{{today4}}</li></ul>
               <p><strong>{{standGoal}}</strong> <a href="#missing">{{statusMissing}}</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>{{togetherTitle}}</h2>
-            <div>
-              <p>{{together}}</p>
-              <p>{{togetherMore}}</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="{{togetherLabel}}">
-            <div class="same" data-label="{{togetherText}}" data-start="{{togetherA}}|{{togetherB}}|{{togetherC}}" data-parts="{{togetherAylin}}|{{togetherLotte}}|{{togetherJonas}}">{{togetherA}}{{togetherAylin}}{{togetherB}}{{togetherLotte}}{{togetherC}}{{togetherJonas}}</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="{{reactLabel}}" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">{{reactThumb}}</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">{{reactHeart}}</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">{{reactParty}}</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">{{reactIdea}}</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="{{demoPause}}" data-go="{{demoGo}}">{{demoPause}}</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2>{{offlineTitle}}</h2>
-            <div>
-              <p>{{offline}}</p>
-              <p>{{offlineMore}}</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="{{offlineLabel}}" data-saved="{{offlineSaved}}" data-off="{{offlineOff}}" data-counts="{{offlineCount}}" data-back="{{offlineBack}}" data-text="{{offlineText}}" data-new="{{shopNew1}}|{{shopNew2}}|{{shopNew3}}">
-            <div class="device mine">
-              <p>{{offlineYou}}</p>
-              <p class="state" role="status">{{offlineSaved}}</p>
-              <ul><li class="straw">{{shop1}}</li><li class="mint">{{shop2}}</li><li class="sky">{{shop3}}</li></ul>
-              <button type="button" class="more" hidden>{{offlineAdd}}</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="{{offlineCut}}" data-join="{{offlineJoin}}" hidden>{{offlineCut}}</button>
-            </div>
-            <div class="device theirs">
-              <p>{{offlineAylin}}</p>
-              <p class="state">{{offlineSaved}}</p>
-              <ul><li class="straw">{{shop1}}</li><li class="mint">{{shop2}}</li><li class="sky">{{shop3}}</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2>{{workshopTitle}}</h2>
-            <div>
-              <p>{{workshop}}</p>
-              <p>{{workshopMore}}</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="{{workshopLabel}}" data-step="1" data-left="{{workshopLeft}}" data-done="{{workshopDone}}" data-over="{{workshopHint3}}" data-votes="{{votes}}" data-given="{{voteGiven}}" data-taken="{{voteTaken}}" data-none="{{voteNone}}" data-winner="{{voteWinner}}">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">{{step1}}</li><li>{{step2}}</li><li>{{step3}}</li></ol>
-              <p class="question">{{workshopTask}}</p>
-              <div class="clock">
-                <p class="spoken">{{timerLeft}}</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="{{timerPause}}" data-go="{{timerGo}}">{{timerPause}}</button>
-                <button type="button" class="longer">{{timerMore}}</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>{{workshopHint1}}</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>{{idea1}}</span></li>
-                <li class="sky"><span>{{idea2}}</span></li>
-                <li class="mint"><span>{{idea3}}</span></li>
-                <li class="lilac"><span>{{idea4}}</span></li>
-                <li class="salmon"><span>{{idea5}}</span></li>
-                <li class="straw"><span>{{idea6}}</span></li>
-              </ul>
-              <button type="button" class="next" data-start="{{stepStart}}" data-end="{{stepEnd}}" data-again="{{stepAgain}}" hidden>{{stepStart}}</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

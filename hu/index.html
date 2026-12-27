@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Fejezetek">
         <ul>
           <li><a href="#everything">A táblán</a></li>
-          <li><a href="#hidden">Rejtett írás</a></li>
-          <li><a href="#law">Uniós jog</a></li>
           <li><a href="#together">Közösen</a></li>
+          <li><a href="#hidden">Rejtett írás</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">Uniós jog</a></li>
           <li><a href="#free">Ingyenes</a></li>
           <li><a href="#missing">Ami még hiányzik</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Mindenki egyszerre ír, akár ugyanabba a mondatba is.</h2>
+            <div>
+              <p>Ezen a cetlin most hárman dolgoznak. Kattintson a szövegbe, és írjon velük: senkinek sem kell várnia, és egyetlen betű sem vész el.</p>
+              <p>A táblán mindenkinek látja a kurzorát, névvel együtt. Követhet valakit, megjegyzést írhat és reagálhat.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Egy cetli mindenkinek">
+            <div class="same" data-label="A cetli szövege, mások is írják" data-start="Szombaton| megjavítjuk|, amit elhoznak." data-parts=" 10-től 16 óráig| a régi villamosremízben| Kenyérpirítót, lámpát, akár zenedobozt is.">Szombaton 10-től 16 óráig megjavítjuk a régi villamosremízben, amit elhoznak. Kenyérpirítót, lámpát, akár zenedobozt is.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagálás a cetlire" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tetszik</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Szív</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Ünneplés</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ötlet</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="A többiek megállítása" data-go="A többiek folytathatják">A többiek megállítása</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">A felfedés előtt a szerver senki másnak nem küldi el a rejtett szövegeket. Aki a szervert üzemelteti, el tudja olvasni őket.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Megszakad a kapcsolat.</span> <span>Ön tovább ír.</span></h2>
+            <div>
+              <p>A megnyitott tábla kapcsolat nélkül is működik. A módosításai a böngészőben várnak, és amint helyreáll a kapcsolat, a böngésző elküldi őket.</p>
+              <p>Bontsa a kapcsolatot, módosítson valamit a saját képernyőjén, majd csatlakozzon újra.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Két képernyő ugyanazokkal a cetlikkel" data-saved="Mentve" data-off="Offline" data-counts="Offline, 0 objektum még nincs mentve|Offline, 1 objektum még nincs mentve|Offline, 2 objektum még nincs mentve|Offline, 3 objektum még nincs mentve|Offline, 4 objektum még nincs mentve|Offline, 5 objektum még nincs mentve|Offline, 6 objektum még nincs mentve|Offline, 7 objektum még nincs mentve|Offline, 8 objektum még nincs mentve|Offline, 9 objektum még nincs mentve" data-back="Újracsatlakozás folyamatban" data-text="A cetli szövege" data-new="Izzók a lámpákba|Tej|Papírpoharak">
+            <div class="device mine">
+              <p>Az Ön képernyője</p>
+              <p class="state" role="status">Mentve</p>
+              <ul><li class="straw">Kávé, két csomag</li><li class="mint">Szilvás lepény, három tepsi</li><li class="sky">Forrasztóón</li></ul>
+              <button type="button" class="more" hidden>Új cetli</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Kapcsolat bontása" data-join="Újracsatlakozás" hidden>Kapcsolat bontása</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin képernyője</p>
+              <p class="state">Mentve</p>
+              <ul><li class="straw">Kávé, két csomag</li><li class="mint">Szilvás lepény, három tepsi</li><li class="sky">Forrasztóón</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Ön vezet.</span> <span>A Zukumi figyeli az időt, és számolja a szavazatokat.</span></h2>
+            <div>
+              <p>Készítse elő a workshop lépéseit, majd indítsa el őket egymás után: írás, szavazás, bemutatás. Az időzítő és a feladat mindenkinek ott van a képernyőjén.</p>
+              <p>A szavazás végéig mindenki csak a saját szavazatait látja. A Zukumi soha nem mutatja meg, ki mire szavazott.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Kipróbálható szavazás" data-step="1" data-left="3-ból {n} szavazat maradt" data-done="4-ből {n} kész" data-over="A szavazás lezárult." data-votes="0 szavazat|1 szavazat|2 szavazat|3 szavazat|4 szavazat|5 szavazat|6 szavazat|7 szavazat|8 szavazat|9 szavazat" data-given="Szavazat leadva, 3-ból {n} maradt." data-taken="Szavazat visszavonva, 3-ból {n} maradt." data-none="Nem maradt több szavazata." data-winner="A szavazás lezárult. Az első helyen: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Feladat</li><li>Szavazás</li><li>Rangsor</li></ol>
+              <p class="question">Mit javítsunk meg először?</p>
+              <div class="clock">
+                <p class="spoken">Hátralévő idő</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Szünet" data-go="Folytatás">Szünet</button>
+                <button type="button" class="longer">+1 perc</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Mindenkinek három szavazata van, cetlinként legfeljebb egy.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>A zenedoboz</span></li>
+                <li class="sky"><span>A kávéfőző</span></li>
+                <li class="mint"><span>Három kerékpár</span></li>
+                <li class="lilac"><span>Az 1974-es rádió</span></li>
+                <li class="salmon"><span>Egy farmernadrág</span></li>
+                <li class="straw"><span>Nagymama órája</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Szavazás indítása" data-end="Szavazás lezárása" data-again="Újrakezdés" hidden>Szavazás indítása</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>A Zukumi semmit sem tölt be más cégektől, és nem használ nyomkövetőket.</li><li>A kurzorokat és a jelenlétet a Zukumi soha nem tárolja. Egyes személyekről senki sem készíttethet kiértékelést, az adminisztrátorok sem.</li><li>Ha egy adminisztrátor olyan csapat tábláját akarja megnyitni, amelynek nem tagja, előbb meg kell adnia az okát. A hozzáférés 60 percig tart, és bekerül az auditnaplóba.</li><li>A szövegek kontrasztaránya legalább 4,5:1. Egy teszt minden színpárt ellenőriz.</li></ul>
               <p><strong>Célunk az európai jognak való megfelelés. A Zukumit senki sem tanúsította.</strong> <a href="#missing">Ami még hiányzik</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Mindenki egyszerre ír, akár ugyanabba a mondatba is.</h2>
-            <div>
-              <p>Ezen a cetlin most hárman dolgoznak. Kattintson a szövegbe, és írjon velük: senkinek sem kell várnia, és egyetlen betű sem vész el.</p>
-              <p>A táblán mindenkinek látja a kurzorát, névvel együtt. Követhet valakit, megjegyzést írhat és reagálhat.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Egy cetli mindenkinek">
-            <div class="same" data-label="A cetli szövege, mások is írják" data-start="Szombaton| megjavítjuk|, amit elhoznak." data-parts=" 10-től 16 óráig| a régi villamosremízben| Kenyérpirítót, lámpát, akár zenedobozt is.">Szombaton 10-től 16 óráig megjavítjuk a régi villamosremízben, amit elhoznak. Kenyérpirítót, lámpát, akár zenedobozt is.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reagálás a cetlire" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tetszik</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Szív</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Ünneplés</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ötlet</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="A többiek megállítása" data-go="A többiek folytathatják">A többiek megállítása</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Megszakad a kapcsolat.</span> <span>Ön tovább ír.</span></h2>
-            <div>
-              <p>A megnyitott tábla kapcsolat nélkül is működik. A módosításai a böngészőben várnak, és amint helyreáll a kapcsolat, a böngésző elküldi őket.</p>
-              <p>Bontsa a kapcsolatot, módosítson valamit a saját képernyőjén, majd csatlakozzon újra.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Két képernyő ugyanazokkal a cetlikkel" data-saved="Mentve" data-off="Offline" data-counts="Offline, 0 objektum még nincs mentve|Offline, 1 objektum még nincs mentve|Offline, 2 objektum még nincs mentve|Offline, 3 objektum még nincs mentve|Offline, 4 objektum még nincs mentve|Offline, 5 objektum még nincs mentve|Offline, 6 objektum még nincs mentve|Offline, 7 objektum még nincs mentve|Offline, 8 objektum még nincs mentve|Offline, 9 objektum még nincs mentve" data-back="Újracsatlakozás folyamatban" data-text="A cetli szövege" data-new="Izzók a lámpákba|Tej|Papírpoharak">
-            <div class="device mine">
-              <p>Az Ön képernyője</p>
-              <p class="state" role="status">Mentve</p>
-              <ul><li class="straw">Kávé, két csomag</li><li class="mint">Szilvás lepény, három tepsi</li><li class="sky">Forrasztóón</li></ul>
-              <button type="button" class="more" hidden>Új cetli</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Kapcsolat bontása" data-join="Újracsatlakozás" hidden>Kapcsolat bontása</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylin képernyője</p>
-              <p class="state">Mentve</p>
-              <ul><li class="straw">Kávé, két csomag</li><li class="mint">Szilvás lepény, három tepsi</li><li class="sky">Forrasztóón</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Ön vezet.</span> <span>A Zukumi figyeli az időt, és számolja a szavazatokat.</span></h2>
-            <div>
-              <p>Készítse elő a workshop lépéseit, majd indítsa el őket egymás után: írás, szavazás, bemutatás. Az időzítő és a feladat mindenkinek ott van a képernyőjén.</p>
-              <p>A szavazás végéig mindenki csak a saját szavazatait látja. A Zukumi soha nem mutatja meg, ki mire szavazott.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Kipróbálható szavazás" data-step="1" data-left="3-ból {n} szavazat maradt" data-done="4-ből {n} kész" data-over="A szavazás lezárult." data-votes="0 szavazat|1 szavazat|2 szavazat|3 szavazat|4 szavazat|5 szavazat|6 szavazat|7 szavazat|8 szavazat|9 szavazat" data-given="Szavazat leadva, 3-ból {n} maradt." data-taken="Szavazat visszavonva, 3-ból {n} maradt." data-none="Nem maradt több szavazata." data-winner="A szavazás lezárult. Az első helyen: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Feladat</li><li>Szavazás</li><li>Rangsor</li></ol>
-              <p class="question">Mit javítsunk meg először?</p>
-              <div class="clock">
-                <p class="spoken">Hátralévő idő</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Szünet" data-go="Folytatás">Szünet</button>
-                <button type="button" class="longer">+1 perc</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Mindenkinek három szavazata van, cetlinként legfeljebb egy.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>A zenedoboz</span></li>
-                <li class="sky"><span>A kávéfőző</span></li>
-                <li class="mint"><span>Három kerékpár</span></li>
-                <li class="lilac"><span>Az 1974-es rádió</span></li>
-                <li class="salmon"><span>Egy farmernadrág</span></li>
-                <li class="straw"><span>Nagymama órája</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Szavazás indítása" data-end="Szavazás lezárása" data-again="Újrakezdés" hidden>Szavazás indítása</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

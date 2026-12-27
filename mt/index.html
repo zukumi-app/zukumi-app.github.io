@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Kapitli">
         <ul>
           <li><a href="#everything">Fuq il-bord</a></li>
-          <li><a href="#hidden">Kitba moħbija</a></li>
-          <li><a href="#law">Liġi tal-UE</a></li>
           <li><a href="#together">Flimkien</a></li>
+          <li><a href="#hidden">Kitba moħbija</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">Liġi tal-UE</a></li>
           <li><a href="#free">Bla ħlas</a></li>
           <li><a href="#missing">X’għadu nieqes</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Kulħadd jikteb fl-istess ħin, anke fl-istess sentenza.</h2>
+            <div>
+              <p>Bħalissa tliet persuni qed jaħdmu fuq din in-nota. Ikklikkja fit-test u ikteb magħhom: ħadd m’għandu għalfejn jistenna u ebda ittra ma tintilef.</p>
+              <p>Fuq il-bord tara l-kursur ta’ kulħadd bl-isem. Tista’ ssegwi lil xi ħadd, tikkummenta u tirreaġixxi.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Nota għal kulħadd">
+            <div class="same" data-label="Test tan-nota, oħrajn qed jiktbu fiha wkoll" data-start="Is-Sibt| insewwu dak li ġġibu|." data-parts=" mill-10 sal-4| fid-depot il-qadim tat-tramm| Toasters, lampi, anke kaxex tal-mużika.">Is-Sibt mill-10 sal-4 insewwu dak li ġġibu fid-depot il-qadim tat-tramm. Toasters, lampi, anke kaxex tal-mużika.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Irreaġixxi għan-nota" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Saba’ l-kbir ’l fuq</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Qalb</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Iċċelebra</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Waqqaf lill-oħrajn" data-go="Ħalli lill-oħrajn ikomplu">Waqqaf lill-oħrajn</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Is-server ma jibgħat it-testi moħbija lil ħadd ieħor qabel ma jinkixfu. Min iħaddem is-server jista’ jaqrahom.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Taqa’ l-konnessjoni.</span> <span>Int tkompli tikteb.</span></h2>
+            <div>
+              <p>Bord miftuħ jibqa’ jaħdem mingħajr konnessjoni. Il-bidliet tiegħek jistennew fil-browser u jintbagħtu hekk kif il-konnessjoni terġa’ tiġi.</p>
+              <p>Aqta’ l-konnessjoni, ibdel xi ħaġa fuq in-naħa tiegħek u erġa’ qabbad.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Żewġ skrins bl-istess noti" data-saved="Issejvjat" data-off="Offline" data-counts="Offline, 0 oġġetti għadhom mhux issejvjati|Offline, 1 oġġett għadu mhux issejvjat|Offline, 2 oġġetti għadhom mhux issejvjati|Offline, 3 oġġetti għadhom mhux issejvjati|Offline, 4 oġġetti għadhom mhux issejvjati|Offline, 5 oġġetti għadhom mhux issejvjati|Offline, 6 oġġetti għadhom mhux issejvjati|Offline, 7 oġġetti għadhom mhux issejvjati|Offline, 8 oġġetti għadhom mhux issejvjati|Offline, 9 oġġetti għadhom mhux issejvjati" data-back="Il-konnessjoni qed terġa’ tiġi" data-text="Test tan-nota" data-new="Bozoz għal-lampi|Ħalib|Tazzi tal-karti">
+            <div class="device mine">
+              <p>L-iskrin tiegħek</p>
+              <p class="state" role="status">Issejvjat</p>
+              <ul><li class="straw">Kafè, żewġ pakketti</li><li class="mint">Kejk tal-għajnbaqar, tliet trejs</li><li class="sky">Stann</li></ul>
+              <button type="button" class="more" hidden>Nota ġdida</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Aqta’ l-konnessjoni" data-join="Erġa’ qabbad" hidden>Aqta’ l-konnessjoni</button>
+            </div>
+            <div class="device theirs">
+              <p>L-iskrin ta’ Aylin</p>
+              <p class="state">Issejvjat</p>
+              <ul><li class="straw">Kafè, żewġ pakketti</li><li class="mint">Kejk tal-għajnbaqar, tliet trejs</li><li class="sky">Stann</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Int tmexxi.</span> <span>Zukumi jżomm il-ħin u jgħodd il-voti.</span></h2>
+            <div>
+              <p>Ħejji l-passi ta’ workshop, imbagħad ibdihom wieħed wara l-ieħor: kitba, votazzjoni, preżentazzjoni. It-timer u l-istruzzjonijiet jidhru fuq l-iskrin ta’ kulħadd.</p>
+              <p>Sal-aħħar kulħadd jara biss il-voti tiegħu stess. Zukumi qatt ma juri min ivvota għal xiex.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Votazzjoni biex tipprovaha" data-step="1" data-left="Fadallek {n} minn 3 voti" data-done="{n} minn 4 lesti" data-over="Il-votazzjoni ntemmet." data-votes="0 voti|1 vot|2 voti|3 voti|4 voti|5 voti|6 voti|7 voti|8 voti|9 voti" data-given="Tajt vot, fadallek {n} minn 3." data-taken="Ħadt il-vot lura, fadallek {n} minn 3." data-none="M’għadx fadallek voti." data-winner="Il-votazzjoni ntemmet. Fl-ewwel post: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Istruzzjonijiet</li><li>Votazzjoni</li><li>Klassifika</li></ol>
+              <p class="question">X’se nsewwu l-ewwel?</p>
+              <div class="clock">
+                <p class="spoken">Ħin li fadal</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pawża" data-go="Kompli">Pawża</button>
+                <button type="button" class="longer">+1 minuta</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Kulħadd għandu tliet voti, mhux iktar minn wieħed għal kull nota.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Il-kaxxa tal-mużika</span></li>
+                <li class="sky"><span>Il-magna tal-kafè</span></li>
+                <li class="mint"><span>Tliet roti</span></li>
+                <li class="lilac"><span>Ir-radju tal-1974</span></li>
+                <li class="salmon"><span>Par jeans</span></li>
+                <li class="straw"><span>L-arloġġ tan-nanna</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Ibda l-votazzjoni" data-end="Temm il-votazzjoni" data-again="Ibda mill-ġdid" hidden>Ibda l-votazzjoni</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi ma jniżżel xejn minn kumpaniji oħra u m’għandu ebda tracker.</li><li>Il-kursuri u l-preżenza qatt ma jinħażnu. Ħadd ma jista’ jagħmel evalwazzjoni ta’ persuni individwali, lanqas l-amministraturi.</li><li>L-amministraturi jridu jagħtu raġuni qabel ma jiftħu bord ta’ tim li mhumiex parti minnu. L-aċċess idum 60 minuta u jitniżżel fir-reġistru tal-awditjar.</li><li>Il-kitba għandha kuntrast ta’ mill-inqas 4.5:1. Test jiċċekkja kull par kuluri.</li></ul>
               <p><strong>Il-liġi Ewropea hija l-għan tagħna. Ħadd ma ċċertifika Zukumi.</strong> <a href="#missing">X’għadu nieqes</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Kulħadd jikteb fl-istess ħin, anke fl-istess sentenza.</h2>
-            <div>
-              <p>Bħalissa tliet persuni qed jaħdmu fuq din in-nota. Ikklikkja fit-test u ikteb magħhom: ħadd m’għandu għalfejn jistenna u ebda ittra ma tintilef.</p>
-              <p>Fuq il-bord tara l-kursur ta’ kulħadd bl-isem. Tista’ ssegwi lil xi ħadd, tikkummenta u tirreaġixxi.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Nota għal kulħadd">
-            <div class="same" data-label="Test tan-nota, oħrajn qed jiktbu fiha wkoll" data-start="Is-Sibt| insewwu dak li ġġibu|." data-parts=" mill-10 sal-4| fid-depot il-qadim tat-tramm| Toasters, lampi, anke kaxex tal-mużika.">Is-Sibt mill-10 sal-4 insewwu dak li ġġibu fid-depot il-qadim tat-tramm. Toasters, lampi, anke kaxex tal-mużika.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Irreaġixxi għan-nota" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Saba’ l-kbir ’l fuq</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Qalb</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Iċċelebra</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Waqqaf lill-oħrajn" data-go="Ħalli lill-oħrajn ikomplu">Waqqaf lill-oħrajn</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Taqa’ l-konnessjoni.</span> <span>Int tkompli tikteb.</span></h2>
-            <div>
-              <p>Bord miftuħ jibqa’ jaħdem mingħajr konnessjoni. Il-bidliet tiegħek jistennew fil-browser u jintbagħtu hekk kif il-konnessjoni terġa’ tiġi.</p>
-              <p>Aqta’ l-konnessjoni, ibdel xi ħaġa fuq in-naħa tiegħek u erġa’ qabbad.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Żewġ skrins bl-istess noti" data-saved="Issejvjat" data-off="Offline" data-counts="Offline, 0 oġġetti għadhom mhux issejvjati|Offline, 1 oġġett għadu mhux issejvjat|Offline, 2 oġġetti għadhom mhux issejvjati|Offline, 3 oġġetti għadhom mhux issejvjati|Offline, 4 oġġetti għadhom mhux issejvjati|Offline, 5 oġġetti għadhom mhux issejvjati|Offline, 6 oġġetti għadhom mhux issejvjati|Offline, 7 oġġetti għadhom mhux issejvjati|Offline, 8 oġġetti għadhom mhux issejvjati|Offline, 9 oġġetti għadhom mhux issejvjati" data-back="Il-konnessjoni qed terġa’ tiġi" data-text="Test tan-nota" data-new="Bozoz għal-lampi|Ħalib|Tazzi tal-karti">
-            <div class="device mine">
-              <p>L-iskrin tiegħek</p>
-              <p class="state" role="status">Issejvjat</p>
-              <ul><li class="straw">Kafè, żewġ pakketti</li><li class="mint">Kejk tal-għajnbaqar, tliet trejs</li><li class="sky">Stann</li></ul>
-              <button type="button" class="more" hidden>Nota ġdida</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Aqta’ l-konnessjoni" data-join="Erġa’ qabbad" hidden>Aqta’ l-konnessjoni</button>
-            </div>
-            <div class="device theirs">
-              <p>L-iskrin ta’ Aylin</p>
-              <p class="state">Issejvjat</p>
-              <ul><li class="straw">Kafè, żewġ pakketti</li><li class="mint">Kejk tal-għajnbaqar, tliet trejs</li><li class="sky">Stann</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Int tmexxi.</span> <span>Zukumi jżomm il-ħin u jgħodd il-voti.</span></h2>
-            <div>
-              <p>Ħejji l-passi ta’ workshop, imbagħad ibdihom wieħed wara l-ieħor: kitba, votazzjoni, preżentazzjoni. It-timer u l-istruzzjonijiet jidhru fuq l-iskrin ta’ kulħadd.</p>
-              <p>Sal-aħħar kulħadd jara biss il-voti tiegħu stess. Zukumi qatt ma juri min ivvota għal xiex.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Votazzjoni biex tipprovaha" data-step="1" data-left="Fadallek {n} minn 3 voti" data-done="{n} minn 4 lesti" data-over="Il-votazzjoni ntemmet." data-votes="0 voti|1 vot|2 voti|3 voti|4 voti|5 voti|6 voti|7 voti|8 voti|9 voti" data-given="Tajt vot, fadallek {n} minn 3." data-taken="Ħadt il-vot lura, fadallek {n} minn 3." data-none="M’għadx fadallek voti." data-winner="Il-votazzjoni ntemmet. Fl-ewwel post: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Istruzzjonijiet</li><li>Votazzjoni</li><li>Klassifika</li></ol>
-              <p class="question">X’se nsewwu l-ewwel?</p>
-              <div class="clock">
-                <p class="spoken">Ħin li fadal</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pawża" data-go="Kompli">Pawża</button>
-                <button type="button" class="longer">+1 minuta</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Kulħadd għandu tliet voti, mhux iktar minn wieħed għal kull nota.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Il-kaxxa tal-mużika</span></li>
-                <li class="sky"><span>Il-magna tal-kafè</span></li>
-                <li class="mint"><span>Tliet roti</span></li>
-                <li class="lilac"><span>Ir-radju tal-1974</span></li>
-                <li class="salmon"><span>Par jeans</span></li>
-                <li class="straw"><span>L-arloġġ tan-nanna</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Ibda l-votazzjoni" data-end="Temm il-votazzjoni" data-again="Ibda mill-ġdid" hidden>Ibda l-votazzjoni</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

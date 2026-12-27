@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Kapitler">
         <ul>
           <li><a href="#everything">På tavlen</a></li>
-          <li><a href="#hidden">Skriv skjult</a></li>
-          <li><a href="#law">EU-ret</a></li>
           <li><a href="#together">Sammen</a></li>
+          <li><a href="#hidden">Skriv skjult</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">EU-ret</a></li>
           <li><a href="#free">Gratis</a></li>
           <li><a href="#missing">Det, der stadig mangler</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Alle skriver på samme tid, selv i den samme sætning.</h2>
+            <div>
+              <p>Tre personer arbejder på denne note lige nu. Klik i teksten, og skriv med. Ingen skal vente, og ikke et bogstav går tabt.</p>
+              <p>På tavlen ser du alles markører med navn. Du kan følge en person, kommentere og reagere.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="En note til alle">
+            <div class="same" data-label="Notens tekst, andre skriver også i den" data-start="På lørdag| reparerer vi det, du tager med|." data-parts=" fra kl. 10 til 16| til det gamle sporvognsdepot| Brødristere, lamper, endda spilledåser.">På lørdag fra kl. 10 til 16 reparerer vi det, du tager med til det gamle sporvognsdepot. Brødristere, lamper, endda spilledåser.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagér på noten" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tommel op</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjerte</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fejr</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Sæt de andre på pause" data-go="Lad de andre fortsætte">Sæt de andre på pause</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Serveren sender ikke skjulte tekster til andre før afsløringen. Den, der driver serveren, kan læse dem.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Forbindelsen ryger.</span> <span>Du skriver videre.</span></h2>
+            <div>
+              <p>En åben tavle virker også uden forbindelse. Dine ændringer venter i browseren og sendes, så snart forbindelsen er tilbage.</p>
+              <p>Afbryd forbindelsen, ret noget på din skærm, og opret forbindelse igen.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="To skærme med de samme noter" data-saved="Gemt" data-off="Offline" data-counts="Offline, 0 objekter er ikke gemt endnu|Offline, 1 objekt er ikke gemt endnu|Offline, 2 objekter er ikke gemt endnu|Offline, 3 objekter er ikke gemt endnu|Offline, 4 objekter er ikke gemt endnu|Offline, 5 objekter er ikke gemt endnu|Offline, 6 objekter er ikke gemt endnu|Offline, 7 objekter er ikke gemt endnu|Offline, 8 objekter er ikke gemt endnu|Offline, 9 objekter er ikke gemt endnu" data-back="Opretter forbindelse igen" data-text="Notens tekst" data-new="Pærer til lamperne|Mælk|Papkrus">
+            <div class="device mine">
+              <p>Din skærm</p>
+              <p class="state" role="status">Gemt</p>
+              <ul><li class="straw">Kaffe, to pakker</li><li class="mint">Blommekage, tre plader</li><li class="sky">Loddetin</li></ul>
+              <button type="button" class="more" hidden>Ny note</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Afbryd forbindelsen" data-join="Opret forbindelse igen" hidden>Afbryd forbindelsen</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylins skærm</p>
+              <p class="state">Gemt</p>
+              <ul><li class="straw">Kaffe, to pakker</li><li class="mint">Blommekage, tre plader</li><li class="sky">Loddetin</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Du leder workshoppen.</span> <span>Zukumi holder øje med tiden og tæller stemmerne.</span></h2>
+            <div>
+              <p>Forbered trinene i en workshop, og start dem så et ad gangen: skriv, stem, præsentér. Timeren og oplægget vises på alles skærme.</p>
+              <p>Indtil afstemningen slutter, ser alle kun deres egne stemmer. Zukumi viser aldrig, hvem der har stemt på hvad.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="En afstemning, du kan prøve" data-step="1" data-left="{n} af 3 stemmer tilbage" data-done="Færdige: {n} af 4" data-over="Afstemningen er slut." data-votes="0 stemmer|1 stemme|2 stemmer|3 stemmer|4 stemmer|5 stemmer|6 stemmer|7 stemmer|8 stemmer|9 stemmer" data-given="Stemme afgivet, {n} af 3 tilbage." data-taken="Stemme trukket tilbage, {n} af 3 tilbage." data-none="Du har ikke flere stemmer." data-winner="Afstemningen er slut. I spidsen: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Oplæg</li><li>Afstemning</li><li>Rangliste</li></ol>
+              <p class="question">Hvad reparerer vi først?</p>
+              <div class="clock">
+                <p class="spoken">Tid tilbage</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pause" data-go="Fortsæt">Pause</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Alle har tre stemmer, højst én pr. note.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Spilledåsen</span></li>
+                <li class="sky"><span>Kaffemaskinen</span></li>
+                <li class="mint"><span>Tre cykler</span></li>
+                <li class="lilac"><span>Radioen fra 1974</span></li>
+                <li class="salmon"><span>Et par jeans</span></li>
+                <li class="straw"><span>Bedstemors ur</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Start afstemning" data-end="Afslut afstemning" data-again="Start forfra" hidden>Start afstemning</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi henter intet fra andre firmaer og har ingen trackere.</li><li>Markører og tilstedeværelse gemmes aldrig. Ingen kan få enkeltpersoner evalueret, heller ikke administratorer.</li><li>Administratorer skal angive en grund, før de åbner en tavle, der tilhører et team, de ikke er med i. Adgangen varer 60 minutter og står i revisionsloggen.</li><li>Tekst har en kontrast på mindst 4,5:1. En test tjekker alle farvepar.</li></ul>
               <p><strong>Europæisk ret er vores mål. Ingen har certificeret Zukumi.</strong> <a href="#missing">Det, der stadig mangler</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Alle skriver på samme tid, selv i den samme sætning.</h2>
-            <div>
-              <p>Tre personer arbejder på denne note lige nu. Klik i teksten, og skriv med. Ingen skal vente, og ikke et bogstav går tabt.</p>
-              <p>På tavlen ser du alles markører med navn. Du kan følge en person, kommentere og reagere.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="En note til alle">
-            <div class="same" data-label="Notens tekst, andre skriver også i den" data-start="På lørdag| reparerer vi det, du tager med|." data-parts=" fra kl. 10 til 16| til det gamle sporvognsdepot| Brødristere, lamper, endda spilledåser.">På lørdag fra kl. 10 til 16 reparerer vi det, du tager med til det gamle sporvognsdepot. Brødristere, lamper, endda spilledåser.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reagér på noten" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tommel op</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjerte</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fejr</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Sæt de andre på pause" data-go="Lad de andre fortsætte">Sæt de andre på pause</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Forbindelsen ryger.</span> <span>Du skriver videre.</span></h2>
-            <div>
-              <p>En åben tavle virker også uden forbindelse. Dine ændringer venter i browseren og sendes, så snart forbindelsen er tilbage.</p>
-              <p>Afbryd forbindelsen, ret noget på din skærm, og opret forbindelse igen.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="To skærme med de samme noter" data-saved="Gemt" data-off="Offline" data-counts="Offline, 0 objekter er ikke gemt endnu|Offline, 1 objekt er ikke gemt endnu|Offline, 2 objekter er ikke gemt endnu|Offline, 3 objekter er ikke gemt endnu|Offline, 4 objekter er ikke gemt endnu|Offline, 5 objekter er ikke gemt endnu|Offline, 6 objekter er ikke gemt endnu|Offline, 7 objekter er ikke gemt endnu|Offline, 8 objekter er ikke gemt endnu|Offline, 9 objekter er ikke gemt endnu" data-back="Opretter forbindelse igen" data-text="Notens tekst" data-new="Pærer til lamperne|Mælk|Papkrus">
-            <div class="device mine">
-              <p>Din skærm</p>
-              <p class="state" role="status">Gemt</p>
-              <ul><li class="straw">Kaffe, to pakker</li><li class="mint">Blommekage, tre plader</li><li class="sky">Loddetin</li></ul>
-              <button type="button" class="more" hidden>Ny note</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Afbryd forbindelsen" data-join="Opret forbindelse igen" hidden>Afbryd forbindelsen</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylins skærm</p>
-              <p class="state">Gemt</p>
-              <ul><li class="straw">Kaffe, to pakker</li><li class="mint">Blommekage, tre plader</li><li class="sky">Loddetin</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Du leder workshoppen.</span> <span>Zukumi holder øje med tiden og tæller stemmerne.</span></h2>
-            <div>
-              <p>Forbered trinene i en workshop, og start dem så et ad gangen: skriv, stem, præsentér. Timeren og oplægget vises på alles skærme.</p>
-              <p>Indtil afstemningen slutter, ser alle kun deres egne stemmer. Zukumi viser aldrig, hvem der har stemt på hvad.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="En afstemning, du kan prøve" data-step="1" data-left="{n} af 3 stemmer tilbage" data-done="Færdige: {n} af 4" data-over="Afstemningen er slut." data-votes="0 stemmer|1 stemme|2 stemmer|3 stemmer|4 stemmer|5 stemmer|6 stemmer|7 stemmer|8 stemmer|9 stemmer" data-given="Stemme afgivet, {n} af 3 tilbage." data-taken="Stemme trukket tilbage, {n} af 3 tilbage." data-none="Du har ikke flere stemmer." data-winner="Afstemningen er slut. I spidsen: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Oplæg</li><li>Afstemning</li><li>Rangliste</li></ol>
-              <p class="question">Hvad reparerer vi først?</p>
-              <div class="clock">
-                <p class="spoken">Tid tilbage</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pause" data-go="Fortsæt">Pause</button>
-                <button type="button" class="longer">+1 minut</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Alle har tre stemmer, højst én pr. note.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Spilledåsen</span></li>
-                <li class="sky"><span>Kaffemaskinen</span></li>
-                <li class="mint"><span>Tre cykler</span></li>
-                <li class="lilac"><span>Radioen fra 1974</span></li>
-                <li class="salmon"><span>Et par jeans</span></li>
-                <li class="straw"><span>Bedstemors ur</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Start afstemning" data-end="Afslut afstemning" data-again="Start forfra" hidden>Start afstemning</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

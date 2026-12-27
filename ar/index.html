@@ -73,11 +73,11 @@
       <nav class="chapters" id="chapters" popover aria-label="الأقسام">
         <ul>
           <li><a href="#everything">على اللوحة</a></li>
-          <li><a href="#hidden">كتابة مخفية</a></li>
-          <li><a href="#law">قانون أوروبي</a></li>
           <li><a href="#together">معًا</a></li>
+          <li><a href="#hidden">كتابة مخفية</a></li>
           <li><a href="#offline">دون اتصال</a></li>
           <li><a href="#workshop">ورشة عمل</a></li>
+          <li><a href="#law">قانون أوروبي</a></li>
           <li><a href="#free">مجاني</a></li>
           <li><a href="#missing">ما ينقص</a></li>
         </ul>
@@ -244,6 +244,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>الجميع يكتبون في الوقت نفسه، حتى في الجملة نفسها.</h2>
+            <div>
+              <p>يعمل ثلاثة أشخاص على هذه الملاحظة الآن. انقر داخل النص واكتب معهم، فلا أحد يضطر إلى الانتظار ولا يضيع أي حرف.</p>
+              <p>ترى على اللوحة مؤشر كل شخص مع اسمه. ويمكنك متابعة شخص ما والتعليق والتفاعل.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="ملاحظة للجميع">
+            <div class="same" data-label="نص الملاحظة، ويكتب فيها آخرون أيضًا" data-start="يوم السبت| نصلح ما تحضرونه|." data-parts=" من 10 صباحًا إلى 4 مساءً| إلى مستودع الترام القديم| محامص خبز ومصابيح وحتى صناديق موسيقى.">يوم السبت من 10 صباحًا إلى 4 مساءً نصلح ما تحضرونه إلى مستودع الترام القديم. محامص خبز ومصابيح وحتى صناديق موسيقى.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="التفاعل مع الملاحظة" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">إعجاب</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">قلب</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">احتفال</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">فكرة</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="إيقاف الآخرين مؤقتًا" data-go="السماح للآخرين بالمتابعة">إيقاف الآخرين مؤقتًا</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -286,6 +311,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">لا يرسل الخادم النصوص المخفية إلى أي شخص آخر قبل الكشف. ويمكن لمن يشغّل الخادم قراءتها.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>ينقطع الاتصال.</span> <span>وتواصل أنت الكتابة.</span></h2>
+            <div>
+              <p>تظل اللوحة المفتوحة تعمل دون اتصال. تنتظر تغييراتك في المتصفح وتُرسَل فور عودة الاتصال.</p>
+              <p>اقطع الاتصال، وغيّر شيئًا على شاشتك، ثم أعد الاتصال.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="شاشتان عليهما الملاحظات نفسها" data-saved="تم الحفظ" data-off="دون اتصال" data-counts="دون اتصال، كل العناصر محفوظة|دون اتصال، عنصر واحد لم يُحفظ بعد|دون اتصال، عنصران لم يُحفظا بعد|دون اتصال، 3 عناصر لم تُحفظ بعد|دون اتصال، 4 عناصر لم تُحفظ بعد|دون اتصال، 5 عناصر لم تُحفظ بعد|دون اتصال، 6 عناصر لم تُحفظ بعد|دون اتصال، 7 عناصر لم تُحفظ بعد|دون اتصال، 8 عناصر لم تُحفظ بعد|دون اتصال، 9 عناصر لم تُحفظ بعد" data-back="جارٍ إعادة الاتصال" data-text="نص الملاحظة" data-new="لمبات للمصابيح|حليب|أكواب ورقية">
+            <div class="device mine">
+              <p>شاشتك</p>
+              <p class="state" role="status">تم الحفظ</p>
+              <ul><li class="straw">قهوة، عبوتان</li><li class="mint">كعك البرقوق، ثلاث صوانٍ</li><li class="sky">قصدير لحام</li></ul>
+              <button type="button" class="more" hidden>ملاحظة جديدة</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="قطع الاتصال" data-join="إعادة الاتصال" hidden>قطع الاتصال</button>
+            </div>
+            <div class="device theirs">
+              <p>شاشة Aylin</p>
+              <p class="state">تم الحفظ</p>
+              <ul><li class="straw">قهوة، عبوتان</li><li class="mint">كعك البرقوق، ثلاث صوانٍ</li><li class="sky">قصدير لحام</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>أنت تدير الورشة.</span> <span>ويتولى Zukumi ضبط الوقت وعدّ الأصوات.</span></h2>
+            <div>
+              <p>جهّز خطوات ورشة العمل، ثم ابدأها واحدة تلو الأخرى: الكتابة ثم التصويت ثم العرض. ويظهر المؤقت وشرح المهمة على شاشات الجميع.</p>
+              <p>حتى النهاية لا يرى أحد سوى أصواته. ولا يُظهر Zukumi أبدًا ما الذي صوّت له كل شخص.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="تصويت للتجربة" data-step="1" data-left="الأصوات المتبقية: {n} من 3" data-done="انتهى {n} من 4" data-over="انتهى التصويت." data-votes="لا أصوات|صوت واحد|صوتان|3 أصوات|4 أصوات|5 أصوات|6 أصوات|7 أصوات|8 أصوات|9 أصوات" data-given="سُجّل صوتك، بقي {n} من 3." data-taken="سُحب صوتك، بقي {n} من 3." data-none="لم تبقَ لديك أصوات." data-winner="انتهى التصويت. في الصدارة: {text}، {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">شرح المهمة</li><li>التصويت</li><li>الترتيب</li></ol>
+              <p class="question">ما الذي نصلحه أولًا؟</p>
+              <div class="clock">
+                <p class="spoken">الوقت المتبقي</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="إيقاف مؤقت" data-go="استئناف">إيقاف مؤقت</button>
+                <button type="button" class="longer">دقيقة إضافية</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>لكل شخص ثلاثة أصوات، وصوت واحد على الأكثر لكل ملاحظة.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>صندوق الموسيقى</span></li>
+                <li class="sky"><span>آلة القهوة</span></li>
+                <li class="mint"><span>ثلاث دراجات</span></li>
+                <li class="lilac"><span>راديو عام 1974</span></li>
+                <li class="salmon"><span>بنطال جينز</span></li>
+                <li class="straw"><span>ساعة الجدة</span></li>
+              </ul>
+              <button type="button" class="next" data-start="بدء التصويت" data-end="إنهاء التصويت" data-again="البدء من جديد" hidden>بدء التصويت</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -402,99 +495,6 @@
               <ul><li>لا يحمّل Zukumi أي شيء من شركات أخرى، ولا يحتوي على أدوات تتبّع.</li><li>لا تُخزَّن المؤشرات ولا حالة الحضور أبدًا. ولا يمكن لأحد، ولا حتى للمسؤولين، استخراج تقييم لشخص بعينه.</li><li>على المسؤولين ذكر سبب قبل فتح لوحة تخص فريقًا لا ينتمون إليه. وتسري صلاحية الوصول 60 دقيقة وتُدوَّن في سجل التدقيق.</li><li>لا يقل تباين النص عن 4.5:1. وهناك اختبار يفحص كل زوج من الألوان.</li></ul>
               <p><strong>القانون الأوروبي هو هدفنا. ولم تمنح أي جهة Zukumi شهادة مطابقة.</strong> <a href="#missing">ما ينقص حتى الآن</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>الجميع يكتبون في الوقت نفسه، حتى في الجملة نفسها.</h2>
-            <div>
-              <p>يعمل ثلاثة أشخاص على هذه الملاحظة الآن. انقر داخل النص واكتب معهم، فلا أحد يضطر إلى الانتظار ولا يضيع أي حرف.</p>
-              <p>ترى على اللوحة مؤشر كل شخص مع اسمه. ويمكنك متابعة شخص ما والتعليق والتفاعل.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="ملاحظة للجميع">
-            <div class="same" data-label="نص الملاحظة، ويكتب فيها آخرون أيضًا" data-start="يوم السبت| نصلح ما تحضرونه|." data-parts=" من 10 صباحًا إلى 4 مساءً| إلى مستودع الترام القديم| محامص خبز ومصابيح وحتى صناديق موسيقى.">يوم السبت من 10 صباحًا إلى 4 مساءً نصلح ما تحضرونه إلى مستودع الترام القديم. محامص خبز ومصابيح وحتى صناديق موسيقى.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="التفاعل مع الملاحظة" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">إعجاب</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">قلب</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">احتفال</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">فكرة</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="إيقاف الآخرين مؤقتًا" data-go="السماح للآخرين بالمتابعة">إيقاف الآخرين مؤقتًا</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>ينقطع الاتصال.</span> <span>وتواصل أنت الكتابة.</span></h2>
-            <div>
-              <p>تظل اللوحة المفتوحة تعمل دون اتصال. تنتظر تغييراتك في المتصفح وتُرسَل فور عودة الاتصال.</p>
-              <p>اقطع الاتصال، وغيّر شيئًا على شاشتك، ثم أعد الاتصال.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="شاشتان عليهما الملاحظات نفسها" data-saved="تم الحفظ" data-off="دون اتصال" data-counts="دون اتصال، كل العناصر محفوظة|دون اتصال، عنصر واحد لم يُحفظ بعد|دون اتصال، عنصران لم يُحفظا بعد|دون اتصال، 3 عناصر لم تُحفظ بعد|دون اتصال، 4 عناصر لم تُحفظ بعد|دون اتصال، 5 عناصر لم تُحفظ بعد|دون اتصال، 6 عناصر لم تُحفظ بعد|دون اتصال، 7 عناصر لم تُحفظ بعد|دون اتصال، 8 عناصر لم تُحفظ بعد|دون اتصال، 9 عناصر لم تُحفظ بعد" data-back="جارٍ إعادة الاتصال" data-text="نص الملاحظة" data-new="لمبات للمصابيح|حليب|أكواب ورقية">
-            <div class="device mine">
-              <p>شاشتك</p>
-              <p class="state" role="status">تم الحفظ</p>
-              <ul><li class="straw">قهوة، عبوتان</li><li class="mint">كعك البرقوق، ثلاث صوانٍ</li><li class="sky">قصدير لحام</li></ul>
-              <button type="button" class="more" hidden>ملاحظة جديدة</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="قطع الاتصال" data-join="إعادة الاتصال" hidden>قطع الاتصال</button>
-            </div>
-            <div class="device theirs">
-              <p>شاشة Aylin</p>
-              <p class="state">تم الحفظ</p>
-              <ul><li class="straw">قهوة، عبوتان</li><li class="mint">كعك البرقوق، ثلاث صوانٍ</li><li class="sky">قصدير لحام</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>أنت تدير الورشة.</span> <span>ويتولى Zukumi ضبط الوقت وعدّ الأصوات.</span></h2>
-            <div>
-              <p>جهّز خطوات ورشة العمل، ثم ابدأها واحدة تلو الأخرى: الكتابة ثم التصويت ثم العرض. ويظهر المؤقت وشرح المهمة على شاشات الجميع.</p>
-              <p>حتى النهاية لا يرى أحد سوى أصواته. ولا يُظهر Zukumi أبدًا ما الذي صوّت له كل شخص.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="تصويت للتجربة" data-step="1" data-left="الأصوات المتبقية: {n} من 3" data-done="انتهى {n} من 4" data-over="انتهى التصويت." data-votes="لا أصوات|صوت واحد|صوتان|3 أصوات|4 أصوات|5 أصوات|6 أصوات|7 أصوات|8 أصوات|9 أصوات" data-given="سُجّل صوتك، بقي {n} من 3." data-taken="سُحب صوتك، بقي {n} من 3." data-none="لم تبقَ لديك أصوات." data-winner="انتهى التصويت. في الصدارة: {text}، {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">شرح المهمة</li><li>التصويت</li><li>الترتيب</li></ol>
-              <p class="question">ما الذي نصلحه أولًا؟</p>
-              <div class="clock">
-                <p class="spoken">الوقت المتبقي</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="إيقاف مؤقت" data-go="استئناف">إيقاف مؤقت</button>
-                <button type="button" class="longer">دقيقة إضافية</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>لكل شخص ثلاثة أصوات، وصوت واحد على الأكثر لكل ملاحظة.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>صندوق الموسيقى</span></li>
-                <li class="sky"><span>آلة القهوة</span></li>
-                <li class="mint"><span>ثلاث دراجات</span></li>
-                <li class="lilac"><span>راديو عام 1974</span></li>
-                <li class="salmon"><span>بنطال جينز</span></li>
-                <li class="straw"><span>ساعة الجدة</span></li>
-              </ul>
-              <button type="button" class="next" data-start="بدء التصويت" data-end="إنهاء التصويت" data-again="البدء من جديد" hidden>بدء التصويت</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Peatükid">
         <ul>
           <li><a href="#everything">Tahvlil</a></li>
-          <li><a href="#hidden">Varjatud voor</a></li>
-          <li><a href="#law">EL-i õigus</a></li>
           <li><a href="#together">Koos</a></li>
+          <li><a href="#hidden">Varjatud voor</a></li>
           <li><a href="#offline">Ühenduseta</a></li>
           <li><a href="#workshop">Töötuba</a></li>
+          <li><a href="#law">EL-i õigus</a></li>
           <li><a href="#free">Tasuta</a></li>
           <li><a href="#missing">Mis on veel puudu</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Kõik kirjutavad korraga, isegi samas lauses.</h2>
+            <div>
+              <p>Praegu töötab selle märkmega kolm inimest. Klõpsake teksti ja kirjutage kaasa: keegi ei pea ootama ja ükski täht ei lähe kaduma.</p>
+              <p>Tahvlil näete kõigi kursoreid koos nimedega. Saate kommenteerida, reageerida ja kedagi jälgida.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Kõigi ühine märge">
+            <div class="same" data-label="Märkme tekst, ka teised kirjutavad sellesse" data-start="Laupäeval| parandame| teie kaasa toodud asju." data-parts=" kell 10–16| vanas trammidepoos| Röstreid, lampe, isegi mängutoose.">Laupäeval kell 10–16 parandame vanas trammidepoos teie kaasa toodud asju. Röstreid, lampe, isegi mängutoose.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reageeri märkmele" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Pöial püsti</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Süda</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Tähistamine</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Peata teised" data-go="Lase teistel jätkata">Peata teised</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Enne avaldamist ei saada server varjatud tekste kellelegi teisele. Serveri haldaja saab neid lugeda.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Ühendus katkeb.</span> <span>Teie kirjutate edasi.</span></h2>
+            <div>
+              <p>Juba avatud tahvel töötab ka ühenduseta. Teie muudatused ootavad brauseris ja saadetakse ära kohe, kui ühendus taastub.</p>
+              <p>Katkestage ühendus, muutke midagi enda poolel ja looge ühendus uuesti.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Kaks samade märkmetega ekraani" data-saved="Salvestatud" data-off="Ühenduseta" data-counts="Ühenduseta, 0 objekti veel salvestamata|Ühenduseta, 1 objekt veel salvestamata|Ühenduseta, 2 objekti veel salvestamata|Ühenduseta, 3 objekti veel salvestamata|Ühenduseta, 4 objekti veel salvestamata|Ühenduseta, 5 objekti veel salvestamata|Ühenduseta, 6 objekti veel salvestamata|Ühenduseta, 7 objekti veel salvestamata|Ühenduseta, 8 objekti veel salvestamata|Ühenduseta, 9 objekti veel salvestamata" data-back="Ühenduse taastamine" data-text="Märkme tekst" data-new="Pirnid lampidele|Piim|Pabertopsid">
+            <div class="device mine">
+              <p>Teie ekraan</p>
+              <p class="state" role="status">Salvestatud</p>
+              <ul><li class="straw">Kohv, kaks pakki</li><li class="mint">Ploomikook, kolm plaaditäit</li><li class="sky">Jootetina</li></ul>
+              <button type="button" class="more" hidden>Uus märge</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Katkesta ühendus" data-join="Ühenda uuesti" hidden>Katkesta ühendus</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylini ekraan</p>
+              <p class="state">Salvestatud</p>
+              <ul><li class="straw">Kohv, kaks pakki</li><li class="mint">Ploomikook, kolm plaaditäit</li><li class="sky">Jootetina</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Teie juhite.</span> <span>Zukumi jälgib aega ja loeb hääled kokku.</span></h2>
+            <div>
+              <p>Valmistage töötoa sammud ette ja käivitage need siis üksteise järel: kirjutamine, hääletamine, esitlemine. Taimer ja juhis on kõigi ekraanil.</p>
+              <p>Kuni lõpuni näeb igaüks ainult enda hääli. Zukumi ei näita kunagi, kes mille poolt hääletas.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Hääletus proovimiseks" data-step="1" data-left="Hääli alles: {n}/3" data-done="Valmis: {n}/4" data-over="Hääletus on lõppenud." data-votes="0 häält|1 hääl|2 häält|3 häält|4 häält|5 häält|6 häält|7 häält|8 häält|9 häält" data-given="Hääl antud, alles {n}/3." data-taken="Hääl tagasi võetud, alles {n}/3." data-none="Teil pole enam hääli alles." data-winner="Hääletus on lõppenud. Esikohal: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Juhis</li><li>Hääletus</li><li>Pingerida</li></ol>
+              <p class="question">Mida parandame esimesena?</p>
+              <div class="clock">
+                <p class="spoken">Aega jäänud</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Peata" data-go="Jätka">Peata</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Igaühel on kolm häält, ühele märkmele kõige rohkem üks.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Mängutoos</span></li>
+                <li class="sky"><span>Kohvimasin</span></li>
+                <li class="mint"><span>Kolm jalgratast</span></li>
+                <li class="lilac"><span>1974. aasta raadio</span></li>
+                <li class="salmon"><span>Teksad</span></li>
+                <li class="straw"><span>Vanaema kell</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Alusta hääletust" data-end="Lõpeta hääletus" data-again="Alusta uuesti" hidden>Alusta hääletust</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi ei laadi midagi teistelt ettevõtetelt ega kasuta jälgureid.</li><li>Kursoreid ja kohalolekut ei salvestata kunagi. Üksikute inimeste tegevust ei saa analüüsida keegi, ka mitte administraatorid.</li><li>Administraator peab esitama põhjuse, enne kui ta avab sellise meeskonna tahvli, kuhu ta ise ei kuulu. Juurdepääs kestab 60 minutit ja on auditilogis kirjas.</li><li>Teksti kontrastsus on vähemalt 4,5:1. Test kontrollib iga värvipaari.</li></ul>
               <p><strong>Euroopa õigus on meie eesmärk. Keegi ei ole Zukumit sertifitseerinud.</strong> <a href="#missing">Mis on veel puudu</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Kõik kirjutavad korraga, isegi samas lauses.</h2>
-            <div>
-              <p>Praegu töötab selle märkmega kolm inimest. Klõpsake teksti ja kirjutage kaasa: keegi ei pea ootama ja ükski täht ei lähe kaduma.</p>
-              <p>Tahvlil näete kõigi kursoreid koos nimedega. Saate kommenteerida, reageerida ja kedagi jälgida.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Kõigi ühine märge">
-            <div class="same" data-label="Märkme tekst, ka teised kirjutavad sellesse" data-start="Laupäeval| parandame| teie kaasa toodud asju." data-parts=" kell 10–16| vanas trammidepoos| Röstreid, lampe, isegi mängutoose.">Laupäeval kell 10–16 parandame vanas trammidepoos teie kaasa toodud asju. Röstreid, lampe, isegi mängutoose.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reageeri märkmele" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Pöial püsti</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Süda</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Tähistamine</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Peata teised" data-go="Lase teistel jätkata">Peata teised</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Ühendus katkeb.</span> <span>Teie kirjutate edasi.</span></h2>
-            <div>
-              <p>Juba avatud tahvel töötab ka ühenduseta. Teie muudatused ootavad brauseris ja saadetakse ära kohe, kui ühendus taastub.</p>
-              <p>Katkestage ühendus, muutke midagi enda poolel ja looge ühendus uuesti.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Kaks samade märkmetega ekraani" data-saved="Salvestatud" data-off="Ühenduseta" data-counts="Ühenduseta, 0 objekti veel salvestamata|Ühenduseta, 1 objekt veel salvestamata|Ühenduseta, 2 objekti veel salvestamata|Ühenduseta, 3 objekti veel salvestamata|Ühenduseta, 4 objekti veel salvestamata|Ühenduseta, 5 objekti veel salvestamata|Ühenduseta, 6 objekti veel salvestamata|Ühenduseta, 7 objekti veel salvestamata|Ühenduseta, 8 objekti veel salvestamata|Ühenduseta, 9 objekti veel salvestamata" data-back="Ühenduse taastamine" data-text="Märkme tekst" data-new="Pirnid lampidele|Piim|Pabertopsid">
-            <div class="device mine">
-              <p>Teie ekraan</p>
-              <p class="state" role="status">Salvestatud</p>
-              <ul><li class="straw">Kohv, kaks pakki</li><li class="mint">Ploomikook, kolm plaaditäit</li><li class="sky">Jootetina</li></ul>
-              <button type="button" class="more" hidden>Uus märge</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Katkesta ühendus" data-join="Ühenda uuesti" hidden>Katkesta ühendus</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylini ekraan</p>
-              <p class="state">Salvestatud</p>
-              <ul><li class="straw">Kohv, kaks pakki</li><li class="mint">Ploomikook, kolm plaaditäit</li><li class="sky">Jootetina</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Teie juhite.</span> <span>Zukumi jälgib aega ja loeb hääled kokku.</span></h2>
-            <div>
-              <p>Valmistage töötoa sammud ette ja käivitage need siis üksteise järel: kirjutamine, hääletamine, esitlemine. Taimer ja juhis on kõigi ekraanil.</p>
-              <p>Kuni lõpuni näeb igaüks ainult enda hääli. Zukumi ei näita kunagi, kes mille poolt hääletas.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Hääletus proovimiseks" data-step="1" data-left="Hääli alles: {n}/3" data-done="Valmis: {n}/4" data-over="Hääletus on lõppenud." data-votes="0 häält|1 hääl|2 häält|3 häält|4 häält|5 häält|6 häält|7 häält|8 häält|9 häält" data-given="Hääl antud, alles {n}/3." data-taken="Hääl tagasi võetud, alles {n}/3." data-none="Teil pole enam hääli alles." data-winner="Hääletus on lõppenud. Esikohal: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Juhis</li><li>Hääletus</li><li>Pingerida</li></ol>
-              <p class="question">Mida parandame esimesena?</p>
-              <div class="clock">
-                <p class="spoken">Aega jäänud</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Peata" data-go="Jätka">Peata</button>
-                <button type="button" class="longer">+1 minut</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Igaühel on kolm häält, ühele märkmele kõige rohkem üks.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Mängutoos</span></li>
-                <li class="sky"><span>Kohvimasin</span></li>
-                <li class="mint"><span>Kolm jalgratast</span></li>
-                <li class="lilac"><span>1974. aasta raadio</span></li>
-                <li class="salmon"><span>Teksad</span></li>
-                <li class="straw"><span>Vanaema kell</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Alusta hääletust" data-end="Lõpeta hääletus" data-again="Alusta uuesti" hidden>Alusta hääletust</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

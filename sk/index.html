@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Kapitoly">
         <ul>
           <li><a href="#everything">Na tabuli</a></li>
-          <li><a href="#hidden">Skryté písanie</a></li>
-          <li><a href="#law">Právo EÚ</a></li>
           <li><a href="#together">Spoločne</a></li>
+          <li><a href="#hidden">Skryté písanie</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">Právo EÚ</a></li>
           <li><a href="#free">Zadarmo</a></li>
           <li><a href="#missing">Čo ešte chýba</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Všetci píšu naraz, aj v tej istej vete.</h2>
+            <div>
+              <p>Na tejto poznámke práve pracujú traja ľudia. Kliknite do textu a píšte s nimi, nikto nemusí čakať a nestratí sa ani písmeno.</p>
+              <p>Na tabuli vidíte kurzor každého aj s menom. Môžete komentovať, reagovať alebo niekoho sledovať.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Poznámka pre všetkých">
+            <div class="same" data-label="Text poznámky, píšu do nej aj iní" data-start="V sobotu| opravíme|, čo prinesiete." data-parts=" od 10.00 do 16.00| v starej električkovej vozovni| Hriankovače, lampy, ba aj hracie skrinky.">V sobotu od 10.00 do 16.00 opravíme v starej električkovej vozovni, čo prinesiete. Hriankovače, lampy, ba aj hracie skrinky.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagovať na poznámku" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Palec hore</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Srdce</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Oslava</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Nápad</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pozastaviť ostatných" data-go="Nechať ostatných pokračovať">Pozastaviť ostatných</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Server pred odhalením neposiela skryté texty nikomu inému. Kto prevádzkuje server, môže ich čítať.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Spojenie vypadne.</span> <span>Vy píšete ďalej.</span></h2>
+            <div>
+              <p>Otvorená tabuľa funguje ďalej aj bez spojenia. Vaše zmeny počkajú v prehliadači a odošlú sa, hneď ako sa spojenie obnoví.</p>
+              <p>Prerušte spojenie, niečo na svojej obrazovke zmeňte a znova sa pripojte.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Dve obrazovky s rovnakými poznámkami" data-saved="Uložené" data-off="Offline" data-counts="Offline, 0 objektov ešte nie je uložených|Offline, 1 objekt ešte nie je uložený|Offline, 2 objekty ešte nie sú uložené|Offline, 3 objekty ešte nie sú uložené|Offline, 4 objekty ešte nie sú uložené|Offline, 5 objektov ešte nie je uložených|Offline, 6 objektov ešte nie je uložených|Offline, 7 objektov ešte nie je uložených|Offline, 8 objektov ešte nie je uložených|Offline, 9 objektov ešte nie je uložených" data-back="Obnovuje sa spojenie" data-text="Text poznámky" data-new="Žiarovky do lámp|Mlieko|Papierové poháre">
+            <div class="device mine">
+              <p>Vaša obrazovka</p>
+              <p class="state" role="status">Uložené</p>
+              <ul><li class="straw">Káva, dve balenia</li><li class="mint">Slivkový koláč, tri plechy</li><li class="sky">Spájkovací cín</li></ul>
+              <button type="button" class="more" hidden>Nová poznámka</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Prerušiť spojenie" data-join="Znova pripojiť" hidden>Prerušiť spojenie</button>
+            </div>
+            <div class="device theirs">
+              <p>Obrazovka: Aylin</p>
+              <p class="state">Uložené</p>
+              <ul><li class="straw">Káva, dve balenia</li><li class="mint">Slivkový koláč, tri plechy</li><li class="sky">Spájkovací cín</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Vy vediete.</span> <span>Zukumi stráži čas a počíta hlasy.</span></h2>
+            <div>
+              <p>Pripravte kroky workshopu a potom ich spúšťajte jeden po druhom: písanie, hlasovanie, prezentácia. Časovač a zadanie majú všetci na obrazovke.</p>
+              <p>Až do konca vidí každý len svoje vlastné hlasy. Kto za čo hlasoval, Zukumi nikdy neukáže.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Hlasovanie na vyskúšanie" data-step="1" data-left="Zostávajúce hlasy: {n} z 3" data-done="Hotovo: {n} zo 4" data-over="Hlasovanie sa skončilo." data-votes="0 hlasov|1 hlas|2 hlasy|3 hlasy|4 hlasy|5 hlasov|6 hlasov|7 hlasov|8 hlasov|9 hlasov" data-given="Hlas pridelený, zostávajúce hlasy: {n} z 3." data-taken="Hlas vzatý späť, zostávajúce hlasy: {n} z 3." data-none="Už nemáte žiadne hlasy." data-winner="Hlasovanie sa skončilo. Na prvom mieste: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Zadanie</li><li>Hlasovanie</li><li>Poradie</li></ol>
+              <p class="question">Čo opravíme najprv?</p>
+              <div class="clock">
+                <p class="spoken">Zostávajúci čas</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pozastaviť" data-go="Pokračovať">Pozastaviť</button>
+                <button type="button" class="longer">+1 minúta</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Každý má tri hlasy, najviac jeden na poznámku.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Hracia skrinka</span></li>
+                <li class="sky"><span>Kávovar</span></li>
+                <li class="mint"><span>Tri bicykle</span></li>
+                <li class="lilac"><span>Rádio z roku 1974</span></li>
+                <li class="salmon"><span>Jedny rifle</span></li>
+                <li class="straw"><span>Babkine hodiny</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Spustiť hlasovanie" data-end="Ukončiť hlasovanie" data-again="Začať odznova" hidden>Spustiť hlasovanie</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi nenačítava nič od iných firiem a nemá žiadne sledovacie nástroje.</li><li>Kurzory a prítomnosť sa nikdy neukladajú. Jednotlivcov nemôže vyhodnocovať nikto, ani správcovia.</li><li>Správcovia musia uviesť dôvod, skôr než otvoria tabuľu tímu, do ktorého nepatria. Prístup trvá 60 minút a je v auditnom zázname.</li><li>Text má kontrast aspoň 4,5:1. Každú dvojicu farieb preveruje test.</li></ul>
               <p><strong>Európske právo je náš cieľ. Zukumi nikto necertifikoval.</strong> <a href="#missing">Čo ešte chýba</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Všetci píšu naraz, aj v tej istej vete.</h2>
-            <div>
-              <p>Na tejto poznámke práve pracujú traja ľudia. Kliknite do textu a píšte s nimi, nikto nemusí čakať a nestratí sa ani písmeno.</p>
-              <p>Na tabuli vidíte kurzor každého aj s menom. Môžete komentovať, reagovať alebo niekoho sledovať.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Poznámka pre všetkých">
-            <div class="same" data-label="Text poznámky, píšu do nej aj iní" data-start="V sobotu| opravíme|, čo prinesiete." data-parts=" od 10.00 do 16.00| v starej električkovej vozovni| Hriankovače, lampy, ba aj hracie skrinky.">V sobotu od 10.00 do 16.00 opravíme v starej električkovej vozovni, čo prinesiete. Hriankovače, lampy, ba aj hracie skrinky.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reagovať na poznámku" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Palec hore</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Srdce</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Oslava</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Nápad</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Pozastaviť ostatných" data-go="Nechať ostatných pokračovať">Pozastaviť ostatných</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Spojenie vypadne.</span> <span>Vy píšete ďalej.</span></h2>
-            <div>
-              <p>Otvorená tabuľa funguje ďalej aj bez spojenia. Vaše zmeny počkajú v prehliadači a odošlú sa, hneď ako sa spojenie obnoví.</p>
-              <p>Prerušte spojenie, niečo na svojej obrazovke zmeňte a znova sa pripojte.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Dve obrazovky s rovnakými poznámkami" data-saved="Uložené" data-off="Offline" data-counts="Offline, 0 objektov ešte nie je uložených|Offline, 1 objekt ešte nie je uložený|Offline, 2 objekty ešte nie sú uložené|Offline, 3 objekty ešte nie sú uložené|Offline, 4 objekty ešte nie sú uložené|Offline, 5 objektov ešte nie je uložených|Offline, 6 objektov ešte nie je uložených|Offline, 7 objektov ešte nie je uložených|Offline, 8 objektov ešte nie je uložených|Offline, 9 objektov ešte nie je uložených" data-back="Obnovuje sa spojenie" data-text="Text poznámky" data-new="Žiarovky do lámp|Mlieko|Papierové poháre">
-            <div class="device mine">
-              <p>Vaša obrazovka</p>
-              <p class="state" role="status">Uložené</p>
-              <ul><li class="straw">Káva, dve balenia</li><li class="mint">Slivkový koláč, tri plechy</li><li class="sky">Spájkovací cín</li></ul>
-              <button type="button" class="more" hidden>Nová poznámka</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Prerušiť spojenie" data-join="Znova pripojiť" hidden>Prerušiť spojenie</button>
-            </div>
-            <div class="device theirs">
-              <p>Obrazovka: Aylin</p>
-              <p class="state">Uložené</p>
-              <ul><li class="straw">Káva, dve balenia</li><li class="mint">Slivkový koláč, tri plechy</li><li class="sky">Spájkovací cín</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Vy vediete.</span> <span>Zukumi stráži čas a počíta hlasy.</span></h2>
-            <div>
-              <p>Pripravte kroky workshopu a potom ich spúšťajte jeden po druhom: písanie, hlasovanie, prezentácia. Časovač a zadanie majú všetci na obrazovke.</p>
-              <p>Až do konca vidí každý len svoje vlastné hlasy. Kto za čo hlasoval, Zukumi nikdy neukáže.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Hlasovanie na vyskúšanie" data-step="1" data-left="Zostávajúce hlasy: {n} z 3" data-done="Hotovo: {n} zo 4" data-over="Hlasovanie sa skončilo." data-votes="0 hlasov|1 hlas|2 hlasy|3 hlasy|4 hlasy|5 hlasov|6 hlasov|7 hlasov|8 hlasov|9 hlasov" data-given="Hlas pridelený, zostávajúce hlasy: {n} z 3." data-taken="Hlas vzatý späť, zostávajúce hlasy: {n} z 3." data-none="Už nemáte žiadne hlasy." data-winner="Hlasovanie sa skončilo. Na prvom mieste: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Zadanie</li><li>Hlasovanie</li><li>Poradie</li></ol>
-              <p class="question">Čo opravíme najprv?</p>
-              <div class="clock">
-                <p class="spoken">Zostávajúci čas</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pozastaviť" data-go="Pokračovať">Pozastaviť</button>
-                <button type="button" class="longer">+1 minúta</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Každý má tri hlasy, najviac jeden na poznámku.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Hracia skrinka</span></li>
-                <li class="sky"><span>Kávovar</span></li>
-                <li class="mint"><span>Tri bicykle</span></li>
-                <li class="lilac"><span>Rádio z roku 1974</span></li>
-                <li class="salmon"><span>Jedny rifle</span></li>
-                <li class="straw"><span>Babkine hodiny</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Spustiť hlasovanie" data-end="Ukončiť hlasovanie" data-again="Začať odznova" hidden>Spustiť hlasovanie</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>
