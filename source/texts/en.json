@@ -266,6 +266,7 @@
   "issuesLink": "All known issues",
   "nextTitle": "What comes next",
   "next011": "A new overview for many teams and boards, your own team logos, grouping that is easier to find, more of the mascot, polish of the interface, a section for accessibility in the settings",
+  "next012": "Technical foundation: stricter checks in the code, everything up to date",
   "next020": "Sign-in, deleting accounts, installation on a server, backups, a security review by a human expert and a guide for users",
   "next030": "AI agents on the board, off by default and only where somebody allows it",
   "next040": "All 24 official languages of the EU",
