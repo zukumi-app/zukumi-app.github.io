@@ -1,0 +1,391 @@
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>{{heading}} <span>{{headingMore}}</span> <span>{{headingData}}</span></h1>
+          <p>{{intro}}</p>
+          <p>{{focus}}</p>
+          <p class="actions">
+            <a class="button" href="{{repository}}">{{github}}</a>
+            <a class="button quiet" href="#start">{{startLink}}</a>
+          </p>
+          <p class="small">{{status}}</p>
+        </div>
+        <div class="play" role="group" aria-label="{{demoLabel}}" data-text="{{demoText}}" data-move="{{demoMove}}" data-moved="{{demoMoved}}" data-typed="{{typedOne}}|{{typedTwo}}">
+          <div class="frame" aria-hidden="true"><span>{{frameTitle}}</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="{{demoMove}}"></button><div class="text">{{noteToaster}}</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="{{demoMove}}"></button><div class="text">{{noteMusic}}</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="{{demoMove}}"></button><div class="text">{{noteTools}}</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="{{demoMove}}"></button><div class="text">{{noteCake}}</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="{{demoMove}}"></button><div class="text">{{noteSewing}}</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="{{demoMove}}"></button><div class="text">{{typedOne}}</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>{{demoAdd}}</button>
+          <button type="button" class="pause" data-pause="{{demoPause}}" data-go="{{demoGo}}">{{demoPause}}</button>
+          <button type="button" class="depth" aria-pressed="true">{{demoDepth}}</button>
+          <p>{{demoHint}}</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{hiddenTitle}}</h2>
+            <div>
+              <p>{{hidden}}</p>
+              <p>{{hiddenMore}}</p>
+            </div>
+          </div>
+          <div class="round" data-own="{{hiddenOwn}}" data-hidden="{{hiddenNote}}" data-count="{{hiddenCount}}" data-shown="{{hiddenShown}}">
+            <div class="strip">
+              <p class="task">{{hiddenTask}}</p>
+              <p class="count">{{hiddenShown}}</p>
+              <button type="button" class="reveal" data-reveal="{{hiddenReveal}}" data-again="{{hiddenAgain}}" hidden>{{hiddenReveal}}</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">{{ownNote}}</div><p>{{hiddenYou}}</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">{{card1}}</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">{{card2}}</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">{{card3}}</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">{{card4}}</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">{{card5}}</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">{{card6}}</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">{{card7}}</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>{{hiddenNobody}}</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>{{viewLegend}}</legend>
+                <label><input type="radio" name="view" value="own" checked>{{viewOwn}}</label>
+                <label><input type="radio" name="view" value="others">{{viewOthers}}</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="{{demoPause}}" data-go="{{demoGo}}" hidden>{{demoPause}}</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">{{hiddenHonest}}</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2>{{lawTitle}}</h2>
+            <div>
+              <p>{{law}}</p>
+              <p>{{lawMore}}</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>{{keysTitle}}</h3>
+            <p>{{keys}}</p>
+          </div>
+          <div class="desk" role="group" aria-label="{{keysLabel}}" data-solved="{{keysSolved}}" data-note="{{saidNote}}" data-outside="{{saidOutside}}" data-selected="{{saidSelected}}" data-released="{{saidReleased}}" data-first="{{saidFirst}}" data-moved="{{saidMoved}}" data-writing="{{saidWriting}}" data-added="{{saidAdded}}" data-empty="{{emptyNote}}" data-move="{{listMove}}" data-straw="{{colorStraw}}" data-sky="{{colorSky}}" data-mint="{{colorMint}}" data-lilac="{{colorLilac}}">
+            <div class="goal">
+              <p data-task="{{keysTask}}">{{keysTask}}</p>
+              <button type="button" class="begin" data-start="{{keysStart}}" data-again="{{keysAgain}}" hidden>{{keysStart}}</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>{{taskOpen}}</span></div>
+                <div class="lane done" data-frame="done"><span>{{taskDone}}</span></div>
+                <div class="slip straw" data-id="b"><span class="words">{{task2}}</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">{{task1}}</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">{{task3}}</span></div>
+                <div class="slip mint" data-id="d"><span class="words">{{task4}}</span></div>
+              </div>
+              <div class="outline">
+                <h4>{{listTitle}}</h4>
+                <p id="list-open">{{taskOpen}}</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>{{task2}}</li><li>{{task1}}</li><li>{{task3}}</li></ul>
+                <p id="list-done">{{taskDone}}</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>{{task4}}</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>{{saidTitle}}</b><p>{{saidStart}}</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">{{keyTab}}</button><span>{{keyNext}}</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">{{keySpace}}</button><span>{{keySelect}}</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>{{keyMove}}</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">{{keyEnter}}</button><span>{{keyWrite}}</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>{{keyNew}}</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>{{dataTitle}}</h2>
+              <div>
+                <p>{{data}}</p>
+                <p>{{dataMore}}</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>{{rightLegend}}</legend>
+                <label><input type="radio" name="right" value="none" data-history="{{historyNone}}">{{rightNone}}</label>
+                <label><input type="radio" name="right" value="view" data-history="{{historyView}}">{{rightView}}</label>
+                <label><input type="radio" name="right" value="comment" data-history="{{historyComment}}" checked>{{rightComment}}</label>
+                <label><input type="radio" name="right" value="edit" data-history="{{historyEdit}}">{{rightEdit}}</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">{{screenTitle}}</p>
+                <div class="window">
+                  <p class="shut">{{screenNone}}</p>
+                  <div class="open-board">
+                    <p class="title">{{screenBoard}}</p>
+                    <div class="slip straw">{{screenNote1}}</div>
+                    <div class="slip sky">{{screenNote2}}</div>
+                    <div class="slip mint">{{screenNote3}}</div>
+                    <div class="slip white own">{{screenOwn}}</div>
+                    <p class="remark"><b>Jonas Perlich</b> {{screenComment}}</p>
+                    <p class="only">{{screenView}}</p>
+                    <p class="write">{{screenWrite}}</p>
+                    <ul class="toolbar"><li>{{toolNote}}</li><li>{{toolText}}</li><li>{{toolShape}}</li><li>{{toolPen}}</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>{{historyTitle}}</p>
+                <ol data-by="{{historyBy}}"><li>{{historyComment}}<span>{{historyYou}}</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>{{keepTitle}}</h3>
+              <p>{{keep}}</p>
+            </div>
+            <div class="keep" data-day="{{keepDay}}" data-gone="{{keepGone}}">
+              <div class="days" hidden>
+                <label for="days">{{keepSlider}}</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>{{keep1}}</span><i aria-hidden="true"></i><b>{{keepStays7}}</b></li>
+                <li class="d30" data-days="30"><span>{{keep2}}</span><i aria-hidden="true"></i><b>{{keepStays30}}</b></li>
+                <li class="d30" data-days="30"><span>{{keep3}}</span><i aria-hidden="true"></i><b>{{keepStays30}}</b></li>
+                <li class="d30" data-days="30"><span>{{keep4}}</span><i aria-hidden="true"></i><b>{{keepStays30}}</b></li>
+                <li class="d30" data-days="30"><span>{{keep5}}</span><i aria-hidden="true"></i><b>{{keepStays30}}</b></li>
+                <li class="d90" data-days="90"><span>{{keep6}}</span><i aria-hidden="true"></i><b>{{keepStays90}}</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>{{standToday}}</h3>
+              <ul><li>{{today1}}</li><li>{{today2}}</li><li>{{today3}}</li><li>{{today4}}</li></ul>
+              <p><strong>{{standGoal}}</strong> <a href="#next">{{standLink}}</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{togetherTitle}}</h2>
+            <div>
+              <p>{{together}}</p>
+              <p>{{togetherMore}}</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="{{togetherLabel}}">
+            <div class="same" data-label="{{togetherText}}" data-start="{{togetherA}}|{{togetherB}}|{{togetherC}}" data-parts="{{togetherAylin}}|{{togetherLotte}}|{{togetherJonas}}">{{togetherA}}{{togetherAylin}}{{togetherB}}{{togetherLotte}}{{togetherC}}{{togetherJonas}}</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="{{reactLabel}}" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">{{reactThumb}}</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">{{reactHeart}}</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">{{reactParty}}</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">{{reactIdea}}</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="{{demoPause}}" data-go="{{demoGo}}">{{demoPause}}</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{offlineTitle}}</h2>
+            <div>
+              <p>{{offline}}</p>
+              <p>{{offlineMore}}</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="{{offlineLabel}}" data-saved="{{offlineSaved}}" data-off="{{offlineOff}}" data-one="{{offlineOne}}" data-many="{{offlineMany}}" data-back="{{offlineBack}}" data-text="{{offlineText}}" data-new="{{shopNew1}}|{{shopNew2}}|{{shopNew3}}">
+            <div class="device mine">
+              <p>{{offlineYou}}</p>
+              <p class="state" role="status">{{offlineSaved}}</p>
+              <ul><li class="straw">{{shop1}}</li><li class="mint">{{shop2}}</li><li class="sky">{{shop3}}</li></ul>
+              <button type="button" class="more" hidden>{{offlineAdd}}</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="{{offlineCut}}" data-join="{{offlineJoin}}" hidden>{{offlineCut}}</button>
+            </div>
+            <div class="device theirs">
+              <p>{{offlineAylin}}</p>
+              <p class="state">{{offlineSaved}}</p>
+              <ul><li class="straw">{{shop1}}</li><li class="mint">{{shop2}}</li><li class="sky">{{shop3}}</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{workshopTitle}}</h2>
+            <div>
+              <p>{{workshop}}</p>
+              <p>{{workshopMore}}</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="{{workshopLabel}}" data-step="1" data-left="{{workshopLeft}}" data-done="{{workshopDone}}" data-over="{{workshopHint3}}" data-one="{{votesOne}}" data-many="{{votesMany}}" data-given="{{voteGiven}}" data-taken="{{voteTaken}}" data-none="{{voteNone}}" data-winner="{{voteWinner}}">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">{{step1}}</li><li>{{step2}}</li><li>{{step3}}</li></ol>
+              <p class="question">{{workshopTask}}</p>
+              <div class="clock">
+                <p class="spoken">{{timerLeft}}</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="{{timerPause}}" data-go="{{timerGo}}">{{timerPause}}</button>
+                <button type="button" class="longer">{{timerMore}}</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>{{workshopHint1}}</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>{{idea1}}</span></li>
+                <li class="sky"><span>{{idea2}}</span></li>
+                <li class="mint"><span>{{idea3}}</span></li>
+                <li class="lilac"><span>{{idea4}}</span></li>
+                <li class="salmon"><span>{{idea5}}</span></li>
+                <li class="straw"><span>{{idea6}}</span></li>
+              </ul>
+              <button type="button" class="next" data-start="{{stepStart}}" data-end="{{stepEnd}}" data-again="{{stepAgain}}" hidden>{{stepStart}}</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{allTitle}}</h2>
+            <div>
+              <p>{{all}}</p>
+              <p>{{allHint}}</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="{{allTitle}}" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="{{aboutAll}}">{{partAll}}</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="{{aboutNotes}}">{{partNotes}}</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="{{aboutFlow}}">{{partFlow}}</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="{{aboutKanban}}">{{partKanban}}</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="{{aboutPlan}}">{{partPlan}}</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="{{aboutTable}}">{{partTable}}</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="{{aboutMap}}">{{partMap}}</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+{{boardPicture}}
+            </div>
+            <figcaption><p class="about" role="status">{{aboutAll}}</p><p class="small">{{boardCaption}}</p></figcaption>
+          </figure>
+          <h3 class="more-title">{{moreTitle}}</h3>
+          <dl class="also">
+            <div><dt>{{versionsTitle}}</dt><dd>{{versions}}</dd></div>
+            <div><dt>{{searchTitle}}</dt><dd>{{search}}</dd></div>
+            <div><dt>{{exportTitle}}</dt><dd>{{export}}</dd></div>
+            <div><dt>{{templatesTitle}}</dt><dd>{{templates}}</dd></div>
+            <div><dt>{{presentTitle}}</dt><dd>{{present}}</dd></div>
+            <div><dt>{{guestsTitle}}</dt><dd>{{guests}}</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2>{{freeTitle}}</h2>
+          <div>
+            <p>{{free}}</p>
+            <p>{{freeOwn}}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>{{missingTitle}}</h2>
+            <div>
+              <p><strong>{{warning}}</strong></p>
+              <ul>
+                <li>{{onlyHere}}</li>
+                <li>{{signIn}}</li>
+                <li>{{accounts}}</li>
+                <li>{{security}}</li>
+                <li>{{devices}}</li>
+              </ul>
+              <p><a href="{{repository}}/blob/main/docs/known-issues.md">{{issuesLink}}</a></p>
+            </div>
+          </div>
+          <div class="lead">
+            <h3 id="next">{{nextTitle}}</h3>
+            <div>
+              <dl class="versions">
+                <dt>0.1.1</dt>
+                <dd>{{next011}}</dd>
+                <dt>0.2.0</dt>
+                <dd>{{next020}}</dd>
+                <dt>0.3.0</dt>
+                <dd>{{next030}}</dd>
+                <dt>0.4.0</dt>
+                <dd>{{next040}}</dd>
+                <dt>0.4.1</dt>
+                <dd>{{next041}}</dd>
+                <dt>0.5.0</dt>
+                <dd>{{next050}}</dd>
+                <dt>0.6.0</dt>
+                <dd>{{next060}}</dd>
+                <dt>1.0.0</dt>
+                <dd>{{next100}}</dd>
+              </dl>
+              <p>{{dates}}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>{{startTitle}}</h2>
+          <div>
+            <p>{{start}}</p>
+            <p class="actions"><a class="button strong" href="{{repository}}#start">{{startReadme}}</a></p>
+            <ul class="links">
+              <li><a href="{{repository}}/issues">{{joinIssues}}</a></li>
+              <li><a href="{{repository}}/blob/main/CONTRIBUTING.md">{{joinCode}}</a></li>
+              <li><a href="{{repository}}/blob/main/SECURITY.md">{{joinSecurity}}</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>

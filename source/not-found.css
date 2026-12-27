@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; --ground: #efece4; --ink: #17383c; --focus: #177581; }
+@media (prefers-color-scheme: dark) { :root { --ground: #0d1719; --ink: #eef0ea; --focus: #6fcbd4; } }
+* { box-sizing: border-box; margin: 0; }
+body { display: grid; place-items: center; min-height: 100vh; padding: 2rem 1.25rem; background: var(--ground); color: var(--ink); font: 1.0625rem/1.55 system-ui, sans-serif; text-align: center; }
+img { display: block; max-width: 100%; height: auto; margin: 0 auto 1.5rem; }
+h1 { font-size: 1.75rem; line-height: 1.2; }
+div { margin-top: 2rem; }
+a { display: inline-flex; align-items: center; min-height: 2.75rem; color: inherit; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 3px; }

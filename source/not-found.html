@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src '{{styleHash}}'; img-src data:">
+    <title>{{notFound}} – Zukumi</title>
+    <style>{{style}}</style>
+  </head>
+  <body>
+    <main>
+      <picture>
+        <source srcset="{{pictureDark}}" media="(prefers-color-scheme: dark)">
+        <img src="{{pictureLight}}" alt="" width="180" height="180">
+      </picture>
+      <h1>{{notFound}}</h1>
+      <p><a href="{{start}}">{{toStart}}</a></p>
+{{others}}
+    </main>
+  </body>
+</html>

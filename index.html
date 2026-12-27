@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en" dir="ltr" id="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self' 'sha256-VvztM6PluKYAR/so9g8MLGBaMIZk5hzkBIWAyeXksGo='">
+    <script>(() => {
+  // An address with an anchor was chosen on purpose, the switch to this language has one as well.
+  if (location.hash) return;
+  const paths = {"en":"","de":"de/"};
+  let chosen = null;
+  try {
+    chosen = localStorage.getItem('zukumi-language');
+  } catch {
+    // The browser blocks the storage, so its own languages decide.
+  }
+  const wanted = navigator.languages.map((tag) => tag.split('-')[0].toLowerCase());
+  const path = paths[[chosen, ...wanted].find((code) => code in paths)];
+  if (path) location.replace(path);
+})();</script>
+    <title>Zukumi, the open-source online whiteboard</title>
+    <link rel="canonical" href="https://zukumi-app.github.io/">
+    <link rel="alternate" hreflang="en" href="https://zukumi-app.github.io/">
+    <link rel="alternate" hreflang="de" href="https://zukumi-app.github.io/de/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi-app.github.io/">
+    <meta name="description" content="Several people write on the same board at once. Free, open source and with European law in mind.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, the open-source online whiteboard">
+    <meta property="og:description" content="Several people write on the same board at once. Free, open source and with European law in mind.">
+    <meta property="og:url" content="https://zukumi-app.github.io/">
+    <meta property="og:locale" content="en">
+    <meta property="og:image" content="https://zukumi-app.github.io/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A petrol board with sticky notes and the pointers of three people, next to the logo and the words: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script src="choice.js" defer></script>
+    <script type="module" src="chapters.js"></script>
+    <script type="module" src="board.js"></script>
+    <script type="module" src="hidden.js"></script>
+    <script type="module" src="keys.js"></script>
+    <script type="module" src="access.js"></script>
+    <script type="module" src="together.js"></script>
+    <script type="module" src="offline.js"></script>
+    <script type="module" src="workshop.js"></script>
+    <script type="module" src="look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="#en">
+        <picture>
+          <source srcset="img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Chapters</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Chapters">
+        <ul>
+          <li><a href="#hidden">Hidden writing</a></li>
+          <li><a href="#law">EU law</a></li>
+          <li><a href="#together">Together</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">On the board</a></li>
+          <li><a href="#free">Free</a></li>
+          <li><a href="#missing">What is missing</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Language">
+        <ul class="languages">
+          <li><a href="#en" lang="en" hreflang="en" aria-current="page">English</a></li>
+          <li><a href="de/" lang="de" hreflang="de">Deutsch</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>An online whiteboard for teams. <span>Free and open source.</span> <span>You decide where your data is kept.</span></h1>
+          <p>Collect ideas, plan and hold workshops together, everybody on the same board at the same time.</p>
+          <p>Our focus is European law, data protection and accessibility first.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">View on GitHub</a>
+            <a class="button quiet" href="#start">How to start</a>
+          </p>
+          <p class="small">Version 0.1.0 is for trying it out. <a href="#missing">What is still missing</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Demo board to try out" data-text="Text of the note" data-move="Move the note, with the arrow keys as well" data-moved="Note moved" data-typed="A radio from 1974|Jeans, torn at the knee">
+          <div class="frame" aria-hidden="true"><span>Before Saturday</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Move the note, with the arrow keys as well"></button><div class="text">Toasters. Always toasters.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Move the note, with the arrow keys as well"></button><div class="text">A music box that plays too slowly</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Move the note, with the arrow keys as well"></button><div class="text">Who brings tools?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Move the note, with the arrow keys as well"></button><div class="text">Coffee and cake</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Move the note, with the arrow keys as well"></button><div class="text">Find a second sewing machine</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Move the note, with the arrow keys as well"></button><div class="text">A radio from 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>New note</button>
+          <button type="button" class="pause" data-pause="Pause the others" data-go="Let the others go on">Pause the others</button>
+          <button type="button" class="depth" aria-pressed="true">3D notes</button>
+          <p>Try it: drag the notes and write on them. This is a demo, nothing leaves your browser.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>First everyone writes alone.</span> <span>Then everyone sees it all.</span></h2>
+            <div>
+              <p>Ideas do not follow whoever writes first or speaks loudest. In a hidden round the others only see the back of your note until all notes are revealed together.</p>
+              <p>You choose whether names stand on the notes afterwards. In an anonymous round Zukumi does not store who wrote what.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Your note" data-hidden="Hidden note" data-count="{n} notes" data-shown="All 8 revealed">
+            <div class="strip">
+              <p class="task">What should we do differently next time?</p>
+              <p class="count">All 8 revealed</p>
+              <button type="button" class="reveal" data-reveal="Reveal all" data-again="Hide again" hidden>Reveal all</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Start with the coffee, not with the screws</div><p>You</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Two people at the sewing table</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">More light at the back</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">A quiet corner</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Bring your own mug</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">More mugs for the coffee</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">A bigger sign for the numbers</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Start an hour later</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Nobody sees who writes where</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Who is looking?</legend>
+                <label><input type="radio" name="view" value="own" checked>You</label>
+                <label><input type="radio" name="view" value="others">The others</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Pause the others" data-go="Let the others go on" hidden>Pause the others</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">The server does not send hidden texts to anybody else before the reveal. Whoever runs the server can read them.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>European law in mind.</span> <span>Your data stays with you.</span> <span>Nobody needs a mouse.</span></h2>
+            <div>
+              <p>What the EU demands of data protection and accessibility shapes what we build, and in which order.</p>
+              <p>Try it right here: first the board without a mouse, then the rights to a board.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Put the mouse aside</h3>
+            <p>Zukumi shows the same board twice: as a surface with notes and as a list. A change on one side is on the other at once. On both you can write, move and vote with the keyboard.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Board and list to try out with the keyboard" data-solved="“Fetch the key” is done, on the board and in the list." data-note="Note, {color}: {text}. In “{frame}”, {n} of {count}." data-outside="Note, {color}: {text}. Outside of frames." data-selected="{note} Selected, the arrow keys move it." data-released="{note} No longer selected." data-first="Nothing is selected. The space bar selects the note." data-moved="“{text}” is now in “{frame}”." data-writing="Writing in the note. Escape ends it." data-added="Note added, next to “{text}”." data-empty="Empty note" data-move="Move to “{frame}”" data-straw="yellow" data-sky="blue" data-mint="green" data-lilac="purple">
+            <div class="goal">
+              <p data-task="Bring “Fetch the key” to “Done”, without a mouse.">Bring “Fetch the key” to “Done”, without a mouse.</p>
+              <button type="button" class="begin" data-start="Start" data-again="Once more" hidden>Start</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>To do</span></div>
+                <div class="lane done" data-frame="done"><span>Done</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Borrow 40 chairs</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Fetch the key</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Print the numbers</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Reserve the depot</span></div>
+              </div>
+              <div class="outline">
+                <h4>List</h4>
+                <p id="list-open">To do</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Borrow 40 chairs</li><li>Fetch the key</li><li>Print the numbers</li></ul>
+                <p id="list-done">Done</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Reserve the depot</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Text for screen readers</b><p>Press “Start”, or press the keys below.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>next</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Space</button><span>select</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>move</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>write</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>new note</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>You decide who sees what</h2>
+              <div>
+                <p>Every board has its own rights. Choose what Jonas may do and look at his screen.</p>
+                <p>The history of the board notes every change of access. It does not note who worked how much.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Access for Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich has no access">No access</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich can view the board">Can view</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich can comment" checked>Can comment</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich can edit the board">Can edit</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">What Jonas sees</p>
+                <div class="window">
+                  <p class="shut">You no longer have access to this board.</p>
+                  <div class="open-board">
+                    <p class="title">Repair day</p>
+                    <div class="slip straw">Toasters. Always toasters.</div>
+                    <div class="slip sky">Who brings tools?</div>
+                    <div class="slip mint">Coffee and cake</div>
+                    <div class="slip white own">A radio from 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> I still have a second toolbox.</p>
+                    <p class="only">You can only view this board.</p>
+                    <p class="write">Write a comment</p>
+                    <ul class="toolbar"><li>Note</li><li>Text</li><li>Shape</li><li>Pen</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>History of the board</p>
+                <ol data-by="You, {time}"><li>Jonas Perlich can comment<span>You</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>What you delete does not stay forever</h3>
+              <p>Drag the days and see what is gone for good. The administration can shorten some of these periods.</p>
+            </div>
+            <div class="keep" data-day="Day {n}" data-gone="deleted">
+              <div class="days" hidden>
+                <label for="days">Days</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Log of the changes</span><i aria-hidden="true"></i><b>7 days</b></li>
+                <li class="d30" data-days="30"><span>Boards in the trash</span><i aria-hidden="true"></i><b>30 days</b></li>
+                <li class="d30" data-days="30"><span>Deleted notes and comments</span><i aria-hidden="true"></i><b>30 days</b></li>
+                <li class="d30" data-days="30"><span>Versions without a name</span><i aria-hidden="true"></i><b>30 days</b></li>
+                <li class="d30" data-days="30"><span>Expired links and their guests</span><i aria-hidden="true"></i><b>30 days</b></li>
+                <li class="d90" data-days="90"><span>Notifications</span><i aria-hidden="true"></i><b>90 days</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>What Zukumi does for it</h3>
+              <ul><li>Zukumi loads nothing from other companies and has no trackers.</li><li>Pointers and presence are never stored. Nobody can have single people evaluated, not even administrators.</li><li>Administrators have to give a reason before they open a board of a team they do not belong to. The access lasts 60 minutes and is in the audit log.</li><li>Text has a contrast of at least 4.5:1. A test checks every pair of colours.</li></ul>
+              <p><strong>European law is our goal. Nobody has certified Zukumi.</strong> <a href="#next">What comes next</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Everybody writes at the same time, even in the same sentence.</h2>
+            <div>
+              <p>Three people are working on this note right now. Click into the text and write along, nobody has to wait and no letter gets lost.</p>
+              <p>On the board you see everybody’s pointer with a name. You can follow somebody, comment and react.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="A note for everybody">
+            <div class="same" data-label="Text of the note, others are writing in it as well" data-start="On Saturday| we repair what you bring|." data-parts=" from 10 to 4| to the old tram depot| Toasters, lamps, even music boxes.">On Saturday from 10 to 4 we repair what you bring to the old tram depot. Toasters, lamps, even music boxes.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="React to the note" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Thumbs up</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Heart</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Celebrate</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pause the others" data-go="Let the others go on">Pause the others</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>The connection drops.</span> <span>You go on writing.</span></h2>
+            <div>
+              <p>An open board keeps working without a connection. Your changes wait in the browser and are sent as soon as it is back.</p>
+              <p>Cut the connection, change something on your side and connect again.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Two screens with the same notes" data-saved="Saved" data-off="Offline" data-one="Offline, 1 object not saved yet" data-many="Offline, {n} objects not saved yet" data-back="Reconnecting" data-text="Text of the note" data-new="Bulbs for the lamps|Milk|Paper cups">
+            <div class="device mine">
+              <p>Your screen</p>
+              <p class="state" role="status">Saved</p>
+              <ul><li class="straw">Coffee, two packs</li><li class="mint">Plum cake, three trays</li><li class="sky">Solder</li></ul>
+              <button type="button" class="more" hidden>New note</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Cut the connection" data-join="Connect again" hidden>Cut the connection</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin’s screen</p>
+              <p class="state">Saved</p>
+              <ul><li class="straw">Coffee, two packs</li><li class="mint">Plum cake, three trays</li><li class="sky">Solder</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>You lead.</span> <span>Zukumi keeps the time and counts the votes.</span></h2>
+            <div>
+              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and brief are on everybody’s screen.</p>
+              <p>Until the end everybody sees only their own votes. Zukumi never shows who voted for what.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="A vote to try out" data-step="1" data-left="{n} of 3 votes left" data-done="{n} of 4 done" data-over="The vote has ended." data-one="1 vote" data-many="{n} votes" data-given="Vote given, {n} of 3 left." data-taken="Vote taken back, {n} of 3 left." data-none="You have no votes left." data-winner="The vote has ended. In front: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Brief</li><li>Vote</li><li>Ranking</li></ol>
+              <p class="question">What do we repair first?</p>
+              <div class="clock">
+                <p class="spoken">Time left</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pause" data-go="Resume">Pause</button>
+                <button type="button" class="longer">+1 minute</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Everybody has three votes, at most one per note.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>The music box</span></li>
+                <li class="sky"><span>The coffee machine</span></li>
+                <li class="mint"><span>Three bicycles</span></li>
+                <li class="lilac"><span>The radio from 1974</span></li>
+                <li class="salmon"><span>A pair of jeans</span></li>
+                <li class="straw"><span>Grandmother’s clock</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Start vote" data-end="End vote" data-again="Start again" hidden>Start vote</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Everything for a project fits on one board</h2>
+            <div>
+              <p>Collect, sort, decide and hand out the tasks without changing the tool. A board has room for 20,000 objects.</p>
+              <p>This is a real board. Choose what you want to look at.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Everything for a project fits on one board" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Notes, a flow chart, tasks, a table and a mind map for one repair day, side by side.">Whole board</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Write, comment and circle with the pen what belongs together.">Notes</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Connectors stay attached when you move a shape.">Flow chart</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Cards have a due date and somebody who takes care of them. Jonas has just chosen one.">Kanban board</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Shapes in a frame become a plan of the depot. Lotte is pointing at the free space.">Room plan</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Rows and columns can be moved, and several people write in the cells.">Table</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tab adds a topic, Enter adds one next to it.">Mind map</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+          <picture>
+            <source type="image/avif" srcset="img/board-en-dark-4800.avif 4800w, img/board-en-dark-2400.avif 2400w, img/board-en-dark-1600.avif 1600w, img/board-en-dark-1000.avif 1000w" sizes="90vw" media="(prefers-color-scheme: dark)" width="1600" height="900">
+            <source type="image/avif" srcset="img/board-en-light-4800.avif 4800w, img/board-en-light-2400.avif 2400w, img/board-en-light-1600.avif 1600w, img/board-en-light-1000.avif 1000w" sizes="90vw" width="1600" height="900">
+            <img src="img/board-en-light-1600.webp" alt="A board in Zukumi called Repair day: sticky notes with things to repair, a flow chart, a Kanban board, a room plan, a table and a mind map. Three other people have their pointers on it." width="1600" height="900" loading="lazy">
+          </picture>
+            </div>
+            <figcaption><p class="about" role="status">Notes, a flow chart, tasks, a table and a mind map for one repair day, side by side.</p><p class="small">Example board “Repair day”</p></figcaption>
+          </figure>
+          <h3 class="more-title">What else is in it</h3>
+          <dl class="also">
+            <div><dt>Versions</dt><dd>Go back to an earlier state of the board.</dd></div>
+            <div><dt>Search</dt><dd>Find a text on the board or in all of your boards.</dd></div>
+            <div><dt>Export</dt><dd>Take your work with you as PDF, PNG, SVG, CSV or a board file.</dd></div>
+            <div><dt>Templates</dt><dd>Start with a finished board or save your own as a template.</dd></div>
+            <div><dt>Present</dt><dd>Every frame becomes a slide, and the others follow.</dd></div>
+            <div><dt>Guests</dt><dd>Invite people with a link that you can revoke.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>It costs nothing.</span> <span>You stay independent.</span></h2>
+          <div>
+            <p>Zukumi is open source under the Apache-2.0 licence. You may use it, change it and pass it on, for commercial purposes too.</p>
+            <p>You run Zukumi yourself. No provider can switch it off, raise the price or look into your boards.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>What is not there yet</h2>
+            <div>
+              <p><strong>Do not run Zukumi on a network or with real data yet.</strong></p>
+              <ul>
+                <li>Zukumi runs only on your own computer, not on a server for others yet.</li>
+                <li>There is no real sign-in, you pick a made-up person.</li>
+                <li>Accounts can be locked but not deleted.</li>
+                <li>AI agents have checked the security, no human expert has yet.</li>
+                <li>Nobody has tried it by hand in Safari, with a real screen reader or on a tablet.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">All known issues</a></p>
+            </div>
+          </div>
+          <div class="lead">
+            <h3 id="next">What comes next</h3>
+            <div>
+              <dl class="versions">
+                <dt>0.1.1</dt>
+                <dd>A new overview for many teams and boards, your own team logos, grouping that is easier to find, more of the mascot, polish of the interface, a section for accessibility in the settings</dd>
+                <dt>0.2.0</dt>
+                <dd>Sign-in, deleting accounts, installation on a server, backups, a security review by a human expert and a guide for users</dd>
+                <dt>0.3.0</dt>
+                <dd>AI agents on the board, off by default and only where somebody allows it</dd>
+                <dt>0.4.0</dt>
+                <dd>All 24 official languages of the EU</dd>
+                <dt>0.4.1</dt>
+                <dd>More world languages, including Arabic from right to left</dd>
+                <dt>0.5.0</dt>
+                <dd>EU law checked point by point, accessibility tested by people, load test, penetration test</dd>
+                <dt>0.6.0</dt>
+                <dd>WebGPU as a second way to draw, as a beta</dd>
+                <dt>1.0.0</dt>
+                <dd>After a pilot with real people, when everything is done and safe</dd>
+              </dl>
+              <p>There are no dates. A version comes out when all of its points are done.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Start and join in</h2>
+          <div>
+            <p>You need Git and Docker with Docker Compose. Then three commands are enough.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">The three commands on GitHub</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Report a problem or suggest something</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Set up the project and change the code</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Report a vulnerability in private</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi is licensed under <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>The typeface is Figtree, under the <a href="fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Zu is Japanese for drawing, kumi for group. We made Zukumi out of the two.</p>
+          <p>The texts and pictures on this website were made with AI, and so was the translation.</p>
+        </div>
+        <ul>
+          <li><a href="legal-notice/">Legal notice</a></li>
+          <li><a href="privacy/">Privacy</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

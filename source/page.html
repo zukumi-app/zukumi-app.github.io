@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}" id="{{lang}}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'{{scriptRule}}">
+{{script}}
+    <title>{{title}}</title>
+    <link rel="canonical" href="{{address}}">
+{{alternates}}
+{{meta}}
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="{{up}}img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="{{up}}img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{up}}img/apple-touch-icon.png">
+    <link rel="preload" href="{{up}}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{up}}style.css">
+    <script src="{{up}}choice.js" defer></script>
+{{demos}}
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="{{home}}">
+        <picture>
+          <source srcset="{{up}}img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="{{up}}img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+{{chapters}}      <nav aria-label="{{languages}}">
+        <ul class="languages">
+{{switch}}
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+{{content}}    </main>
+
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>{{licence}}</p>
+          <p>{{typeface}}</p>
+          <p>{{name}}</p>
+          <p>{{writtenByAi}}</p>
+        </div>
+        <ul>
+          <li><a href="{{legalHref}}">{{legalTitle}}</a></li>
+          <li><a href="{{privacyHref}}">{{privacyTitle}}</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
