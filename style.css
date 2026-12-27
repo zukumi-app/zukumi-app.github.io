@@ -2302,32 +2302,12 @@ h2 span {
   --focus: #17383c;
 }
 
-.missing .lead + .lead {
-  margin-top: clamp(2rem, 3.5vw, 3.25rem);
-}
-
 ul {
   padding-inline-start: 1.1em;
 }
 
 .missing li + li {
   margin-top: 0.25rem;
-}
-
-/* A link leads here, so it needs some air below the header. */
-#next {
-  scroll-margin-top: 1.5rem;
-}
-
-.versions {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.5rem 1.5rem;
-}
-
-.versions dt {
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
 }
 
 .start {
