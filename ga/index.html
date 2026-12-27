@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Caibidlí">
         <ul>
           <li><a href="#everything">Ar an gclár</a></li>
-          <li><a href="#hidden">Scríobh folaithe</a></li>
-          <li><a href="#law">Dlí an AE</a></li>
           <li><a href="#together">Le chéile</a></li>
+          <li><a href="#hidden">Scríobh folaithe</a></li>
           <li><a href="#offline">As líne</a></li>
           <li><a href="#workshop">Ceardlann</a></li>
+          <li><a href="#law">Dlí an AE</a></li>
           <li><a href="#free">Saor in aisce</a></li>
           <li><a href="#missing">In easnamh</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Scríobhann gach duine ag an am céanna, fiú san abairt chéanna.</h2>
+            <div>
+              <p>Tá triúr ag obair ar an nóta seo faoi láthair. Cliceáil sa téacs agus scríobh leo. Ní gá d’aon duine fanacht agus ní chailltear aon litir.</p>
+              <p>Ar an gclár feiceann tú pointeoir gach duine agus ainm leis. Is féidir leat duine a leanúint, trácht a dhéanamh agus freagairt a thabhairt.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Nóta do gach duine">
+            <div class="same" data-label="Téacs an nóta, tá daoine eile ag scríobh ann freisin" data-start="Dé Sathairn| deiseoimid a dtabharfaidh tú leat|." data-parts=", óna 10 go dtí a 4,| chuig an seaniosta tramanna| Tóstaeir, lampaí, fiú boscaí ceoil.">Dé Sathairn, óna 10 go dtí a 4, deiseoimid a dtabharfaidh tú leat chuig an seaniosta tramanna. Tóstaeir, lampaí, fiú boscaí ceoil.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Tabhair freagairt ar an nóta" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Ordóg in airde</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Croí</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Ceiliúradh</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Cuir na daoine eile ar sos" data-go="Lig do na daoine eile leanúint ar aghaidh">Cuir na daoine eile ar sos</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Ní sheolann an freastalaí téacsanna folaithe chuig aon duine eile sula nochtar iad. Is féidir leis an té atá i mbun an fhreastalaí iad a léamh.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Briseann an ceangal.</span> <span>Leanann tusa ort ag scríobh.</span></h2>
+            <div>
+              <p>Leanann clár atá ar oscailt ag obair gan cheangal. Fanann do chuid athruithe sa bhrabhsálaí agus seoltar iad a luaithe a bhíonn an ceangal ar ais.</p>
+              <p>Gearr an ceangal, athraigh rud éigin ar do thaobh féin agus ceangail arís.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Dhá scáileán leis na nótaí céanna" data-saved="Sábháilte" data-off="As líne" data-counts="As líne, 0 réad gan sábháil fós|As líne, 1 réad gan sábháil fós|As líne, 2 réad gan sábháil fós|As líne, 3 réad gan sábháil fós|As líne, 4 réad gan sábháil fós|As líne, 5 réad gan sábháil fós|As líne, 6 réad gan sábháil fós|As líne, 7 réad gan sábháil fós|As líne, 8 réad gan sábháil fós|As líne, 9 réad gan sábháil fós" data-back="Ag athcheangal" data-text="Téacs an nóta" data-new="Bolgáin do na lampaí|Bainne|Cupáin pháipéir">
+            <div class="device mine">
+              <p>Do scáileán</p>
+              <p class="state" role="status">Sábháilte</p>
+              <ul><li class="straw">Caife, dhá phaicéad</li><li class="mint">Cáca plumaí, trí thráidire</li><li class="sky">Sádar</li></ul>
+              <button type="button" class="more" hidden>Nóta nua</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Gearr an ceangal" data-join="Ceangail arís" hidden>Gearr an ceangal</button>
+            </div>
+            <div class="device theirs">
+              <p>Scáileán Aylin</p>
+              <p class="state">Sábháilte</p>
+              <ul><li class="straw">Caife, dhá phaicéad</li><li class="mint">Cáca plumaí, trí thráidire</li><li class="sky">Sádar</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Tusa atá i gceannas.</span> <span>Coinníonn Zukumi an t-am agus comhaireann sé na vótaí.</span></h2>
+            <div>
+              <p>Ullmhaigh céimeanna na ceardlainne, ansin tosaigh iad ceann i ndiaidh a chéile: scríobh, vótáil, cur i láthair. Bíonn an t-amadóir agus an treoir ar scáileán gach duine.</p>
+              <p>Go dtí an deireadh ní fheiceann aon duine ach a chuid vótaí féin. Ní thaispeánann Zukumi riamh cad dó ar vótáil aon duine.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Vótáil le triail" data-step="1" data-left="{n} as 3 vóta fágtha" data-done="{n} as 4 críochnaithe" data-over="Tá deireadh leis an vótáil." data-votes="0 vóta|1 vóta|2 vóta|3 vóta|4 vóta|5 vóta|6 vóta|7 vóta|8 vóta|9 vóta" data-given="Vóta tugtha, {n} as 3 fágtha." data-taken="Vóta tarraingthe siar, {n} as 3 fágtha." data-none="Níl aon vóta fágtha agat." data-winner="Tá deireadh leis an vótáil. Chun tosaigh: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Treoir</li><li>Vótáil</li><li>Rangú</li></ol>
+              <p class="question">Cad a dheiseoimid ar dtús?</p>
+              <div class="clock">
+                <p class="spoken">Am fágtha</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Sos" data-go="Lean ar aghaidh">Sos</button>
+                <button type="button" class="longer">+1 nóiméad</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Tá trí vóta ag gach duine, ceann amháin an nóta ar a mhéad.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>An bosca ceoil</span></li>
+                <li class="sky"><span>An meaisín caife</span></li>
+                <li class="mint"><span>Trí rothar</span></li>
+                <li class="lilac"><span>An raidió ó 1974</span></li>
+                <li class="salmon"><span>Bríste géine</span></li>
+                <li class="straw"><span>Clog Mhamó</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Tosaigh an vótáil" data-end="Críochnaigh an vótáil" data-again="Tosaigh arís" hidden>Tosaigh an vótáil</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Ní lódálann Zukumi aon rud ó chuideachtaí eile agus níl aon rianaitheoirí ann.</li><li>Ní stóráiltear pointeoirí ná láithreacht riamh. Ní féidir le haon duine, fiú riarthóirí, measúnú a fháil ar dhaoine aonair.</li><li>Ní mór do riarthóirí cúis a thabhairt sula n-osclaíonn siad clár de chuid foirne nach baill di iad. Maireann an rochtain 60 nóiméad agus bíonn sí sa loga iniúchta.</li><li>Bíonn codarsnacht 4.5:1 ar a laghad ag an téacs. Seiceálann tástáil gach péire dathanna.</li></ul>
               <p><strong>Is é dlí na hEorpa ár sprioc. Níl Zukumi deimhnithe ag aon duine.</strong> <a href="#missing">Cad atá fós in easnamh</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Scríobhann gach duine ag an am céanna, fiú san abairt chéanna.</h2>
-            <div>
-              <p>Tá triúr ag obair ar an nóta seo faoi láthair. Cliceáil sa téacs agus scríobh leo. Ní gá d’aon duine fanacht agus ní chailltear aon litir.</p>
-              <p>Ar an gclár feiceann tú pointeoir gach duine agus ainm leis. Is féidir leat duine a leanúint, trácht a dhéanamh agus freagairt a thabhairt.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Nóta do gach duine">
-            <div class="same" data-label="Téacs an nóta, tá daoine eile ag scríobh ann freisin" data-start="Dé Sathairn| deiseoimid a dtabharfaidh tú leat|." data-parts=", óna 10 go dtí a 4,| chuig an seaniosta tramanna| Tóstaeir, lampaí, fiú boscaí ceoil.">Dé Sathairn, óna 10 go dtí a 4, deiseoimid a dtabharfaidh tú leat chuig an seaniosta tramanna. Tóstaeir, lampaí, fiú boscaí ceoil.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Tabhair freagairt ar an nóta" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Ordóg in airde</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Croí</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Ceiliúradh</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Cuir na daoine eile ar sos" data-go="Lig do na daoine eile leanúint ar aghaidh">Cuir na daoine eile ar sos</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Briseann an ceangal.</span> <span>Leanann tusa ort ag scríobh.</span></h2>
-            <div>
-              <p>Leanann clár atá ar oscailt ag obair gan cheangal. Fanann do chuid athruithe sa bhrabhsálaí agus seoltar iad a luaithe a bhíonn an ceangal ar ais.</p>
-              <p>Gearr an ceangal, athraigh rud éigin ar do thaobh féin agus ceangail arís.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Dhá scáileán leis na nótaí céanna" data-saved="Sábháilte" data-off="As líne" data-counts="As líne, 0 réad gan sábháil fós|As líne, 1 réad gan sábháil fós|As líne, 2 réad gan sábháil fós|As líne, 3 réad gan sábháil fós|As líne, 4 réad gan sábháil fós|As líne, 5 réad gan sábháil fós|As líne, 6 réad gan sábháil fós|As líne, 7 réad gan sábháil fós|As líne, 8 réad gan sábháil fós|As líne, 9 réad gan sábháil fós" data-back="Ag athcheangal" data-text="Téacs an nóta" data-new="Bolgáin do na lampaí|Bainne|Cupáin pháipéir">
-            <div class="device mine">
-              <p>Do scáileán</p>
-              <p class="state" role="status">Sábháilte</p>
-              <ul><li class="straw">Caife, dhá phaicéad</li><li class="mint">Cáca plumaí, trí thráidire</li><li class="sky">Sádar</li></ul>
-              <button type="button" class="more" hidden>Nóta nua</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Gearr an ceangal" data-join="Ceangail arís" hidden>Gearr an ceangal</button>
-            </div>
-            <div class="device theirs">
-              <p>Scáileán Aylin</p>
-              <p class="state">Sábháilte</p>
-              <ul><li class="straw">Caife, dhá phaicéad</li><li class="mint">Cáca plumaí, trí thráidire</li><li class="sky">Sádar</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Tusa atá i gceannas.</span> <span>Coinníonn Zukumi an t-am agus comhaireann sé na vótaí.</span></h2>
-            <div>
-              <p>Ullmhaigh céimeanna na ceardlainne, ansin tosaigh iad ceann i ndiaidh a chéile: scríobh, vótáil, cur i láthair. Bíonn an t-amadóir agus an treoir ar scáileán gach duine.</p>
-              <p>Go dtí an deireadh ní fheiceann aon duine ach a chuid vótaí féin. Ní thaispeánann Zukumi riamh cad dó ar vótáil aon duine.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Vótáil le triail" data-step="1" data-left="{n} as 3 vóta fágtha" data-done="{n} as 4 críochnaithe" data-over="Tá deireadh leis an vótáil." data-votes="0 vóta|1 vóta|2 vóta|3 vóta|4 vóta|5 vóta|6 vóta|7 vóta|8 vóta|9 vóta" data-given="Vóta tugtha, {n} as 3 fágtha." data-taken="Vóta tarraingthe siar, {n} as 3 fágtha." data-none="Níl aon vóta fágtha agat." data-winner="Tá deireadh leis an vótáil. Chun tosaigh: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Treoir</li><li>Vótáil</li><li>Rangú</li></ol>
-              <p class="question">Cad a dheiseoimid ar dtús?</p>
-              <div class="clock">
-                <p class="spoken">Am fágtha</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Sos" data-go="Lean ar aghaidh">Sos</button>
-                <button type="button" class="longer">+1 nóiméad</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Tá trí vóta ag gach duine, ceann amháin an nóta ar a mhéad.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>An bosca ceoil</span></li>
-                <li class="sky"><span>An meaisín caife</span></li>
-                <li class="mint"><span>Trí rothar</span></li>
-                <li class="lilac"><span>An raidió ó 1974</span></li>
-                <li class="salmon"><span>Bríste géine</span></li>
-                <li class="straw"><span>Clog Mhamó</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Tosaigh an vótáil" data-end="Críochnaigh an vótáil" data-again="Tosaigh arís" hidden>Tosaigh an vótáil</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

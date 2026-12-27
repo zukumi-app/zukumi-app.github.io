@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Kapitel">
         <ul>
           <li><a href="#everything">Auf dem Board</a></li>
-          <li><a href="#hidden">Verdeckt schreiben</a></li>
-          <li><a href="#law">EU-Recht</a></li>
           <li><a href="#together">Gemeinsam</a></li>
+          <li><a href="#hidden">Verdeckt schreiben</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">EU-Recht</a></li>
           <li><a href="#free">Kostenlos</a></li>
           <li><a href="#missing">Was noch fehlt</a></li>
         </ul>
@@ -244,6 +244,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Alle schreiben gleichzeitig, sogar im selben Satz.</h2>
+            <div>
+              <p>An dieser Notiz arbeiten gerade drei Personen. Klicken Sie in den Text und schreiben Sie mit: Niemand muss warten, kein Buchstabe geht verloren.</p>
+              <p>Auf dem Board sehen Sie die Zeiger der anderen mit ihren Namen. Sie können jemandem folgen, kommentieren und reagieren.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Eine Notiz für alle">
+            <div class="same" data-label="Text der Notiz, andere schreiben auch darin" data-start="Am Samstag| reparieren wir|, was Sie mitbringen." data-parts=" von 10 bis 16 Uhr| im alten Straßenbahndepot| Toaster, Lampen, sogar Spieluhren.">Am Samstag von 10 bis 16 Uhr reparieren wir im alten Straßenbahndepot, was Sie mitbringen. Toaster, Lampen, sogar Spieluhren.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Auf die Notiz reagieren" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Daumen hoch</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Herz</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Feiern</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Die anderen anhalten" data-go="Die anderen weitermachen lassen">Die anderen anhalten</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -286,6 +311,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Der Server schickt verdeckte Texte vor dem Aufdecken an niemand anderen. Wer den Server betreibt, kann sie lesen.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Die Verbindung bricht ab.</span> <span>Sie schreiben weiter.</span></h2>
+            <div>
+              <p>Ein geöffnetes Board funktioniert auch ohne Verbindung. Ihre Änderungen warten im Browser und werden gesendet, sobald sie wieder da ist.</p>
+              <p>Trennen Sie die Verbindung, ändern Sie etwas auf Ihrer Seite und verbinden Sie wieder.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Zwei Bildschirme mit denselben Notizen" data-saved="Gespeichert" data-off="Offline" data-counts="Offline, 0 Objekte noch nicht gespeichert|Offline, 1 Objekt noch nicht gespeichert|Offline, 2 Objekte noch nicht gespeichert|Offline, 3 Objekte noch nicht gespeichert|Offline, 4 Objekte noch nicht gespeichert|Offline, 5 Objekte noch nicht gespeichert|Offline, 6 Objekte noch nicht gespeichert|Offline, 7 Objekte noch nicht gespeichert|Offline, 8 Objekte noch nicht gespeichert|Offline, 9 Objekte noch nicht gespeichert" data-back="Verbindung wird wiederhergestellt" data-text="Text der Notiz" data-new="Birnen für die Lampen|Milch|Pappbecher">
+            <div class="device mine">
+              <p>Ihr Bildschirm</p>
+              <p class="state" role="status">Gespeichert</p>
+              <ul><li class="straw">Kaffee, zwei Packungen</li><li class="mint">Pflaumenkuchen, drei Bleche</li><li class="sky">Lötzinn</li></ul>
+              <button type="button" class="more" hidden>Neue Notiz</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Verbindung trennen" data-join="Wieder verbinden" hidden>Verbindung trennen</button>
+            </div>
+            <div class="device theirs">
+              <p>Bildschirm von Aylin</p>
+              <p class="state">Gespeichert</p>
+              <ul><li class="straw">Kaffee, zwei Packungen</li><li class="mint">Pflaumenkuchen, drei Bleche</li><li class="sky">Lötzinn</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Sie leiten.</span> <span>Zukumi achtet auf die Zeit und zählt die Stimmen.</span></h2>
+            <div>
+              <p>Bereiten Sie den Ablauf vor und starten Sie dann einen Schritt nach dem anderen: schreiben, abstimmen, präsentieren. Timer und Auftrag stehen bei allen auf dem Bildschirm.</p>
+              <p>Bis zum Ende sieht jede Person nur ihre eigenen Stimmen. Wer wofür gestimmt hat, zeigt Zukumi nie.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Eine Abstimmung zum Ausprobieren" data-step="1" data-left="Noch {n} von 3 Stimmen" data-done="{n} von 4 fertig" data-over="Die Abstimmung ist beendet." data-votes="0 Stimmen|1 Stimme|2 Stimmen|3 Stimmen|4 Stimmen|5 Stimmen|6 Stimmen|7 Stimmen|8 Stimmen|9 Stimmen" data-given="Stimme gegeben, noch {n} von 3." data-taken="Stimme zurückgenommen, noch {n} von 3." data-none="Sie haben keine Stimmen mehr." data-winner="Die Abstimmung ist beendet. Vorn liegt: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Auftrag</li><li>Abstimmung</li><li>Rangliste</li></ol>
+              <p class="question">Was reparieren wir zuerst?</p>
+              <div class="clock">
+                <p class="spoken">Restzeit</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Anhalten" data-go="Fortsetzen">Anhalten</button>
+                <button type="button" class="longer">+1 Minute</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Alle haben drei Stimmen, höchstens eine je Notiz.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Die Spieluhr</span></li>
+                <li class="sky"><span>Die Kaffeemaschine</span></li>
+                <li class="mint"><span>Drei Fahrräder</span></li>
+                <li class="lilac"><span>Das Radio von 1974</span></li>
+                <li class="salmon"><span>Eine Jeans</span></li>
+                <li class="straw"><span>Großmutters Uhr</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Abstimmung starten" data-end="Abstimmung beenden" data-again="Von vorn" hidden>Abstimmung starten</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -402,99 +495,6 @@
               <ul><li>Zukumi lädt nichts von anderen Firmen und verfolgt niemanden.</li><li>Zeiger und Anwesenheit werden nie gespeichert. Einzelne Personen lassen sich nicht auswerten, auch nicht von Administratoren.</li><li>Administratoren müssen einen Grund nennen, bevor sie das Board eines Teams öffnen, dem sie nicht angehören. Der Zugriff gilt 60 Minuten und steht im Audit-Log.</li><li>Text hat mindestens einen Kontrast von 4,5:1. Ein Test prüft jedes Farbpaar.</li></ul>
               <p><strong>Europäisches Recht ist unser Ziel. Zertifiziert ist Zukumi nicht.</strong> <a href="#missing">Was noch fehlt</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Alle schreiben gleichzeitig, sogar im selben Satz.</h2>
-            <div>
-              <p>An dieser Notiz arbeiten gerade drei Personen. Klicken Sie in den Text und schreiben Sie mit: Niemand muss warten, kein Buchstabe geht verloren.</p>
-              <p>Auf dem Board sehen Sie die Zeiger der anderen mit ihren Namen. Sie können jemandem folgen, kommentieren und reagieren.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Eine Notiz für alle">
-            <div class="same" data-label="Text der Notiz, andere schreiben auch darin" data-start="Am Samstag| reparieren wir|, was Sie mitbringen." data-parts=" von 10 bis 16 Uhr| im alten Straßenbahndepot| Toaster, Lampen, sogar Spieluhren.">Am Samstag von 10 bis 16 Uhr reparieren wir im alten Straßenbahndepot, was Sie mitbringen. Toaster, Lampen, sogar Spieluhren.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Auf die Notiz reagieren" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Daumen hoch</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Herz</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Feiern</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Die anderen anhalten" data-go="Die anderen weitermachen lassen">Die anderen anhalten</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Die Verbindung bricht ab.</span> <span>Sie schreiben weiter.</span></h2>
-            <div>
-              <p>Ein geöffnetes Board funktioniert auch ohne Verbindung. Ihre Änderungen warten im Browser und werden gesendet, sobald sie wieder da ist.</p>
-              <p>Trennen Sie die Verbindung, ändern Sie etwas auf Ihrer Seite und verbinden Sie wieder.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Zwei Bildschirme mit denselben Notizen" data-saved="Gespeichert" data-off="Offline" data-counts="Offline, 0 Objekte noch nicht gespeichert|Offline, 1 Objekt noch nicht gespeichert|Offline, 2 Objekte noch nicht gespeichert|Offline, 3 Objekte noch nicht gespeichert|Offline, 4 Objekte noch nicht gespeichert|Offline, 5 Objekte noch nicht gespeichert|Offline, 6 Objekte noch nicht gespeichert|Offline, 7 Objekte noch nicht gespeichert|Offline, 8 Objekte noch nicht gespeichert|Offline, 9 Objekte noch nicht gespeichert" data-back="Verbindung wird wiederhergestellt" data-text="Text der Notiz" data-new="Birnen für die Lampen|Milch|Pappbecher">
-            <div class="device mine">
-              <p>Ihr Bildschirm</p>
-              <p class="state" role="status">Gespeichert</p>
-              <ul><li class="straw">Kaffee, zwei Packungen</li><li class="mint">Pflaumenkuchen, drei Bleche</li><li class="sky">Lötzinn</li></ul>
-              <button type="button" class="more" hidden>Neue Notiz</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Verbindung trennen" data-join="Wieder verbinden" hidden>Verbindung trennen</button>
-            </div>
-            <div class="device theirs">
-              <p>Bildschirm von Aylin</p>
-              <p class="state">Gespeichert</p>
-              <ul><li class="straw">Kaffee, zwei Packungen</li><li class="mint">Pflaumenkuchen, drei Bleche</li><li class="sky">Lötzinn</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Sie leiten.</span> <span>Zukumi achtet auf die Zeit und zählt die Stimmen.</span></h2>
-            <div>
-              <p>Bereiten Sie den Ablauf vor und starten Sie dann einen Schritt nach dem anderen: schreiben, abstimmen, präsentieren. Timer und Auftrag stehen bei allen auf dem Bildschirm.</p>
-              <p>Bis zum Ende sieht jede Person nur ihre eigenen Stimmen. Wer wofür gestimmt hat, zeigt Zukumi nie.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Eine Abstimmung zum Ausprobieren" data-step="1" data-left="Noch {n} von 3 Stimmen" data-done="{n} von 4 fertig" data-over="Die Abstimmung ist beendet." data-votes="0 Stimmen|1 Stimme|2 Stimmen|3 Stimmen|4 Stimmen|5 Stimmen|6 Stimmen|7 Stimmen|8 Stimmen|9 Stimmen" data-given="Stimme gegeben, noch {n} von 3." data-taken="Stimme zurückgenommen, noch {n} von 3." data-none="Sie haben keine Stimmen mehr." data-winner="Die Abstimmung ist beendet. Vorn liegt: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Auftrag</li><li>Abstimmung</li><li>Rangliste</li></ol>
-              <p class="question">Was reparieren wir zuerst?</p>
-              <div class="clock">
-                <p class="spoken">Restzeit</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Anhalten" data-go="Fortsetzen">Anhalten</button>
-                <button type="button" class="longer">+1 Minute</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Alle haben drei Stimmen, höchstens eine je Notiz.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Die Spieluhr</span></li>
-                <li class="sky"><span>Die Kaffeemaschine</span></li>
-                <li class="mint"><span>Drei Fahrräder</span></li>
-                <li class="lilac"><span>Das Radio von 1974</span></li>
-                <li class="salmon"><span>Eine Jeans</span></li>
-                <li class="straw"><span>Großmutters Uhr</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Abstimmung starten" data-end="Abstimmung beenden" data-again="Von vorn" hidden>Abstimmung starten</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

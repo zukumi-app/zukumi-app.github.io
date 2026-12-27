@@ -73,11 +73,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Ενότητες">
         <ul>
           <li><a href="#everything">Στον πίνακα</a></li>
-          <li><a href="#hidden">Κρυφός γύρος</a></li>
-          <li><a href="#law">Δίκαιο της ΕΕ</a></li>
           <li><a href="#together">Μαζί</a></li>
+          <li><a href="#hidden">Κρυφός γύρος</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">Δίκαιο της ΕΕ</a></li>
           <li><a href="#free">Δωρεάν</a></li>
           <li><a href="#missing">Τι λείπει</a></li>
         </ul>
@@ -244,6 +244,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Όλοι γράφουν ταυτόχρονα, ακόμη και στην ίδια πρόταση.</h2>
+            <div>
+              <p>Τρία άτομα δουλεύουν τώρα σε αυτή τη σημείωση. Κάντε κλικ στο κείμενο και γράψτε κι εσείς: κανείς δεν χρειάζεται να περιμένει και κανένα γράμμα δεν χάνεται.</p>
+              <p>Στον πίνακα βλέπετε τους δείκτες όλων με το όνομά τους. Μπορείτε να ακολουθήσετε κάποιο άτομο, να σχολιάσετε και να αντιδράσετε.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Μια σημείωση για όλους">
+            <div class="same" data-label="Κείμενο της σημείωσης, γράφουν και άλλοι σε αυτό" data-start="Το Σάββατο| επισκευάζουμε ό,τι φέρετε|." data-parts=" από τις 10 έως τις 4| στο παλιό αμαξοστάσιο του τραμ| Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.">Το Σάββατο από τις 10 έως τις 4 επισκευάζουμε ό,τι φέρετε στο παλιό αμαξοστάσιο του τραμ. Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Αντίδραση στη σημείωση" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Αντίχειρας πάνω</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Καρδιά</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Γιορτή</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ιδέα</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Παύση για τους άλλους" data-go="Συνέχεια για τους άλλους">Παύση για τους άλλους</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -286,6 +311,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Πριν από την αποκάλυψη ο διακομιστής δεν στέλνει τα κρυφά κείμενα σε κανέναν άλλον. Όποιος διαχειρίζεται τον διακομιστή μπορεί να τα διαβάσει.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Η σύνδεση διακόπτεται.</span> <span>Εσείς συνεχίζετε να γράφετε.</span></h2>
+            <div>
+              <p>Ένας πίνακας που είναι ήδη ανοιχτός λειτουργεί και χωρίς σύνδεση. Οι αλλαγές σας περιμένουν στο πρόγραμμα περιήγησης και στέλνονται μόλις αποκατασταθεί η σύνδεση.</p>
+              <p>Διακόψτε τη σύνδεση, αλλάξτε κάτι στη δική σας πλευρά και συνδεθείτε ξανά.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Δύο οθόνες με τις ίδιες σημειώσεις" data-saved="Αποθηκεύτηκε" data-off="Offline" data-counts="Offline, 0 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 1 αντικείμενο δεν έχει αποθηκευτεί ακόμη|Offline, 2 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 3 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 4 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 5 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 6 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 7 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 8 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 9 αντικείμενα δεν έχουν αποθηκευτεί ακόμη" data-back="Γίνεται επανασύνδεση" data-text="Κείμενο της σημείωσης" data-new="Λάμπες για τα φωτιστικά|Γάλα|Χάρτινα ποτήρια">
+            <div class="device mine">
+              <p>Η οθόνη σας</p>
+              <p class="state" role="status">Αποθηκεύτηκε</p>
+              <ul><li class="straw">Καφές, δύο πακέτα</li><li class="mint">Κέικ με δαμάσκηνα, τρία ταψιά</li><li class="sky">Καλάι</li></ul>
+              <button type="button" class="more" hidden>Νέα σημείωση</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Διακοπή σύνδεσης" data-join="Σύνδεση ξανά" hidden>Διακοπή σύνδεσης</button>
+            </div>
+            <div class="device theirs">
+              <p>Η οθόνη της Aylin</p>
+              <p class="state">Αποθηκεύτηκε</p>
+              <ul><li class="straw">Καφές, δύο πακέτα</li><li class="mint">Κέικ με δαμάσκηνα, τρία ταψιά</li><li class="sky">Καλάι</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Εσείς συντονίζετε.</span> <span>Το Zukumi κρατάει τον χρόνο και μετράει τις ψήφους.</span></h2>
+            <div>
+              <p>Ετοιμάστε τα βήματα ενός workshop και ξεκινήστε τα ένα ένα: γράψιμο, ψηφοφορία, παρουσίαση. Το χρονόμετρο και το ζητούμενο φαίνονται στην οθόνη όλων.</p>
+              <p>Μέχρι το τέλος κάθε άτομο βλέπει μόνο τις δικές του ψήφους. Το Zukumi δεν δείχνει ποτέ ποιος ψήφισε τι.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Μια ψηφοφορία για δοκιμή" data-step="1" data-left="Ψήφοι που απομένουν: {n} από 3" data-done="Τελείωσαν: {n} από 4" data-over="Η ψηφοφορία έληξε." data-votes="0 ψήφοι|1 ψήφος|2 ψήφοι|3 ψήφοι|4 ψήφοι|5 ψήφοι|6 ψήφοι|7 ψήφοι|8 ψήφοι|9 ψήφοι" data-given="Η ψήφος δόθηκε. Απομένουν: {n} από 3." data-taken="Η ψήφος αναιρέθηκε. Απομένουν: {n} από 3." data-none="Δεν σας απομένουν ψήφοι." data-winner="Η ψηφοφορία έληξε. Στην πρώτη θέση: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Ζητούμενο</li><li>Ψηφοφορία</li><li>Κατάταξη</li></ol>
+              <p class="question">Τι επισκευάζουμε πρώτα;</p>
+              <div class="clock">
+                <p class="spoken">Απομένουν</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Παύση" data-go="Συνέχεια">Παύση</button>
+                <button type="button" class="longer">+1 λεπτό</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Κάθε άτομο έχει τρεις ψήφους, το πολύ μία ανά σημείωση.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Το μουσικό κουτί</span></li>
+                <li class="sky"><span>Η καφετιέρα</span></li>
+                <li class="mint"><span>Τρία ποδήλατα</span></li>
+                <li class="lilac"><span>Το ραδιόφωνο του 1974</span></li>
+                <li class="salmon"><span>Ένα τζιν</span></li>
+                <li class="straw"><span>Το ρολόι της γιαγιάς</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Έναρξη ψηφοφορίας" data-end="Λήξη ψηφοφορίας" data-again="Από την αρχή" hidden>Έναρξη ψηφοφορίας</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -402,99 +495,6 @@
               <ul><li>Το Zukumi δεν φορτώνει τίποτα από άλλες εταιρείες και δεν παρακολουθεί κανέναν.</li><li>Οι δείκτες και η παρουσία δεν αποθηκεύονται ποτέ. Κανείς δεν μπορεί να αναλύσει τη δραστηριότητα μεμονωμένων ατόμων, ούτε οι διαχειριστές.</li><li>Οι διαχειριστές πρέπει να δηλώσουν τον λόγο πριν ανοίξουν πίνακα ομάδας στην οποία δεν ανήκουν. Η πρόσβαση διαρκεί 60 λεπτά και γράφεται στο αρχείο καταγραφής ελέγχου.</li><li>Το κείμενο έχει αντίθεση τουλάχιστον 4,5:1. Ένα τεστ ελέγχει κάθε ζεύγος χρωμάτων.</li></ul>
               <p><strong>Στόχος μας είναι να τηρούμε το δίκαιο της ΕΕ. Το Zukumi δεν έχει πιστοποιηθεί.</strong> <a href="#missing">Τι λείπει ακόμη</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Όλοι γράφουν ταυτόχρονα, ακόμη και στην ίδια πρόταση.</h2>
-            <div>
-              <p>Τρία άτομα δουλεύουν τώρα σε αυτή τη σημείωση. Κάντε κλικ στο κείμενο και γράψτε κι εσείς: κανείς δεν χρειάζεται να περιμένει και κανένα γράμμα δεν χάνεται.</p>
-              <p>Στον πίνακα βλέπετε τους δείκτες όλων με το όνομά τους. Μπορείτε να ακολουθήσετε κάποιο άτομο, να σχολιάσετε και να αντιδράσετε.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Μια σημείωση για όλους">
-            <div class="same" data-label="Κείμενο της σημείωσης, γράφουν και άλλοι σε αυτό" data-start="Το Σάββατο| επισκευάζουμε ό,τι φέρετε|." data-parts=" από τις 10 έως τις 4| στο παλιό αμαξοστάσιο του τραμ| Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.">Το Σάββατο από τις 10 έως τις 4 επισκευάζουμε ό,τι φέρετε στο παλιό αμαξοστάσιο του τραμ. Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Αντίδραση στη σημείωση" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Αντίχειρας πάνω</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Καρδιά</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Γιορτή</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ιδέα</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Παύση για τους άλλους" data-go="Συνέχεια για τους άλλους">Παύση για τους άλλους</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Η σύνδεση διακόπτεται.</span> <span>Εσείς συνεχίζετε να γράφετε.</span></h2>
-            <div>
-              <p>Ένας πίνακας που είναι ήδη ανοιχτός λειτουργεί και χωρίς σύνδεση. Οι αλλαγές σας περιμένουν στο πρόγραμμα περιήγησης και στέλνονται μόλις αποκατασταθεί η σύνδεση.</p>
-              <p>Διακόψτε τη σύνδεση, αλλάξτε κάτι στη δική σας πλευρά και συνδεθείτε ξανά.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Δύο οθόνες με τις ίδιες σημειώσεις" data-saved="Αποθηκεύτηκε" data-off="Offline" data-counts="Offline, 0 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 1 αντικείμενο δεν έχει αποθηκευτεί ακόμη|Offline, 2 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 3 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 4 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 5 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 6 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 7 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 8 αντικείμενα δεν έχουν αποθηκευτεί ακόμη|Offline, 9 αντικείμενα δεν έχουν αποθηκευτεί ακόμη" data-back="Γίνεται επανασύνδεση" data-text="Κείμενο της σημείωσης" data-new="Λάμπες για τα φωτιστικά|Γάλα|Χάρτινα ποτήρια">
-            <div class="device mine">
-              <p>Η οθόνη σας</p>
-              <p class="state" role="status">Αποθηκεύτηκε</p>
-              <ul><li class="straw">Καφές, δύο πακέτα</li><li class="mint">Κέικ με δαμάσκηνα, τρία ταψιά</li><li class="sky">Καλάι</li></ul>
-              <button type="button" class="more" hidden>Νέα σημείωση</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Διακοπή σύνδεσης" data-join="Σύνδεση ξανά" hidden>Διακοπή σύνδεσης</button>
-            </div>
-            <div class="device theirs">
-              <p>Η οθόνη της Aylin</p>
-              <p class="state">Αποθηκεύτηκε</p>
-              <ul><li class="straw">Καφές, δύο πακέτα</li><li class="mint">Κέικ με δαμάσκηνα, τρία ταψιά</li><li class="sky">Καλάι</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Εσείς συντονίζετε.</span> <span>Το Zukumi κρατάει τον χρόνο και μετράει τις ψήφους.</span></h2>
-            <div>
-              <p>Ετοιμάστε τα βήματα ενός workshop και ξεκινήστε τα ένα ένα: γράψιμο, ψηφοφορία, παρουσίαση. Το χρονόμετρο και το ζητούμενο φαίνονται στην οθόνη όλων.</p>
-              <p>Μέχρι το τέλος κάθε άτομο βλέπει μόνο τις δικές του ψήφους. Το Zukumi δεν δείχνει ποτέ ποιος ψήφισε τι.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Μια ψηφοφορία για δοκιμή" data-step="1" data-left="Ψήφοι που απομένουν: {n} από 3" data-done="Τελείωσαν: {n} από 4" data-over="Η ψηφοφορία έληξε." data-votes="0 ψήφοι|1 ψήφος|2 ψήφοι|3 ψήφοι|4 ψήφοι|5 ψήφοι|6 ψήφοι|7 ψήφοι|8 ψήφοι|9 ψήφοι" data-given="Η ψήφος δόθηκε. Απομένουν: {n} από 3." data-taken="Η ψήφος αναιρέθηκε. Απομένουν: {n} από 3." data-none="Δεν σας απομένουν ψήφοι." data-winner="Η ψηφοφορία έληξε. Στην πρώτη θέση: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Ζητούμενο</li><li>Ψηφοφορία</li><li>Κατάταξη</li></ol>
-              <p class="question">Τι επισκευάζουμε πρώτα;</p>
-              <div class="clock">
-                <p class="spoken">Απομένουν</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Παύση" data-go="Συνέχεια">Παύση</button>
-                <button type="button" class="longer">+1 λεπτό</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Κάθε άτομο έχει τρεις ψήφους, το πολύ μία ανά σημείωση.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Το μουσικό κουτί</span></li>
-                <li class="sky"><span>Η καφετιέρα</span></li>
-                <li class="mint"><span>Τρία ποδήλατα</span></li>
-                <li class="lilac"><span>Το ραδιόφωνο του 1974</span></li>
-                <li class="salmon"><span>Ένα τζιν</span></li>
-                <li class="straw"><span>Το ρολόι της γιαγιάς</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Έναρξη ψηφοφορίας" data-end="Λήξη ψηφοφορίας" data-again="Από την αρχή" hidden>Έναρξη ψηφοφορίας</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

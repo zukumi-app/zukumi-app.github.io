@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Kapitel">
         <ul>
           <li><a href="#everything">På tavlan</a></li>
-          <li><a href="#hidden">Skriv dolt</a></li>
-          <li><a href="#law">EU-rätt</a></li>
           <li><a href="#together">Tillsammans</a></li>
+          <li><a href="#hidden">Skriv dolt</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">EU-rätt</a></li>
           <li><a href="#free">Gratis</a></li>
           <li><a href="#missing">Det som saknas</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Alla skriver samtidigt, till och med i samma mening.</h2>
+            <div>
+              <p>Tre personer arbetar med den här lappen just nu. Klicka i texten och skriv med, ingen behöver vänta och ingen bokstav går förlorad.</p>
+              <p>På tavlan ser du allas pekare med namn. Du kan följa någon, kommentera och reagera.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="En lapp för alla">
+            <div class="same" data-label="Lappens text, andra skriver också i den" data-start="På lördag| lagar vi det du tar med dig|." data-parts=" kl. 10–16| till den gamla spårvagnshallen| Brödrostar, lampor, till och med speldosor.">På lördag kl. 10–16 lagar vi det du tar med dig till den gamla spårvagnshallen. Brödrostar, lampor, till och med speldosor.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagera på lappen" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tummen upp</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjärta</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fira</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pausa de andra" data-go="Låt de andra fortsätta">Pausa de andra</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Servern skickar inte dolda texter till någon annan innan de visas. Den som driver servern kan läsa dem.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Anslutningen bryts.</span> <span>Du fortsätter skriva.</span></h2>
+            <div>
+              <p>En öppen tavla fungerar även utan anslutning. Dina ändringar väntar i webbläsaren och skickas så snart anslutningen är tillbaka.</p>
+              <p>Bryt anslutningen, ändra något på din sida och anslut igen.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Två skärmar med samma lappar" data-saved="Sparat" data-off="Offline" data-counts="Offline, 0 objekt inte sparade än|Offline, 1 objekt inte sparat än|Offline, 2 objekt inte sparade än|Offline, 3 objekt inte sparade än|Offline, 4 objekt inte sparade än|Offline, 5 objekt inte sparade än|Offline, 6 objekt inte sparade än|Offline, 7 objekt inte sparade än|Offline, 8 objekt inte sparade än|Offline, 9 objekt inte sparade än" data-back="Återansluter" data-text="Lappens text" data-new="Glödlampor till lamporna|Mjölk|Pappersmuggar">
+            <div class="device mine">
+              <p>Din skärm</p>
+              <p class="state" role="status">Sparat</p>
+              <ul><li class="straw">Kaffe, två paket</li><li class="mint">Plommonkaka, tre plåtar</li><li class="sky">Lödtenn</li></ul>
+              <button type="button" class="more" hidden>Ny lapp</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Bryt anslutningen" data-join="Anslut igen" hidden>Bryt anslutningen</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylins skärm</p>
+              <p class="state">Sparat</p>
+              <ul><li class="straw">Kaffe, två paket</li><li class="mint">Plommonkaka, tre plåtar</li><li class="sky">Lödtenn</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Du leder.</span> <span>Zukumi håller tiden och räknar rösterna.</span></h2>
+            <div>
+              <p>Förbered stegen i en workshop och starta sedan ett i taget: skriva, rösta, presentera. Timern och uppdraget syns på allas skärmar.</p>
+              <p>Fram till slutet ser alla bara sina egna röster. Zukumi visar aldrig vem som har röstat på vad.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="En omröstning att prova" data-step="1" data-left="{n} av 3 röster kvar" data-done="Klara: {n} av 4" data-over="Omröstningen är avslutad." data-votes="0 röster|1 röst|2 röster|3 röster|4 röster|5 röster|6 röster|7 röster|8 röster|9 röster" data-given="Du har lagt en röst, {n} av 3 kvar." data-taken="Du har tagit tillbaka en röst, {n} av 3 kvar." data-none="Du har inga röster kvar." data-winner="Omröstningen är avslutad. Överst: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Uppdrag</li><li>Omröstning</li><li>Rankning</li></ol>
+              <p class="question">Vad lagar vi först?</p>
+              <div class="clock">
+                <p class="spoken">Tid kvar</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pausa" data-go="Fortsätt">Pausa</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Alla har tre röster, högst en per lapp.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Speldosan</span></li>
+                <li class="sky"><span>Kaffebryggaren</span></li>
+                <li class="mint"><span>Tre cyklar</span></li>
+                <li class="lilac"><span>Radion från 1974</span></li>
+                <li class="salmon"><span>Ett par jeans</span></li>
+                <li class="straw"><span>Mormors klocka</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Starta omröstning" data-end="Avsluta omröstning" data-again="Börja om" hidden>Starta omröstning</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi hämtar ingenting från andra företag och har inga spårare.</li><li>Pekare och närvaro sparas aldrig. Ingen kan få enskilda personer utvärderade, inte ens administratörer.</li><li>Administratörer måste ange ett skäl innan de öppnar en tavla som tillhör ett team där de inte är med. Åtkomsten gäller i 60 minuter och står i granskningsloggen.</li><li>Text har en kontrast på minst 4,5:1. Ett test kontrollerar varje färgpar.</li></ul>
               <p><strong>Europeisk rätt är vårt mål. Ingen har certifierat Zukumi.</strong> <a href="#missing">Det som saknas</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Alla skriver samtidigt, till och med i samma mening.</h2>
-            <div>
-              <p>Tre personer arbetar med den här lappen just nu. Klicka i texten och skriv med, ingen behöver vänta och ingen bokstav går förlorad.</p>
-              <p>På tavlan ser du allas pekare med namn. Du kan följa någon, kommentera och reagera.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="En lapp för alla">
-            <div class="same" data-label="Lappens text, andra skriver också i den" data-start="På lördag| lagar vi det du tar med dig|." data-parts=" kl. 10–16| till den gamla spårvagnshallen| Brödrostar, lampor, till och med speldosor.">På lördag kl. 10–16 lagar vi det du tar med dig till den gamla spårvagnshallen. Brödrostar, lampor, till och med speldosor.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reagera på lappen" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tummen upp</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjärta</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fira</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Pausa de andra" data-go="Låt de andra fortsätta">Pausa de andra</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Anslutningen bryts.</span> <span>Du fortsätter skriva.</span></h2>
-            <div>
-              <p>En öppen tavla fungerar även utan anslutning. Dina ändringar väntar i webbläsaren och skickas så snart anslutningen är tillbaka.</p>
-              <p>Bryt anslutningen, ändra något på din sida och anslut igen.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Två skärmar med samma lappar" data-saved="Sparat" data-off="Offline" data-counts="Offline, 0 objekt inte sparade än|Offline, 1 objekt inte sparat än|Offline, 2 objekt inte sparade än|Offline, 3 objekt inte sparade än|Offline, 4 objekt inte sparade än|Offline, 5 objekt inte sparade än|Offline, 6 objekt inte sparade än|Offline, 7 objekt inte sparade än|Offline, 8 objekt inte sparade än|Offline, 9 objekt inte sparade än" data-back="Återansluter" data-text="Lappens text" data-new="Glödlampor till lamporna|Mjölk|Pappersmuggar">
-            <div class="device mine">
-              <p>Din skärm</p>
-              <p class="state" role="status">Sparat</p>
-              <ul><li class="straw">Kaffe, två paket</li><li class="mint">Plommonkaka, tre plåtar</li><li class="sky">Lödtenn</li></ul>
-              <button type="button" class="more" hidden>Ny lapp</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Bryt anslutningen" data-join="Anslut igen" hidden>Bryt anslutningen</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylins skärm</p>
-              <p class="state">Sparat</p>
-              <ul><li class="straw">Kaffe, två paket</li><li class="mint">Plommonkaka, tre plåtar</li><li class="sky">Lödtenn</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Du leder.</span> <span>Zukumi håller tiden och räknar rösterna.</span></h2>
-            <div>
-              <p>Förbered stegen i en workshop och starta sedan ett i taget: skriva, rösta, presentera. Timern och uppdraget syns på allas skärmar.</p>
-              <p>Fram till slutet ser alla bara sina egna röster. Zukumi visar aldrig vem som har röstat på vad.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="En omröstning att prova" data-step="1" data-left="{n} av 3 röster kvar" data-done="Klara: {n} av 4" data-over="Omröstningen är avslutad." data-votes="0 röster|1 röst|2 röster|3 röster|4 röster|5 röster|6 röster|7 röster|8 röster|9 röster" data-given="Du har lagt en röst, {n} av 3 kvar." data-taken="Du har tagit tillbaka en röst, {n} av 3 kvar." data-none="Du har inga röster kvar." data-winner="Omröstningen är avslutad. Överst: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Uppdrag</li><li>Omröstning</li><li>Rankning</li></ol>
-              <p class="question">Vad lagar vi först?</p>
-              <div class="clock">
-                <p class="spoken">Tid kvar</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pausa" data-go="Fortsätt">Pausa</button>
-                <button type="button" class="longer">+1 minut</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Alla har tre röster, högst en per lapp.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Speldosan</span></li>
-                <li class="sky"><span>Kaffebryggaren</span></li>
-                <li class="mint"><span>Tre cyklar</span></li>
-                <li class="lilac"><span>Radion från 1974</span></li>
-                <li class="salmon"><span>Ett par jeans</span></li>
-                <li class="straw"><span>Mormors klocka</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Starta omröstning" data-end="Avsluta omröstning" data-again="Börja om" hidden>Starta omröstning</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

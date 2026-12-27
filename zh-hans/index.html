@@ -73,11 +73,11 @@
       <nav class="chapters" id="chapters" popover aria-label="章节">
         <ul>
           <li><a href="#everything">白板内容</a></li>
-          <li><a href="#hidden">隐藏环节</a></li>
-          <li><a href="#law">欧盟法律</a></li>
           <li><a href="#together">协作</a></li>
+          <li><a href="#hidden">隐藏环节</a></li>
           <li><a href="#offline">离线</a></li>
           <li><a href="#workshop">工作坊</a></li>
+          <li><a href="#law">欧盟法律</a></li>
           <li><a href="#free">免费</a></li>
           <li><a href="#missing">还缺什么</a></li>
         </ul>
@@ -244,6 +244,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>所有人同时书写，甚至在同一句话里。</h2>
+            <div>
+              <p>现在有三个人正在编辑这张便签。点击文字，一起来写，谁都不用等待，一个字也不会丢失。</p>
+              <p>在白板上，您能看到每个人的光标和姓名。您可以跟随他人、发表评论和作出回应。</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="大家共用的便签">
+            <div class="same" data-label="便签文字，其他人也在其中书写" data-start="周六|，我们|修理您带来的东西。" data-parts="上午 10 点到下午 4 点|在老电车库|烤面包机、灯具，连八音盒也修。">周六上午 10 点到下午 4 点，我们在老电车库修理您带来的东西。烤面包机、灯具，连八音盒也修。</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="对便签作出回应" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">点赞</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">爱心</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">庆祝</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">想法</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="让其他人暂停" data-go="让其他人继续">让其他人暂停</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -286,6 +311,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">揭晓之前，服务器不会把隐藏的文字发送给其他任何人。但运行服务器的人可以读到这些文字。</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2>连接断了，您也可以接着写。</h2>
+            <div>
+              <p>已打开的白板在没有网络连接时仍可使用。您的更改会暂存在浏览器中，连接恢复后立即发送。</p>
+              <p>断开连接，在您这边做些更改，然后重新连接。</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="显示相同便签的两个屏幕" data-saved="已保存" data-off="离线" data-counts="离线，0 个对象尚未保存|离线，1 个对象尚未保存|离线，2 个对象尚未保存|离线，3 个对象尚未保存|离线，4 个对象尚未保存|离线，5 个对象尚未保存|离线，6 个对象尚未保存|离线，7 个对象尚未保存|离线，8 个对象尚未保存|离线，9 个对象尚未保存" data-back="正在重新连接" data-text="便签文字" data-new="修灯用的灯泡|牛奶|纸杯">
+            <div class="device mine">
+              <p>您的屏幕</p>
+              <p class="state" role="status">已保存</p>
+              <ul><li class="straw">咖啡，两包</li><li class="mint">李子蛋糕，三盘</li><li class="sky">焊锡</li></ul>
+              <button type="button" class="more" hidden>新建便签</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="断开连接" data-join="重新连接" hidden>断开连接</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin 的屏幕</p>
+              <p class="state">已保存</p>
+              <ul><li class="straw">咖啡，两包</li><li class="mint">李子蛋糕，三盘</li><li class="sky">焊锡</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2>您来主持，Zukumi 负责计时和计票。</h2>
+            <div>
+              <p>先准备好工作坊的各个步骤，再逐一开始：书写、投票、演示。计时器和任务说明会显示在每个人的屏幕上。</p>
+              <p>投票结束前，每个人只能看到自己投的票。Zukumi 从不显示谁把票投给了哪一项。</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="可试用的投票" data-step="1" data-left="还剩 {n} 票，共 3 票" data-done="{n} 人已完成，共 4 人" data-over="投票已结束。" data-votes="0 票|1 票|2 票|3 票|4 票|5 票|6 票|7 票|8 票|9 票" data-given="已投票，还剩 {n} 票，共 3 票。" data-taken="已撤回投票，还剩 {n} 票，共 3 票。" data-none="您的票已用完。" data-winner="投票已结束。得票最多的是：{text}，{votes}。">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">任务说明</li><li>投票</li><li>排名</li></ol>
+              <p class="question">我们先修什么？</p>
+              <div class="clock">
+                <p class="spoken">剩余时间</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="暂停" data-go="继续">暂停</button>
+                <button type="button" class="longer">+1 分钟</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>每人三票，每张便签最多投一票。</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>八音盒</span></li>
+                <li class="sky"><span>咖啡机</span></li>
+                <li class="mint"><span>三辆自行车</span></li>
+                <li class="lilac"><span>1974 年的收音机</span></li>
+                <li class="salmon"><span>一条牛仔裤</span></li>
+                <li class="straw"><span>奶奶的钟</span></li>
+              </ul>
+              <button type="button" class="next" data-start="开始投票" data-end="结束投票" data-again="从头开始" hidden>开始投票</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -402,99 +495,6 @@
               <ul><li>Zukumi 不从其他公司加载任何内容，也没有跟踪器。</li><li>光标和在线状态从不存储。任何人都无法对个人进行单独分析，管理员也不行。</li><li>管理员若要打开其他团队的白板，而自己不是该团队的成员，必须先说明理由。此次访问限时 60 分钟，并会记入审计日志。</li><li>文字的对比度至少为 4.5:1。有一项测试会检查每一对颜色。</li></ul>
               <p><strong>符合欧洲法律是我们的目标。Zukumi 没有经过任何机构认证。</strong> <a href="#missing">还缺什么</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>所有人同时书写，甚至在同一句话里。</h2>
-            <div>
-              <p>现在有三个人正在编辑这张便签。点击文字，一起来写，谁都不用等待，一个字也不会丢失。</p>
-              <p>在白板上，您能看到每个人的光标和姓名。您可以跟随他人、发表评论和作出回应。</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="大家共用的便签">
-            <div class="same" data-label="便签文字，其他人也在其中书写" data-start="周六|，我们|修理您带来的东西。" data-parts="上午 10 点到下午 4 点|在老电车库|烤面包机、灯具，连八音盒也修。">周六上午 10 点到下午 4 点，我们在老电车库修理您带来的东西。烤面包机、灯具，连八音盒也修。</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="对便签作出回应" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">点赞</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">爱心</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">庆祝</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">想法</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="让其他人暂停" data-go="让其他人继续">让其他人暂停</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2>连接断了，您也可以接着写。</h2>
-            <div>
-              <p>已打开的白板在没有网络连接时仍可使用。您的更改会暂存在浏览器中，连接恢复后立即发送。</p>
-              <p>断开连接，在您这边做些更改，然后重新连接。</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="显示相同便签的两个屏幕" data-saved="已保存" data-off="离线" data-counts="离线，0 个对象尚未保存|离线，1 个对象尚未保存|离线，2 个对象尚未保存|离线，3 个对象尚未保存|离线，4 个对象尚未保存|离线，5 个对象尚未保存|离线，6 个对象尚未保存|离线，7 个对象尚未保存|离线，8 个对象尚未保存|离线，9 个对象尚未保存" data-back="正在重新连接" data-text="便签文字" data-new="修灯用的灯泡|牛奶|纸杯">
-            <div class="device mine">
-              <p>您的屏幕</p>
-              <p class="state" role="status">已保存</p>
-              <ul><li class="straw">咖啡，两包</li><li class="mint">李子蛋糕，三盘</li><li class="sky">焊锡</li></ul>
-              <button type="button" class="more" hidden>新建便签</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="断开连接" data-join="重新连接" hidden>断开连接</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylin 的屏幕</p>
-              <p class="state">已保存</p>
-              <ul><li class="straw">咖啡，两包</li><li class="mint">李子蛋糕，三盘</li><li class="sky">焊锡</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2>您来主持，Zukumi 负责计时和计票。</h2>
-            <div>
-              <p>先准备好工作坊的各个步骤，再逐一开始：书写、投票、演示。计时器和任务说明会显示在每个人的屏幕上。</p>
-              <p>投票结束前，每个人只能看到自己投的票。Zukumi 从不显示谁把票投给了哪一项。</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="可试用的投票" data-step="1" data-left="还剩 {n} 票，共 3 票" data-done="{n} 人已完成，共 4 人" data-over="投票已结束。" data-votes="0 票|1 票|2 票|3 票|4 票|5 票|6 票|7 票|8 票|9 票" data-given="已投票，还剩 {n} 票，共 3 票。" data-taken="已撤回投票，还剩 {n} 票，共 3 票。" data-none="您的票已用完。" data-winner="投票已结束。得票最多的是：{text}，{votes}。">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">任务说明</li><li>投票</li><li>排名</li></ol>
-              <p class="question">我们先修什么？</p>
-              <div class="clock">
-                <p class="spoken">剩余时间</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="暂停" data-go="继续">暂停</button>
-                <button type="button" class="longer">+1 分钟</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>每人三票，每张便签最多投一票。</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>八音盒</span></li>
-                <li class="sky"><span>咖啡机</span></li>
-                <li class="mint"><span>三辆自行车</span></li>
-                <li class="lilac"><span>1974 年的收音机</span></li>
-                <li class="salmon"><span>一条牛仔裤</span></li>
-                <li class="straw"><span>奶奶的钟</span></li>
-              </ul>
-              <button type="button" class="next" data-start="开始投票" data-end="结束投票" data-again="从头开始" hidden>开始投票</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

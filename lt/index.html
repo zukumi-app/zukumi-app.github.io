@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Skyriai">
         <ul>
           <li><a href="#everything">Lentoje</a></li>
-          <li><a href="#hidden">Slaptas raundas</a></li>
-          <li><a href="#law">ES teisė</a></li>
           <li><a href="#together">Kartu</a></li>
+          <li><a href="#hidden">Slaptas raundas</a></li>
           <li><a href="#offline">Be ryšio</a></li>
           <li><a href="#workshop">Dirbtuvės</a></li>
+          <li><a href="#law">ES teisė</a></li>
           <li><a href="#free">Nemokamai</a></li>
           <li><a href="#missing">Ko dar trūksta</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Visi rašo vienu metu, net tame pačiame sakinyje.</h2>
+            <div>
+              <p>Su šiuo lapeliu dabar dirba trys žmonės. Spustelėkite tekstą ir rašykite kartu: niekam nereikia laukti ir nedingsta nė viena raidė.</p>
+              <p>Lentoje matote visų žymeklius su vardais. Galite sekti kitą žmogų, komentuoti ir reaguoti.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Lapelis visiems">
+            <div class="same" data-label="Lapelio tekstas, jame rašo ir kiti" data-start="Šeštadienį| taisome| tai, ką atsinešite." data-parts=" nuo 10 iki 16 val.| senajame tramvajų depe| Skrudintuvus, lempas, net muzikines dėžutes.">Šeštadienį nuo 10 iki 16 val. taisome senajame tramvajų depe tai, ką atsinešite. Skrudintuvus, lempas, net muzikines dėžutes.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reaguoti į lapelį" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Nykštys aukštyn</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Širdelė</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Šventė</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idėja</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pristabdyti kitus" data-go="Leisti kitiems tęsti">Pristabdyti kitus</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Kol lapeliai neatversti, serveris jų tekstų niekam kitam nesiunčia. Tas, kas prižiūri serverį, gali juos perskaityti.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Ryšys nutrūksta.</span> <span>Jūs rašote toliau.</span></h2>
+            <div>
+              <p>Atidaryta lenta veikia ir be ryšio. Jūsų pakeitimai laukia naršyklėje ir išsiunčiami, kai tik ryšys vėl atsiranda.</p>
+              <p>Nutraukite ryšį, ką nors pakeiskite savo pusėje ir vėl prisijunkite.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Du ekranai su tais pačiais lapeliais" data-saved="Įrašyta" data-off="Be ryšio" data-counts="Be ryšio, 0 objektų dar neįrašyta|Be ryšio, 1 objektas dar neįrašytas|Be ryšio, 2 objektai dar neįrašyti|Be ryšio, 3 objektai dar neįrašyti|Be ryšio, 4 objektai dar neįrašyti|Be ryšio, 5 objektai dar neįrašyti|Be ryšio, 6 objektai dar neįrašyti|Be ryšio, 7 objektai dar neįrašyti|Be ryšio, 8 objektai dar neįrašyti|Be ryšio, 9 objektai dar neįrašyti" data-back="Jungiamasi iš naujo" data-text="Lapelio tekstas" data-new="Lemputės šviestuvams|Pienas|Popieriniai puodeliai">
+            <div class="device mine">
+              <p>Jūsų ekranas</p>
+              <p class="state" role="status">Įrašyta</p>
+              <ul><li class="straw">Kava, du pakeliai</li><li class="mint">Slyvų pyragas, trys skardos</li><li class="sky">Lydmetalis</li></ul>
+              <button type="button" class="more" hidden>Naujas lapelis</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Nutraukti ryšį" data-join="Vėl prisijungti" hidden>Nutraukti ryšį</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin ekranas</p>
+              <p class="state">Įrašyta</p>
+              <ul><li class="straw">Kava, du pakeliai</li><li class="mint">Slyvų pyragas, trys skardos</li><li class="sky">Lydmetalis</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Jūs vadovaujate.</span> <span>Zukumi seka laiką ir skaičiuoja balsus.</span></h2>
+            <div>
+              <p>Pasiruoškite kūrybinių dirbtuvių žingsnius, tada pradėkite juos vieną po kito: rašymą, balsavimą, pristatymą. Laikmatį ir užduotį savo ekrane mato visi.</p>
+              <p>Iki pabaigos kiekvienas mato tik savo balsus. Zukumi niekada nerodo, kas už ką balsavo.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Balsavimas, kurį galima išbandyti" data-step="1" data-left="Liko balsų: {n} iš 3" data-done="Baigė {n} iš 4" data-over="Balsavimas baigtas." data-votes="0 balsų|1 balsas|2 balsai|3 balsai|4 balsai|5 balsai|6 balsai|7 balsai|8 balsai|9 balsai" data-given="Balsas atiduotas, liko {n} iš 3." data-taken="Balsas atsiimtas, liko {n} iš 3." data-none="Balsų nebeturite." data-winner="Balsavimas baigtas. Pirmoje vietoje: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Užduotis</li><li>Balsavimas</li><li>Reitingas</li></ol>
+              <p class="question">Ką taisome pirmiausia?</p>
+              <div class="clock">
+                <p class="spoken">Likęs laikas</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pristabdyti" data-go="Tęsti">Pristabdyti</button>
+                <button type="button" class="longer">+1 minutė</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Kiekvienas turi tris balsus, vienam lapeliui – daugiausia vieną.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Muzikinė dėžutė</span></li>
+                <li class="sky"><span>Kavos aparatas</span></li>
+                <li class="mint"><span>Trys dviračiai</span></li>
+                <li class="lilac"><span>1974 metų radijas</span></li>
+                <li class="salmon"><span>Džinsai</span></li>
+                <li class="straw"><span>Močiutės laikrodis</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Pradėti balsavimą" data-end="Baigti balsavimą" data-again="Pradėti iš naujo" hidden>Pradėti balsavimą</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi nieko neįkelia iš kitų įmonių ir nenaudoja sekimo priemonių.</li><li>Žymekliai ir buvimas lentoje niekada neįrašomi. Niekas negali analizuoti pavienių žmonių veiklos, net administratoriai.</li><li>Prieš atidarydami lentą komandos, kuriai patys nepriklauso, administratoriai turi nurodyti priežastį. Prieiga galioja 60 minučių ir užfiksuojama audito žurnale.</li><li>Teksto kontrastas yra ne mažesnis kaip 4,5:1. Testas tikrina kiekvieną spalvų porą.</li></ul>
               <p><strong>Mūsų tikslas – atitikti Europos teisę. Zukumi niekas nesertifikavo.</strong> <a href="#missing">Ko dar trūksta</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Visi rašo vienu metu, net tame pačiame sakinyje.</h2>
-            <div>
-              <p>Su šiuo lapeliu dabar dirba trys žmonės. Spustelėkite tekstą ir rašykite kartu: niekam nereikia laukti ir nedingsta nė viena raidė.</p>
-              <p>Lentoje matote visų žymeklius su vardais. Galite sekti kitą žmogų, komentuoti ir reaguoti.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Lapelis visiems">
-            <div class="same" data-label="Lapelio tekstas, jame rašo ir kiti" data-start="Šeštadienį| taisome| tai, ką atsinešite." data-parts=" nuo 10 iki 16 val.| senajame tramvajų depe| Skrudintuvus, lempas, net muzikines dėžutes.">Šeštadienį nuo 10 iki 16 val. taisome senajame tramvajų depe tai, ką atsinešite. Skrudintuvus, lempas, net muzikines dėžutes.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reaguoti į lapelį" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Nykštys aukštyn</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Širdelė</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Šventė</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idėja</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Pristabdyti kitus" data-go="Leisti kitiems tęsti">Pristabdyti kitus</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Ryšys nutrūksta.</span> <span>Jūs rašote toliau.</span></h2>
-            <div>
-              <p>Atidaryta lenta veikia ir be ryšio. Jūsų pakeitimai laukia naršyklėje ir išsiunčiami, kai tik ryšys vėl atsiranda.</p>
-              <p>Nutraukite ryšį, ką nors pakeiskite savo pusėje ir vėl prisijunkite.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Du ekranai su tais pačiais lapeliais" data-saved="Įrašyta" data-off="Be ryšio" data-counts="Be ryšio, 0 objektų dar neįrašyta|Be ryšio, 1 objektas dar neįrašytas|Be ryšio, 2 objektai dar neįrašyti|Be ryšio, 3 objektai dar neįrašyti|Be ryšio, 4 objektai dar neįrašyti|Be ryšio, 5 objektai dar neįrašyti|Be ryšio, 6 objektai dar neįrašyti|Be ryšio, 7 objektai dar neįrašyti|Be ryšio, 8 objektai dar neįrašyti|Be ryšio, 9 objektai dar neįrašyti" data-back="Jungiamasi iš naujo" data-text="Lapelio tekstas" data-new="Lemputės šviestuvams|Pienas|Popieriniai puodeliai">
-            <div class="device mine">
-              <p>Jūsų ekranas</p>
-              <p class="state" role="status">Įrašyta</p>
-              <ul><li class="straw">Kava, du pakeliai</li><li class="mint">Slyvų pyragas, trys skardos</li><li class="sky">Lydmetalis</li></ul>
-              <button type="button" class="more" hidden>Naujas lapelis</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Nutraukti ryšį" data-join="Vėl prisijungti" hidden>Nutraukti ryšį</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylin ekranas</p>
-              <p class="state">Įrašyta</p>
-              <ul><li class="straw">Kava, du pakeliai</li><li class="mint">Slyvų pyragas, trys skardos</li><li class="sky">Lydmetalis</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Jūs vadovaujate.</span> <span>Zukumi seka laiką ir skaičiuoja balsus.</span></h2>
-            <div>
-              <p>Pasiruoškite kūrybinių dirbtuvių žingsnius, tada pradėkite juos vieną po kito: rašymą, balsavimą, pristatymą. Laikmatį ir užduotį savo ekrane mato visi.</p>
-              <p>Iki pabaigos kiekvienas mato tik savo balsus. Zukumi niekada nerodo, kas už ką balsavo.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Balsavimas, kurį galima išbandyti" data-step="1" data-left="Liko balsų: {n} iš 3" data-done="Baigė {n} iš 4" data-over="Balsavimas baigtas." data-votes="0 balsų|1 balsas|2 balsai|3 balsai|4 balsai|5 balsai|6 balsai|7 balsai|8 balsai|9 balsai" data-given="Balsas atiduotas, liko {n} iš 3." data-taken="Balsas atsiimtas, liko {n} iš 3." data-none="Balsų nebeturite." data-winner="Balsavimas baigtas. Pirmoje vietoje: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Užduotis</li><li>Balsavimas</li><li>Reitingas</li></ol>
-              <p class="question">Ką taisome pirmiausia?</p>
-              <div class="clock">
-                <p class="spoken">Likęs laikas</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pristabdyti" data-go="Tęsti">Pristabdyti</button>
-                <button type="button" class="longer">+1 minutė</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Kiekvienas turi tris balsus, vienam lapeliui – daugiausia vieną.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Muzikinė dėžutė</span></li>
-                <li class="sky"><span>Kavos aparatas</span></li>
-                <li class="mint"><span>Trys dviračiai</span></li>
-                <li class="lilac"><span>1974 metų radijas</span></li>
-                <li class="salmon"><span>Džinsai</span></li>
-                <li class="straw"><span>Močiutės laikrodis</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Pradėti balsavimą" data-end="Baigti balsavimą" data-again="Pradėti iš naujo" hidden>Pradėti balsavimą</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

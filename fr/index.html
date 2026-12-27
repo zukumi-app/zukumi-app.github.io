@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Chapitres">
         <ul>
           <li><a href="#everything">Le tableau</a></li>
-          <li><a href="#hidden">À l’aveugle</a></li>
-          <li><a href="#law">Droit de l’UE</a></li>
           <li><a href="#together">À plusieurs</a></li>
+          <li><a href="#hidden">À l’aveugle</a></li>
           <li><a href="#offline">Hors ligne</a></li>
           <li><a href="#workshop">Atelier</a></li>
+          <li><a href="#law">Droit de l’UE</a></li>
           <li><a href="#free">Gratuit</a></li>
           <li><a href="#missing">Ce qui manque</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Tout le monde écrit en même temps, même dans la même phrase.</h2>
+            <div>
+              <p>Trois personnes travaillent sur cette note en ce moment. Cliquez dans le texte et écrivez avec elles : personne n’a besoin d’attendre et aucune lettre ne se perd.</p>
+              <p>Sur le tableau, vous voyez le pointeur de chaque personne avec son nom. Vous pouvez suivre quelqu’un, commenter et réagir.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Une note pour tout le monde">
+            <div class="same" data-label="Texte de la note, d’autres y écrivent aussi" data-start="Samedi|, nous réparons ce que vous apportez|." data-parts=", de 10 h à 16 h| à l’ancien dépôt de tramways| Grille-pain, lampes et même boîtes à musique.">Samedi, de 10 h à 16 h, nous réparons ce que vous apportez à l’ancien dépôt de tramways. Grille-pain, lampes et même boîtes à musique.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Réagir à la note" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Pouce levé</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Cœur</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fêter</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idée</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Mettre les autres en pause" data-go="Laisser les autres continuer">Mettre les autres en pause</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Le serveur n’envoie les textes masqués à personne d’autre avant qu’ils soient révélés. La personne qui exploite le serveur peut les lire.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>La connexion est coupée.</span> <span>Vous continuez d’écrire.</span></h2>
+            <div>
+              <p>Un tableau ouvert continue de fonctionner sans connexion. Vos modifications attendent dans le navigateur et sont envoyées dès que la connexion revient.</p>
+              <p>Coupez la connexion, modifiez quelque chose de votre côté, puis reconnectez-vous.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Deux écrans avec les mêmes notes" data-saved="Enregistré" data-off="Hors ligne" data-counts="Hors ligne, 0 objet pas encore enregistré|Hors ligne, 1 objet pas encore enregistré|Hors ligne, 2 objets pas encore enregistrés|Hors ligne, 3 objets pas encore enregistrés|Hors ligne, 4 objets pas encore enregistrés|Hors ligne, 5 objets pas encore enregistrés|Hors ligne, 6 objets pas encore enregistrés|Hors ligne, 7 objets pas encore enregistrés|Hors ligne, 8 objets pas encore enregistrés|Hors ligne, 9 objets pas encore enregistrés" data-back="Reconnexion en cours" data-text="Texte de la note" data-new="Ampoules pour les lampes|Lait|Gobelets en carton">
+            <div class="device mine">
+              <p>Votre écran</p>
+              <p class="state" role="status">Enregistré</p>
+              <ul><li class="straw">Café, deux paquets</li><li class="mint">Tarte aux prunes, trois plaques</li><li class="sky">Fil à souder</li></ul>
+              <button type="button" class="more" hidden>Nouvelle note</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Couper la connexion" data-join="Se reconnecter" hidden>Couper la connexion</button>
+            </div>
+            <div class="device theirs">
+              <p>Écran d’Aylin</p>
+              <p class="state">Enregistré</p>
+              <ul><li class="straw">Café, deux paquets</li><li class="mint">Tarte aux prunes, trois plaques</li><li class="sky">Fil à souder</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Vous animez.</span> <span>Zukumi surveille le temps et compte les voix.</span></h2>
+            <div>
+              <p>Préparez les étapes d’un atelier, puis lancez-les l’une après l’autre : écrire, voter, présenter. Le minuteur et la consigne s’affichent sur l’écran de tout le monde.</p>
+              <p>Jusqu’à la fin, chaque personne ne voit que ses propres voix. Zukumi ne montre jamais qui a voté pour quoi.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Un vote à essayer" data-step="1" data-left="Voix restantes : {n} sur 3" data-done="Ont terminé : {n} sur 4" data-over="Le vote est terminé." data-votes="0 voix|1 voix|2 voix|3 voix|4 voix|5 voix|6 voix|7 voix|8 voix|9 voix" data-given="Voix attribuée, il en reste {n} sur 3." data-taken="Voix retirée, il en reste {n} sur 3." data-none="Vous n’avez plus de voix." data-winner="Le vote est terminé. En tête : {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Consigne</li><li>Vote</li><li>Classement</li></ol>
+              <p class="question">Que réparons-nous en premier ?</p>
+              <div class="clock">
+                <p class="spoken">Temps restant</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pause" data-go="Reprendre">Pause</button>
+                <button type="button" class="longer">+1 minute</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Chaque personne a trois voix, une au maximum par note.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>La boîte à musique</span></li>
+                <li class="sky"><span>La machine à café</span></li>
+                <li class="mint"><span>Trois vélos</span></li>
+                <li class="lilac"><span>La radio de 1974</span></li>
+                <li class="salmon"><span>Un jean</span></li>
+                <li class="straw"><span>L’horloge de grand-mère</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Lancer le vote" data-end="Terminer le vote" data-again="Recommencer" hidden>Lancer le vote</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi ne charge rien qui vienne d’autres entreprises et ne contient aucun traceur.</li><li>Les pointeurs et la présence ne sont jamais enregistrés. Aucune évaluation individuelle n’est possible, pas même pour les administrateurs et administratrices.</li><li>Les administrateurs et administratrices doivent indiquer un motif avant d’ouvrir un tableau d’une équipe à laquelle ils ou elles n’appartiennent pas. L’accès dure 60 minutes et figure dans le journal d’audit.</li><li>Le texte a un contraste d’au moins 4,5:1. Un test vérifie chaque paire de couleurs.</li></ul>
               <p><strong>Notre objectif est de respecter le droit européen. Zukumi n’est pas certifié.</strong> <a href="#missing">Ce qui manque encore</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Tout le monde écrit en même temps, même dans la même phrase.</h2>
-            <div>
-              <p>Trois personnes travaillent sur cette note en ce moment. Cliquez dans le texte et écrivez avec elles : personne n’a besoin d’attendre et aucune lettre ne se perd.</p>
-              <p>Sur le tableau, vous voyez le pointeur de chaque personne avec son nom. Vous pouvez suivre quelqu’un, commenter et réagir.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Une note pour tout le monde">
-            <div class="same" data-label="Texte de la note, d’autres y écrivent aussi" data-start="Samedi|, nous réparons ce que vous apportez|." data-parts=", de 10 h à 16 h| à l’ancien dépôt de tramways| Grille-pain, lampes et même boîtes à musique.">Samedi, de 10 h à 16 h, nous réparons ce que vous apportez à l’ancien dépôt de tramways. Grille-pain, lampes et même boîtes à musique.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Réagir à la note" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Pouce levé</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Cœur</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fêter</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idée</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Mettre les autres en pause" data-go="Laisser les autres continuer">Mettre les autres en pause</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>La connexion est coupée.</span> <span>Vous continuez d’écrire.</span></h2>
-            <div>
-              <p>Un tableau ouvert continue de fonctionner sans connexion. Vos modifications attendent dans le navigateur et sont envoyées dès que la connexion revient.</p>
-              <p>Coupez la connexion, modifiez quelque chose de votre côté, puis reconnectez-vous.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Deux écrans avec les mêmes notes" data-saved="Enregistré" data-off="Hors ligne" data-counts="Hors ligne, 0 objet pas encore enregistré|Hors ligne, 1 objet pas encore enregistré|Hors ligne, 2 objets pas encore enregistrés|Hors ligne, 3 objets pas encore enregistrés|Hors ligne, 4 objets pas encore enregistrés|Hors ligne, 5 objets pas encore enregistrés|Hors ligne, 6 objets pas encore enregistrés|Hors ligne, 7 objets pas encore enregistrés|Hors ligne, 8 objets pas encore enregistrés|Hors ligne, 9 objets pas encore enregistrés" data-back="Reconnexion en cours" data-text="Texte de la note" data-new="Ampoules pour les lampes|Lait|Gobelets en carton">
-            <div class="device mine">
-              <p>Votre écran</p>
-              <p class="state" role="status">Enregistré</p>
-              <ul><li class="straw">Café, deux paquets</li><li class="mint">Tarte aux prunes, trois plaques</li><li class="sky">Fil à souder</li></ul>
-              <button type="button" class="more" hidden>Nouvelle note</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Couper la connexion" data-join="Se reconnecter" hidden>Couper la connexion</button>
-            </div>
-            <div class="device theirs">
-              <p>Écran d’Aylin</p>
-              <p class="state">Enregistré</p>
-              <ul><li class="straw">Café, deux paquets</li><li class="mint">Tarte aux prunes, trois plaques</li><li class="sky">Fil à souder</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Vous animez.</span> <span>Zukumi surveille le temps et compte les voix.</span></h2>
-            <div>
-              <p>Préparez les étapes d’un atelier, puis lancez-les l’une après l’autre : écrire, voter, présenter. Le minuteur et la consigne s’affichent sur l’écran de tout le monde.</p>
-              <p>Jusqu’à la fin, chaque personne ne voit que ses propres voix. Zukumi ne montre jamais qui a voté pour quoi.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Un vote à essayer" data-step="1" data-left="Voix restantes : {n} sur 3" data-done="Ont terminé : {n} sur 4" data-over="Le vote est terminé." data-votes="0 voix|1 voix|2 voix|3 voix|4 voix|5 voix|6 voix|7 voix|8 voix|9 voix" data-given="Voix attribuée, il en reste {n} sur 3." data-taken="Voix retirée, il en reste {n} sur 3." data-none="Vous n’avez plus de voix." data-winner="Le vote est terminé. En tête : {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Consigne</li><li>Vote</li><li>Classement</li></ol>
-              <p class="question">Que réparons-nous en premier ?</p>
-              <div class="clock">
-                <p class="spoken">Temps restant</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pause" data-go="Reprendre">Pause</button>
-                <button type="button" class="longer">+1 minute</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Chaque personne a trois voix, une au maximum par note.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>La boîte à musique</span></li>
-                <li class="sky"><span>La machine à café</span></li>
-                <li class="mint"><span>Trois vélos</span></li>
-                <li class="lilac"><span>La radio de 1974</span></li>
-                <li class="salmon"><span>Un jean</span></li>
-                <li class="straw"><span>L’horloge de grand-mère</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Lancer le vote" data-end="Terminer le vote" data-again="Recommencer" hidden>Lancer le vote</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

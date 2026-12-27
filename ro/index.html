@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Capitole">
         <ul>
           <li><a href="#everything">Pe tablă</a></li>
-          <li><a href="#hidden">Scris ascuns</a></li>
-          <li><a href="#law">Dreptul UE</a></li>
           <li><a href="#together">Împreună</a></li>
+          <li><a href="#hidden">Scris ascuns</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">Dreptul UE</a></li>
           <li><a href="#free">Gratuit</a></li>
           <li><a href="#missing">Ce lipsește</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Toată lumea scrie în același timp, chiar și în aceeași frază.</h2>
+            <div>
+              <p>Trei persoane lucrează chiar acum la această notiță. Faceți clic în text și scrieți și dumneavoastră: nimeni nu trebuie să aștepte și nicio literă nu se pierde.</p>
+              <p>Pe tablă vedeți cursorul fiecăruia, însoțit de nume. Puteți urmări pe cineva, puteți comenta și reacționa.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="O notiță pentru toată lumea">
+            <div class="same" data-label="Textul notiței, în care scriu și alții" data-start="Sâmbătă| reparăm ce aduceți|." data-parts=" de la 10 la 16| la vechiul depou de tramvaie| Prăjitoare, lămpi, chiar și cutii muzicale.">Sâmbătă de la 10 la 16 reparăm ce aduceți la vechiul depou de tramvaie. Prăjitoare, lămpi, chiar și cutii muzicale.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reacționați la notiță" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Apreciere</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Inimă</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Sărbătorire</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Opriți-i pe ceilalți" data-go="Lăsați-i pe ceilalți să continue">Opriți-i pe ceilalți</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Serverul nu trimite nimănui altcuiva textele ascunse înainte de dezvăluire. Cine administrează serverul le poate citi.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Conexiunea cade.</span> <span>Dumneavoastră scrieți mai departe.</span></h2>
+            <div>
+              <p>O tablă deschisă funcționează și fără conexiune. Modificările așteaptă în browser și sunt trimise imediat ce conexiunea revine.</p>
+              <p>Întrerupeți conexiunea, modificați ceva pe ecranul dvs. și reconectați-vă.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Două ecrane cu aceleași notițe" data-saved="Salvat" data-off="Offline" data-counts="Offline, 0 obiecte încă nesalvate|Offline, 1 obiect încă nesalvat|Offline, 2 obiecte încă nesalvate|Offline, 3 obiecte încă nesalvate|Offline, 4 obiecte încă nesalvate|Offline, 5 obiecte încă nesalvate|Offline, 6 obiecte încă nesalvate|Offline, 7 obiecte încă nesalvate|Offline, 8 obiecte încă nesalvate|Offline, 9 obiecte încă nesalvate" data-back="Se reconectează" data-text="Textul notiței" data-new="Becuri pentru lămpi|Lapte|Pahare de hârtie">
+            <div class="device mine">
+              <p>Ecranul dvs.</p>
+              <p class="state" role="status">Salvat</p>
+              <ul><li class="straw">Cafea, două pachete</li><li class="mint">Prăjitură cu prune, trei tăvi</li><li class="sky">Aliaj de lipit</li></ul>
+              <button type="button" class="more" hidden>Notiță nouă</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Întrerupeți conexiunea" data-join="Reconectați-vă" hidden>Întrerupeți conexiunea</button>
+            </div>
+            <div class="device theirs">
+              <p>Ecranul lui Aylin</p>
+              <p class="state">Salvat</p>
+              <ul><li class="straw">Cafea, două pachete</li><li class="mint">Prăjitură cu prune, trei tăvi</li><li class="sky">Aliaj de lipit</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Dumneavoastră conduceți.</span> <span>Zukumi urmărește timpul și numără voturile.</span></h2>
+            <div>
+              <p>Pregătiți etapele unui workshop, apoi porniți-le pe rând: scris, votare, prezentare. Cronometrul și sarcina apar pe ecranul tuturor.</p>
+              <p>Până la final, fiecare își vede doar propriile voturi. Zukumi nu arată niciodată cine ce a votat.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="O votare de încercat" data-step="1" data-left="Voturi rămase: {n} din 3" data-done="Gata: {n} din 4" data-over="Votarea s-a încheiat." data-votes="0 voturi|1 vot|2 voturi|3 voturi|4 voturi|5 voturi|6 voturi|7 voturi|8 voturi|9 voturi" data-given="Vot acordat. Voturi rămase: {n} din 3." data-taken="Vot retras. Voturi rămase: {n} din 3." data-none="Nu mai aveți voturi." data-winner="Votarea s-a încheiat. Pe primul loc: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Sarcină</li><li>Votare</li><li>Clasament</li></ol>
+              <p class="question">Ce reparăm mai întâi?</p>
+              <div class="clock">
+                <p class="spoken">Timp rămas</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pauză" data-go="Reluare">Pauză</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Fiecare are trei voturi, cel mult unul pe notiță.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Cutia muzicală</span></li>
+                <li class="sky"><span>Aparatul de cafea</span></li>
+                <li class="mint"><span>Trei biciclete</span></li>
+                <li class="lilac"><span>Radioul din 1974</span></li>
+                <li class="salmon"><span>O pereche de blugi</span></li>
+                <li class="straw"><span>Ceasul bunicii</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Porniți votarea" data-end="Încheiați votarea" data-again="De la început" hidden>Porniți votarea</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi nu încarcă nimic de la alte firme și nu are trackere.</li><li>Cursoarele și prezența nu sunt stocate niciodată. Nimeni nu poate obține evaluări ale unor persoane anume, nici măcar administratorii.</li><li>Administratorii trebuie să indice un motiv înainte de a deschide o tablă a unei echipe din care nu fac parte. Accesul durează 60 de minute și apare în jurnalul de audit.</li><li>Textul are un contrast de cel puțin 4,5:1. Un test verifică fiecare pereche de culori.</li></ul>
               <p><strong>Dreptul european este ținta noastră. Zukumi nu a fost certificat de nimeni.</strong> <a href="#missing">Ce lipsește</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Toată lumea scrie în același timp, chiar și în aceeași frază.</h2>
-            <div>
-              <p>Trei persoane lucrează chiar acum la această notiță. Faceți clic în text și scrieți și dumneavoastră: nimeni nu trebuie să aștepte și nicio literă nu se pierde.</p>
-              <p>Pe tablă vedeți cursorul fiecăruia, însoțit de nume. Puteți urmări pe cineva, puteți comenta și reacționa.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="O notiță pentru toată lumea">
-            <div class="same" data-label="Textul notiței, în care scriu și alții" data-start="Sâmbătă| reparăm ce aduceți|." data-parts=" de la 10 la 16| la vechiul depou de tramvaie| Prăjitoare, lămpi, chiar și cutii muzicale.">Sâmbătă de la 10 la 16 reparăm ce aduceți la vechiul depou de tramvaie. Prăjitoare, lămpi, chiar și cutii muzicale.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reacționați la notiță" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Apreciere</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Inimă</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Sărbătorire</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Opriți-i pe ceilalți" data-go="Lăsați-i pe ceilalți să continue">Opriți-i pe ceilalți</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Conexiunea cade.</span> <span>Dumneavoastră scrieți mai departe.</span></h2>
-            <div>
-              <p>O tablă deschisă funcționează și fără conexiune. Modificările așteaptă în browser și sunt trimise imediat ce conexiunea revine.</p>
-              <p>Întrerupeți conexiunea, modificați ceva pe ecranul dvs. și reconectați-vă.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Două ecrane cu aceleași notițe" data-saved="Salvat" data-off="Offline" data-counts="Offline, 0 obiecte încă nesalvate|Offline, 1 obiect încă nesalvat|Offline, 2 obiecte încă nesalvate|Offline, 3 obiecte încă nesalvate|Offline, 4 obiecte încă nesalvate|Offline, 5 obiecte încă nesalvate|Offline, 6 obiecte încă nesalvate|Offline, 7 obiecte încă nesalvate|Offline, 8 obiecte încă nesalvate|Offline, 9 obiecte încă nesalvate" data-back="Se reconectează" data-text="Textul notiței" data-new="Becuri pentru lămpi|Lapte|Pahare de hârtie">
-            <div class="device mine">
-              <p>Ecranul dvs.</p>
-              <p class="state" role="status">Salvat</p>
-              <ul><li class="straw">Cafea, două pachete</li><li class="mint">Prăjitură cu prune, trei tăvi</li><li class="sky">Aliaj de lipit</li></ul>
-              <button type="button" class="more" hidden>Notiță nouă</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Întrerupeți conexiunea" data-join="Reconectați-vă" hidden>Întrerupeți conexiunea</button>
-            </div>
-            <div class="device theirs">
-              <p>Ecranul lui Aylin</p>
-              <p class="state">Salvat</p>
-              <ul><li class="straw">Cafea, două pachete</li><li class="mint">Prăjitură cu prune, trei tăvi</li><li class="sky">Aliaj de lipit</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Dumneavoastră conduceți.</span> <span>Zukumi urmărește timpul și numără voturile.</span></h2>
-            <div>
-              <p>Pregătiți etapele unui workshop, apoi porniți-le pe rând: scris, votare, prezentare. Cronometrul și sarcina apar pe ecranul tuturor.</p>
-              <p>Până la final, fiecare își vede doar propriile voturi. Zukumi nu arată niciodată cine ce a votat.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="O votare de încercat" data-step="1" data-left="Voturi rămase: {n} din 3" data-done="Gata: {n} din 4" data-over="Votarea s-a încheiat." data-votes="0 voturi|1 vot|2 voturi|3 voturi|4 voturi|5 voturi|6 voturi|7 voturi|8 voturi|9 voturi" data-given="Vot acordat. Voturi rămase: {n} din 3." data-taken="Vot retras. Voturi rămase: {n} din 3." data-none="Nu mai aveți voturi." data-winner="Votarea s-a încheiat. Pe primul loc: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Sarcină</li><li>Votare</li><li>Clasament</li></ol>
-              <p class="question">Ce reparăm mai întâi?</p>
-              <div class="clock">
-                <p class="spoken">Timp rămas</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pauză" data-go="Reluare">Pauză</button>
-                <button type="button" class="longer">+1 minut</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Fiecare are trei voturi, cel mult unul pe notiță.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Cutia muzicală</span></li>
-                <li class="sky"><span>Aparatul de cafea</span></li>
-                <li class="mint"><span>Trei biciclete</span></li>
-                <li class="lilac"><span>Radioul din 1974</span></li>
-                <li class="salmon"><span>O pereche de blugi</span></li>
-                <li class="straw"><span>Ceasul bunicii</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Porniți votarea" data-end="Încheiați votarea" data-again="De la început" hidden>Porniți votarea</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

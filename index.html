@@ -96,11 +96,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Chapters">
         <ul>
           <li><a href="#everything">On the board</a></li>
-          <li><a href="#hidden">Hidden writing</a></li>
-          <li><a href="#law">EU law</a></li>
           <li><a href="#together">Together</a></li>
+          <li><a href="#hidden">Hidden writing</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">EU law</a></li>
           <li><a href="#free">Free</a></li>
           <li><a href="#missing">What is missing</a></li>
         </ul>
@@ -266,6 +266,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Everybody writes at the same time, even in the same sentence.</h2>
+            <div>
+              <p>Three people are working on this note right now. Click into the text and write along, nobody has to wait and no letter gets lost.</p>
+              <p>On the board you see everybody’s pointer with a name. You can follow somebody, comment and react.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="A note for everybody">
+            <div class="same" data-label="Text of the note, others are writing in it as well" data-start="On Saturday| we repair what you bring|." data-parts=" from 10 to 4| to the old tram depot| Toasters, lamps, even music boxes.">On Saturday from 10 to 4 we repair what you bring to the old tram depot. Toasters, lamps, even music boxes.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="React to the note" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Thumbs up</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Heart</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Celebrate</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pause the others" data-go="Let the others go on">Pause the others</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -308,6 +333,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">The server does not send hidden texts to anybody else before the reveal. Whoever runs the server can read them.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>The connection drops.</span> <span>You go on writing.</span></h2>
+            <div>
+              <p>An open board keeps working without a connection. Your changes wait in the browser and are sent as soon as it is back.</p>
+              <p>Cut the connection, change something on your side and connect again.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Two screens with the same notes" data-saved="Saved" data-off="Offline" data-counts="Offline, 0 objects not saved yet|Offline, 1 object not saved yet|Offline, 2 objects not saved yet|Offline, 3 objects not saved yet|Offline, 4 objects not saved yet|Offline, 5 objects not saved yet|Offline, 6 objects not saved yet|Offline, 7 objects not saved yet|Offline, 8 objects not saved yet|Offline, 9 objects not saved yet" data-back="Reconnecting" data-text="Text of the note" data-new="Bulbs for the lamps|Milk|Paper cups">
+            <div class="device mine">
+              <p>Your screen</p>
+              <p class="state" role="status">Saved</p>
+              <ul><li class="straw">Coffee, two packs</li><li class="mint">Plum cake, three trays</li><li class="sky">Solder</li></ul>
+              <button type="button" class="more" hidden>New note</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Cut the connection" data-join="Connect again" hidden>Cut the connection</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin’s screen</p>
+              <p class="state">Saved</p>
+              <ul><li class="straw">Coffee, two packs</li><li class="mint">Plum cake, three trays</li><li class="sky">Solder</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>You lead.</span> <span>Zukumi keeps the time and counts the votes.</span></h2>
+            <div>
+              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and brief are on everybody’s screen.</p>
+              <p>Until the end everybody sees only their own votes. Zukumi never shows who voted for what.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="A vote to try out" data-step="1" data-left="{n} of 3 votes left" data-done="{n} of 4 done" data-over="The vote has ended." data-votes="0 votes|1 vote|2 votes|3 votes|4 votes|5 votes|6 votes|7 votes|8 votes|9 votes" data-given="Vote given, {n} of 3 left." data-taken="Vote taken back, {n} of 3 left." data-none="You have no votes left." data-winner="The vote has ended. In front: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Brief</li><li>Vote</li><li>Ranking</li></ol>
+              <p class="question">What do we repair first?</p>
+              <div class="clock">
+                <p class="spoken">Time left</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pause" data-go="Resume">Pause</button>
+                <button type="button" class="longer">+1 minute</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Everybody has three votes, at most one per note.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>The music box</span></li>
+                <li class="sky"><span>The coffee machine</span></li>
+                <li class="mint"><span>Three bicycles</span></li>
+                <li class="lilac"><span>The radio from 1974</span></li>
+                <li class="salmon"><span>A pair of jeans</span></li>
+                <li class="straw"><span>Grandmother’s clock</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Start vote" data-end="End vote" data-again="Start again" hidden>Start vote</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -424,99 +517,6 @@
               <ul><li>Zukumi loads nothing from other companies and has no trackers.</li><li>Pointers and presence are never stored. Nobody can have single people evaluated, not even administrators.</li><li>Administrators have to give a reason before they open a board of a team they do not belong to. The access lasts 60 minutes and is in the audit log.</li><li>Text has a contrast of at least 4.5:1. A test checks every pair of colours.</li></ul>
               <p><strong>European law is our goal. Nobody has certified Zukumi.</strong> <a href="#missing">What is still missing</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Everybody writes at the same time, even in the same sentence.</h2>
-            <div>
-              <p>Three people are working on this note right now. Click into the text and write along, nobody has to wait and no letter gets lost.</p>
-              <p>On the board you see everybody’s pointer with a name. You can follow somebody, comment and react.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="A note for everybody">
-            <div class="same" data-label="Text of the note, others are writing in it as well" data-start="On Saturday| we repair what you bring|." data-parts=" from 10 to 4| to the old tram depot| Toasters, lamps, even music boxes.">On Saturday from 10 to 4 we repair what you bring to the old tram depot. Toasters, lamps, even music boxes.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="React to the note" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Thumbs up</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Heart</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Celebrate</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Pause the others" data-go="Let the others go on">Pause the others</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>The connection drops.</span> <span>You go on writing.</span></h2>
-            <div>
-              <p>An open board keeps working without a connection. Your changes wait in the browser and are sent as soon as it is back.</p>
-              <p>Cut the connection, change something on your side and connect again.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Two screens with the same notes" data-saved="Saved" data-off="Offline" data-counts="Offline, 0 objects not saved yet|Offline, 1 object not saved yet|Offline, 2 objects not saved yet|Offline, 3 objects not saved yet|Offline, 4 objects not saved yet|Offline, 5 objects not saved yet|Offline, 6 objects not saved yet|Offline, 7 objects not saved yet|Offline, 8 objects not saved yet|Offline, 9 objects not saved yet" data-back="Reconnecting" data-text="Text of the note" data-new="Bulbs for the lamps|Milk|Paper cups">
-            <div class="device mine">
-              <p>Your screen</p>
-              <p class="state" role="status">Saved</p>
-              <ul><li class="straw">Coffee, two packs</li><li class="mint">Plum cake, three trays</li><li class="sky">Solder</li></ul>
-              <button type="button" class="more" hidden>New note</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Cut the connection" data-join="Connect again" hidden>Cut the connection</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylin’s screen</p>
-              <p class="state">Saved</p>
-              <ul><li class="straw">Coffee, two packs</li><li class="mint">Plum cake, three trays</li><li class="sky">Solder</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>You lead.</span> <span>Zukumi keeps the time and counts the votes.</span></h2>
-            <div>
-              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and brief are on everybody’s screen.</p>
-              <p>Until the end everybody sees only their own votes. Zukumi never shows who voted for what.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="A vote to try out" data-step="1" data-left="{n} of 3 votes left" data-done="{n} of 4 done" data-over="The vote has ended." data-votes="0 votes|1 vote|2 votes|3 votes|4 votes|5 votes|6 votes|7 votes|8 votes|9 votes" data-given="Vote given, {n} of 3 left." data-taken="Vote taken back, {n} of 3 left." data-none="You have no votes left." data-winner="The vote has ended. In front: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Brief</li><li>Vote</li><li>Ranking</li></ol>
-              <p class="question">What do we repair first?</p>
-              <div class="clock">
-                <p class="spoken">Time left</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pause" data-go="Resume">Pause</button>
-                <button type="button" class="longer">+1 minute</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Everybody has three votes, at most one per note.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>The music box</span></li>
-                <li class="sky"><span>The coffee machine</span></li>
-                <li class="mint"><span>Three bicycles</span></li>
-                <li class="lilac"><span>The radio from 1974</span></li>
-                <li class="salmon"><span>A pair of jeans</span></li>
-                <li class="straw"><span>Grandmother’s clock</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Start vote" data-end="End vote" data-again="Start again" hidden>Start vote</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

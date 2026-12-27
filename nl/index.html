@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Hoofdstukken">
         <ul>
           <li><a href="#everything">Op het bord</a></li>
-          <li><a href="#hidden">Verborgen schrijven</a></li>
-          <li><a href="#law">EU-recht</a></li>
           <li><a href="#together">Samen</a></li>
+          <li><a href="#hidden">Verborgen schrijven</a></li>
           <li><a href="#offline">Offline</a></li>
           <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#law">EU-recht</a></li>
           <li><a href="#free">Gratis</a></li>
           <li><a href="#missing">Wat nog ontbreekt</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Iedereen schrijft tegelijk, zelfs in dezelfde zin.</h2>
+            <div>
+              <p>Drie mensen werken nu aan deze notitie. Klik in de tekst en schrijf mee: niemand hoeft te wachten en er gaat geen letter verloren.</p>
+              <p>Op het bord zie je de cursor van iedereen, met naam. Je kunt iemand volgen, opmerkingen plaatsen en reageren.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Een notitie voor iedereen">
+            <div class="same" data-label="Tekst van de notitie, ook anderen schrijven erin" data-start="Zaterdag| repareren we wat je meebrengt|." data-parts=" van 10 tot 16 uur| naar de oude tramremise| Broodroosters, lampen, zelfs speeldozen.">Zaterdag van 10 tot 16 uur repareren we wat je meebrengt naar de oude tramremise. Broodroosters, lampen, zelfs speeldozen.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Op de notitie reageren" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Duim omhoog</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hart</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Vieren</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="De anderen pauzeren" data-go="De anderen laten doorgaan">De anderen pauzeren</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">De server stuurt verborgen teksten vóór het onthullen naar niemand anders. Wie de server beheert, kan ze lezen.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>De verbinding valt weg.</span> <span>Jij schrijft gewoon door.</span></h2>
+            <div>
+              <p>Een geopend bord blijft ook zonder verbinding werken. Je wijzigingen wachten in de browser en worden verstuurd zodra de verbinding terug is.</p>
+              <p>Verbreek de verbinding, verander iets aan jouw kant en maak weer verbinding.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Twee schermen met dezelfde notities" data-saved="Opgeslagen" data-off="Offline" data-counts="Offline, 0 objecten nog niet opgeslagen|Offline, 1 object nog niet opgeslagen|Offline, 2 objecten nog niet opgeslagen|Offline, 3 objecten nog niet opgeslagen|Offline, 4 objecten nog niet opgeslagen|Offline, 5 objecten nog niet opgeslagen|Offline, 6 objecten nog niet opgeslagen|Offline, 7 objecten nog niet opgeslagen|Offline, 8 objecten nog niet opgeslagen|Offline, 9 objecten nog niet opgeslagen" data-back="Verbinding wordt hersteld" data-text="Tekst van de notitie" data-new="Peertjes voor de lampen|Melk|Papieren bekers">
+            <div class="device mine">
+              <p>Jouw scherm</p>
+              <p class="state" role="status">Opgeslagen</p>
+              <ul><li class="straw">Koffie, twee pakken</li><li class="mint">Pruimentaart, drie bakplaten</li><li class="sky">Soldeertin</li></ul>
+              <button type="button" class="more" hidden>Nieuwe notitie</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Verbinding verbreken" data-join="Opnieuw verbinden" hidden>Verbinding verbreken</button>
+            </div>
+            <div class="device theirs">
+              <p>Scherm van Aylin</p>
+              <p class="state">Opgeslagen</p>
+              <ul><li class="straw">Koffie, twee pakken</li><li class="mint">Pruimentaart, drie bakplaten</li><li class="sky">Soldeertin</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Jij hebt de leiding.</span> <span>Zukumi bewaakt de tijd en telt de stemmen.</span></h2>
+            <div>
+              <p>Bereid de stappen van een workshop voor en start ze dan een voor een: schrijven, stemmen, presenteren. Timer en opdracht staan bij iedereen op het scherm.</p>
+              <p>Tot het einde ziet iedereen alleen de eigen stemmen. Zukumi laat nooit zien wie waarop heeft gestemd.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Een stemronde om uit te proberen" data-step="1" data-left="Nog {n} van de 3 stemmen" data-done="{n} van de 4 klaar" data-over="De stemronde is afgelopen." data-votes="0 stemmen|1 stem|2 stemmen|3 stemmen|4 stemmen|5 stemmen|6 stemmen|7 stemmen|8 stemmen|9 stemmen" data-given="Stem uitgebracht, nog {n} van de 3 over." data-taken="Stem teruggenomen, nog {n} van de 3 over." data-none="Je hebt geen stemmen meer." data-winner="De stemronde is afgelopen. Aan kop: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Opdracht</li><li>Stemronde</li><li>Ranglijst</li></ol>
+              <p class="question">Wat repareren we eerst?</p>
+              <div class="clock">
+                <p class="spoken">Resterende tijd</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pauzeren" data-go="Hervatten">Pauzeren</button>
+                <button type="button" class="longer">+1 minuut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Iedereen heeft drie stemmen, hoogstens één per notitie.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>De speeldoos</span></li>
+                <li class="sky"><span>Het koffiezetapparaat</span></li>
+                <li class="mint"><span>Drie fietsen</span></li>
+                <li class="lilac"><span>De radio uit 1974</span></li>
+                <li class="salmon"><span>Een spijkerbroek</span></li>
+                <li class="straw"><span>Oma’s klok</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Stemronde starten" data-end="Stemronde beëindigen" data-again="Opnieuw beginnen" hidden>Stemronde starten</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi laadt niets van andere bedrijven en heeft geen trackers.</li><li>Cursors en aanwezigheid worden nooit opgeslagen. Niemand kan een analyse per persoon opvragen, ook beheerders niet.</li><li>Beheerders moeten een reden opgeven voordat ze een bord openen van een team waar ze niet bij horen. De toegang duurt 60 minuten en staat in het auditlogboek.</li><li>Tekst heeft een contrast van minstens 4,5:1. Een test controleert elk kleurenpaar.</li></ul>
               <p><strong>Het Europese recht is ons doel. Niemand heeft Zukumi gecertificeerd.</strong> <a href="#missing">Wat nog ontbreekt</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Iedereen schrijft tegelijk, zelfs in dezelfde zin.</h2>
-            <div>
-              <p>Drie mensen werken nu aan deze notitie. Klik in de tekst en schrijf mee: niemand hoeft te wachten en er gaat geen letter verloren.</p>
-              <p>Op het bord zie je de cursor van iedereen, met naam. Je kunt iemand volgen, opmerkingen plaatsen en reageren.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Een notitie voor iedereen">
-            <div class="same" data-label="Tekst van de notitie, ook anderen schrijven erin" data-start="Zaterdag| repareren we wat je meebrengt|." data-parts=" van 10 tot 16 uur| naar de oude tramremise| Broodroosters, lampen, zelfs speeldozen.">Zaterdag van 10 tot 16 uur repareren we wat je meebrengt naar de oude tramremise. Broodroosters, lampen, zelfs speeldozen.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Op de notitie reageren" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Duim omhoog</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hart</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Vieren</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="De anderen pauzeren" data-go="De anderen laten doorgaan">De anderen pauzeren</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>De verbinding valt weg.</span> <span>Jij schrijft gewoon door.</span></h2>
-            <div>
-              <p>Een geopend bord blijft ook zonder verbinding werken. Je wijzigingen wachten in de browser en worden verstuurd zodra de verbinding terug is.</p>
-              <p>Verbreek de verbinding, verander iets aan jouw kant en maak weer verbinding.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Twee schermen met dezelfde notities" data-saved="Opgeslagen" data-off="Offline" data-counts="Offline, 0 objecten nog niet opgeslagen|Offline, 1 object nog niet opgeslagen|Offline, 2 objecten nog niet opgeslagen|Offline, 3 objecten nog niet opgeslagen|Offline, 4 objecten nog niet opgeslagen|Offline, 5 objecten nog niet opgeslagen|Offline, 6 objecten nog niet opgeslagen|Offline, 7 objecten nog niet opgeslagen|Offline, 8 objecten nog niet opgeslagen|Offline, 9 objecten nog niet opgeslagen" data-back="Verbinding wordt hersteld" data-text="Tekst van de notitie" data-new="Peertjes voor de lampen|Melk|Papieren bekers">
-            <div class="device mine">
-              <p>Jouw scherm</p>
-              <p class="state" role="status">Opgeslagen</p>
-              <ul><li class="straw">Koffie, twee pakken</li><li class="mint">Pruimentaart, drie bakplaten</li><li class="sky">Soldeertin</li></ul>
-              <button type="button" class="more" hidden>Nieuwe notitie</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Verbinding verbreken" data-join="Opnieuw verbinden" hidden>Verbinding verbreken</button>
-            </div>
-            <div class="device theirs">
-              <p>Scherm van Aylin</p>
-              <p class="state">Opgeslagen</p>
-              <ul><li class="straw">Koffie, twee pakken</li><li class="mint">Pruimentaart, drie bakplaten</li><li class="sky">Soldeertin</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Jij hebt de leiding.</span> <span>Zukumi bewaakt de tijd en telt de stemmen.</span></h2>
-            <div>
-              <p>Bereid de stappen van een workshop voor en start ze dan een voor een: schrijven, stemmen, presenteren. Timer en opdracht staan bij iedereen op het scherm.</p>
-              <p>Tot het einde ziet iedereen alleen de eigen stemmen. Zukumi laat nooit zien wie waarop heeft gestemd.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Een stemronde om uit te proberen" data-step="1" data-left="Nog {n} van de 3 stemmen" data-done="{n} van de 4 klaar" data-over="De stemronde is afgelopen." data-votes="0 stemmen|1 stem|2 stemmen|3 stemmen|4 stemmen|5 stemmen|6 stemmen|7 stemmen|8 stemmen|9 stemmen" data-given="Stem uitgebracht, nog {n} van de 3 over." data-taken="Stem teruggenomen, nog {n} van de 3 over." data-none="Je hebt geen stemmen meer." data-winner="De stemronde is afgelopen. Aan kop: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Opdracht</li><li>Stemronde</li><li>Ranglijst</li></ol>
-              <p class="question">Wat repareren we eerst?</p>
-              <div class="clock">
-                <p class="spoken">Resterende tijd</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Pauzeren" data-go="Hervatten">Pauzeren</button>
-                <button type="button" class="longer">+1 minuut</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Iedereen heeft drie stemmen, hoogstens één per notitie.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>De speeldoos</span></li>
-                <li class="sky"><span>Het koffiezetapparaat</span></li>
-                <li class="mint"><span>Drie fietsen</span></li>
-                <li class="lilac"><span>De radio uit 1974</span></li>
-                <li class="salmon"><span>Een spijkerbroek</span></li>
-                <li class="straw"><span>Oma’s klok</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Stemronde starten" data-end="Stemronde beëindigen" data-again="Opnieuw beginnen" hidden>Stemronde starten</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

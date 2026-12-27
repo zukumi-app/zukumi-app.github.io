@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Poglavja">
         <ul>
           <li><a href="#everything">Na tabli</a></li>
-          <li><a href="#hidden">Skrito pisanje</a></li>
-          <li><a href="#law">Pravo EU</a></li>
           <li><a href="#together">Skupaj</a></li>
+          <li><a href="#hidden">Skrito pisanje</a></li>
           <li><a href="#offline">Ni povezave</a></li>
           <li><a href="#workshop">Delavnica</a></li>
+          <li><a href="#law">Pravo EU</a></li>
           <li><a href="#free">Brezplačno</a></li>
           <li><a href="#missing">Kaj še manjka</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Vsi pišejo hkrati, celo v istem stavku.</h2>
+            <div>
+              <p>Na tem listku pravkar delajo tri osebe. Kliknite v besedilo in pišite z njimi, nikomur ni treba čakati in nobena črka se ne izgubi.</p>
+              <p>Na tabli vidite kazalec vsake osebe z njenim imenom. Lahko sledite drugim, komentirate in se odzivate.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Listek za vse">
+            <div class="same" data-label="Besedilo listka, nanj pišejo tudi drugi" data-start="V soboto| popravljamo, kar prinesete|." data-parts=" od 10. do 16. ure| v staro tramvajsko remizo| Opekače, svetilke, celo glasbene skrinjice.">V soboto od 10. do 16. ure popravljamo, kar prinesete v staro tramvajsko remizo. Opekače, svetilke, celo glasbene skrinjice.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Odziv na listek" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Palec gor</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Srce</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Praznovanje</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ideja</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Ustavi druge" data-go="Naj drugi nadaljujejo">Ustavi druge</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Strežnik skritih besedil pred razkritjem ne pošlje nikomur drugemu. Kdor upravlja strežnik, jih lahko prebere.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Povezava se prekine.</span> <span>Vi pišete naprej.</span></h2>
+            <div>
+              <p>Odprta tabla deluje tudi brez povezave. Vaše spremembe počakajo v brskalniku in se pošljejo, takoj ko je povezava znova vzpostavljena.</p>
+              <p>Prekinite povezavo, spremenite nekaj na svojem zaslonu in znova vzpostavite povezavo.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Dva zaslona z istimi listki" data-saved="Shranjeno" data-off="Ni povezave" data-counts="Ni povezave, 0 predmetov še ni shranjenih|Ni povezave, 1 predmet še ni shranjen|Ni povezave, 2 predmeta še nista shranjena|Ni povezave, 3 predmeti še niso shranjeni|Ni povezave, 4 predmeti še niso shranjeni|Ni povezave, 5 predmetov še ni shranjenih|Ni povezave, 6 predmetov še ni shranjenih|Ni povezave, 7 predmetov še ni shranjenih|Ni povezave, 8 predmetov še ni shranjenih|Ni povezave, 9 predmetov še ni shranjenih" data-back="Vnovično povezovanje" data-text="Besedilo listka" data-new="Žarnice za svetilke|Mleko|Papirnati lončki">
+            <div class="device mine">
+              <p>Vaš zaslon</p>
+              <p class="state" role="status">Shranjeno</p>
+              <ul><li class="straw">Kava, dva zavitka</li><li class="mint">Slivov kolač, trije pekači</li><li class="sky">Spajka</li></ul>
+              <button type="button" class="more" hidden>Nov listek</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Prekini povezavo" data-join="Znova vzpostavi povezavo" hidden>Prekini povezavo</button>
+            </div>
+            <div class="device theirs">
+              <p>Zaslon: Aylin</p>
+              <p class="state">Shranjeno</p>
+              <ul><li class="straw">Kava, dva zavitka</li><li class="mint">Slivov kolač, trije pekači</li><li class="sky">Spajka</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Vi vodite.</span> <span>Zukumi meri čas in šteje glasove.</span></h2>
+            <div>
+              <p>Pripravite korake delavnice in jih nato zaženite enega za drugim: pisanje, glasovanje, predstavitev. Časovnik in navodila so na zaslonu pri vseh.</p>
+              <p>Do konca vsak vidi samo svoje glasove. Zukumi nikoli ne pokaže, kdo je glasoval za kaj.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Glasovanje za preizkus" data-step="1" data-left="Preostali glasovi: {n} od 3" data-done="Končali: {n} od 4" data-over="Glasovanje je končano." data-votes="0 glasov|1 glas|2 glasova|3 glasovi|4 glasovi|5 glasov|6 glasov|7 glasov|8 glasov|9 glasov" data-given="Glas je oddan, na voljo še {n} od 3." data-taken="Glas je umaknjen, na voljo še {n} od 3." data-none="Nimate več glasov." data-winner="Glasovanje je končano. Na prvem mestu: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Navodila</li><li>Glasovanje</li><li>Razvrstitev</li></ol>
+              <p class="question">Kaj bomo popravili najprej?</p>
+              <div class="clock">
+                <p class="spoken">Preostali čas</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Začasno ustavi" data-go="Nadaljuj">Začasno ustavi</button>
+                <button type="button" class="longer">+1 minuta</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Vsak ima tri glasove, za posamezen listek največ enega.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Glasbena skrinjica</span></li>
+                <li class="sky"><span>Kavni aparat</span></li>
+                <li class="mint"><span>Tri kolesa</span></li>
+                <li class="lilac"><span>Radio iz leta 1974</span></li>
+                <li class="salmon"><span>Kavbojke</span></li>
+                <li class="straw"><span>Babičina ura</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Začni glasovanje" data-end="Končaj glasovanje" data-again="Začni znova" hidden>Začni glasovanje</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi ne nalaga ničesar od drugih podjetij in nima sledilnikov.</li><li>Kazalci in prisotnost se nikoli ne shranijo. Nihče ne more analizirati dejavnosti posameznih oseb, niti skrbniki ne.</li><li>Skrbniki morajo navesti razlog, preden odprejo tablo ekipe, ki ji ne pripadajo. Dostop traja 60 minut in je zabeležen v revizijskem dnevniku.</li><li>Besedilo ima kontrast najmanj 4,5:1. Test preveri vsak par barv.</li></ul>
               <p><strong>Naš cilj je skladnost z evropskim pravom. Zukumi ni certificiran.</strong> <a href="#missing">Kaj še manjka</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Vsi pišejo hkrati, celo v istem stavku.</h2>
-            <div>
-              <p>Na tem listku pravkar delajo tri osebe. Kliknite v besedilo in pišite z njimi, nikomur ni treba čakati in nobena črka se ne izgubi.</p>
-              <p>Na tabli vidite kazalec vsake osebe z njenim imenom. Lahko sledite drugim, komentirate in se odzivate.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Listek za vse">
-            <div class="same" data-label="Besedilo listka, nanj pišejo tudi drugi" data-start="V soboto| popravljamo, kar prinesete|." data-parts=" od 10. do 16. ure| v staro tramvajsko remizo| Opekače, svetilke, celo glasbene skrinjice.">V soboto od 10. do 16. ure popravljamo, kar prinesete v staro tramvajsko remizo. Opekače, svetilke, celo glasbene skrinjice.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Odziv na listek" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Palec gor</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Srce</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Praznovanje</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Ideja</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Ustavi druge" data-go="Naj drugi nadaljujejo">Ustavi druge</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Povezava se prekine.</span> <span>Vi pišete naprej.</span></h2>
-            <div>
-              <p>Odprta tabla deluje tudi brez povezave. Vaše spremembe počakajo v brskalniku in se pošljejo, takoj ko je povezava znova vzpostavljena.</p>
-              <p>Prekinite povezavo, spremenite nekaj na svojem zaslonu in znova vzpostavite povezavo.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Dva zaslona z istimi listki" data-saved="Shranjeno" data-off="Ni povezave" data-counts="Ni povezave, 0 predmetov še ni shranjenih|Ni povezave, 1 predmet še ni shranjen|Ni povezave, 2 predmeta še nista shranjena|Ni povezave, 3 predmeti še niso shranjeni|Ni povezave, 4 predmeti še niso shranjeni|Ni povezave, 5 predmetov še ni shranjenih|Ni povezave, 6 predmetov še ni shranjenih|Ni povezave, 7 predmetov še ni shranjenih|Ni povezave, 8 predmetov še ni shranjenih|Ni povezave, 9 predmetov še ni shranjenih" data-back="Vnovično povezovanje" data-text="Besedilo listka" data-new="Žarnice za svetilke|Mleko|Papirnati lončki">
-            <div class="device mine">
-              <p>Vaš zaslon</p>
-              <p class="state" role="status">Shranjeno</p>
-              <ul><li class="straw">Kava, dva zavitka</li><li class="mint">Slivov kolač, trije pekači</li><li class="sky">Spajka</li></ul>
-              <button type="button" class="more" hidden>Nov listek</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Prekini povezavo" data-join="Znova vzpostavi povezavo" hidden>Prekini povezavo</button>
-            </div>
-            <div class="device theirs">
-              <p>Zaslon: Aylin</p>
-              <p class="state">Shranjeno</p>
-              <ul><li class="straw">Kava, dva zavitka</li><li class="mint">Slivov kolač, trije pekači</li><li class="sky">Spajka</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Vi vodite.</span> <span>Zukumi meri čas in šteje glasove.</span></h2>
-            <div>
-              <p>Pripravite korake delavnice in jih nato zaženite enega za drugim: pisanje, glasovanje, predstavitev. Časovnik in navodila so na zaslonu pri vseh.</p>
-              <p>Do konca vsak vidi samo svoje glasove. Zukumi nikoli ne pokaže, kdo je glasoval za kaj.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Glasovanje za preizkus" data-step="1" data-left="Preostali glasovi: {n} od 3" data-done="Končali: {n} od 4" data-over="Glasovanje je končano." data-votes="0 glasov|1 glas|2 glasova|3 glasovi|4 glasovi|5 glasov|6 glasov|7 glasov|8 glasov|9 glasov" data-given="Glas je oddan, na voljo še {n} od 3." data-taken="Glas je umaknjen, na voljo še {n} od 3." data-none="Nimate več glasov." data-winner="Glasovanje je končano. Na prvem mestu: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Navodila</li><li>Glasovanje</li><li>Razvrstitev</li></ol>
-              <p class="question">Kaj bomo popravili najprej?</p>
-              <div class="clock">
-                <p class="spoken">Preostali čas</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Začasno ustavi" data-go="Nadaljuj">Začasno ustavi</button>
-                <button type="button" class="longer">+1 minuta</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Vsak ima tri glasove, za posamezen listek največ enega.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Glasbena skrinjica</span></li>
-                <li class="sky"><span>Kavni aparat</span></li>
-                <li class="mint"><span>Tri kolesa</span></li>
-                <li class="lilac"><span>Radio iz leta 1974</span></li>
-                <li class="salmon"><span>Kavbojke</span></li>
-                <li class="straw"><span>Babičina ura</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Začni glasovanje" data-end="Končaj glasovanje" data-again="Začni znova" hidden>Začni glasovanje</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>

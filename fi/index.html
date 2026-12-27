@@ -74,11 +74,11 @@
       <nav class="chapters" id="chapters" popover aria-label="Osiot">
         <ul>
           <li><a href="#everything">Taululla</a></li>
-          <li><a href="#hidden">Kirjoita piilossa</a></li>
-          <li><a href="#law">EU-oikeus</a></li>
           <li><a href="#together">Yhdessä</a></li>
+          <li><a href="#hidden">Kirjoita piilossa</a></li>
           <li><a href="#offline">Ilman yhteyttä</a></li>
           <li><a href="#workshop">Työpaja</a></li>
+          <li><a href="#law">EU-oikeus</a></li>
           <li><a href="#free">Ilmainen</a></li>
           <li><a href="#missing">Mitä vielä puuttuu</a></li>
         </ul>
@@ -245,6 +245,31 @@
         </div>
       </section>
 
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Kaikki kirjoittavat yhtä aikaa, jopa samaa lausetta.</h2>
+            <div>
+              <p>Kolme ihmistä muokkaa tätä lappua juuri nyt. Napsauta tekstiä ja kirjoita mukana: kenenkään ei tarvitse odottaa, eikä yksikään kirjain katoa.</p>
+              <p>Taululla näet kaikkien osoittimet ja nimet. Voit seurata toista käyttäjää, kommentoida ja reagoida.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Kaikkien yhteinen lappu">
+            <div class="same" data-label="Lapun teksti, myös muut kirjoittavat siihen" data-start="Lauantaina| korjaamme tuomasi tavarat|." data-parts=" klo 10–16| vanhassa raitiovaunuhallissa| Leivänpaahtimet, lamput, jopa soittorasiat.">Lauantaina klo 10–16 korjaamme tuomasi tavarat vanhassa raitiovaunuhallissa. Leivänpaahtimet, lamput, jopa soittorasiat.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagoi lappuun" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Peukku ylös</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Sydän</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Juhli</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Pysäytä muut" data-go="Anna muiden jatkaa">Pysäytä muut</button></p>
+        </div>
+      </section>
+
       <section class="hidden-writing" id="hidden">
         <div class="wide">
           <div class="lead">
@@ -287,6 +312,74 @@
             <p class="spoken" role="status"></p>
           </div>
           <p class="small">Palvelin ei lähetä piilotettuja tekstejä kenellekään muulle ennen paljastamista. Palvelimen ylläpitäjä voi lukea ne.</p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Yhteys katkeaa.</span> <span>Sinä jatkat kirjoittamista.</span></h2>
+            <div>
+              <p>Avoinna oleva taulu toimii myös ilman yhteyttä. Muutoksesi odottavat selaimessa, ja ne lähetetään heti, kun yhteys palaa.</p>
+              <p>Katkaise yhteys, muuta jotain omalla näytölläsi ja yhdistä uudelleen.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Kaksi näyttöä, joilla on samat laput" data-saved="Tallennettu" data-off="Ei yhteyttä" data-counts="Ei yhteyttä, 0 kohdetta tallentamatta|Ei yhteyttä, 1 kohde tallentamatta|Ei yhteyttä, 2 kohdetta tallentamatta|Ei yhteyttä, 3 kohdetta tallentamatta|Ei yhteyttä, 4 kohdetta tallentamatta|Ei yhteyttä, 5 kohdetta tallentamatta|Ei yhteyttä, 6 kohdetta tallentamatta|Ei yhteyttä, 7 kohdetta tallentamatta|Ei yhteyttä, 8 kohdetta tallentamatta|Ei yhteyttä, 9 kohdetta tallentamatta" data-back="Yhdistetään uudelleen" data-text="Lapun teksti" data-new="Polttimoita lamppuihin|Maitoa|Pahvimukeja">
+            <div class="device mine">
+              <p>Sinun näyttösi</p>
+              <p class="state" role="status">Tallennettu</p>
+              <ul><li class="straw">Kahvia, kaksi pakettia</li><li class="mint">Luumupiirakkaa, kolme pellillistä</li><li class="sky">Juotostinaa</li></ul>
+              <button type="button" class="more" hidden>Uusi lappu</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Katkaise yhteys" data-join="Yhdistä uudelleen" hidden>Katkaise yhteys</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylinin näyttö</p>
+              <p class="state">Tallennettu</p>
+              <ul><li class="straw">Kahvia, kaksi pakettia</li><li class="mint">Luumupiirakkaa, kolme pellillistä</li><li class="sky">Juotostinaa</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Sinä ohjaat.</span> <span>Zukumi seuraa aikaa ja laskee äänet.</span></h2>
+            <div>
+              <p>Valmistele työpajan vaiheet ja käynnistä ne yksi kerrallaan: kirjoittaminen, äänestys, esittäminen. Ajastin ja tehtävänanto näkyvät kaikkien näytöillä.</p>
+              <p>Loppuun asti jokainen näkee vain omat äänensä. Zukumi ei koskaan näytä, kuka äänesti mitäkin.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Äänestys kokeiltavaksi" data-step="1" data-left="{n}/3 ääntä jäljellä" data-done="{n}/4 valmiina" data-over="Äänestys on päättynyt." data-votes="0 ääntä|1 ääni|2 ääntä|3 ääntä|4 ääntä|5 ääntä|6 ääntä|7 ääntä|8 ääntä|9 ääntä" data-given="Ääni annettu, jäljellä {n}/3." data-taken="Ääni peruttu, jäljellä {n}/3." data-none="Sinulla ei ole enää ääniä jäljellä." data-winner="Äänestys on päättynyt. Kärjessä: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Tehtävänanto</li><li>Äänestys</li><li>Tuloslista</li></ol>
+              <p class="question">Mitä korjaamme ensin?</p>
+              <div class="clock">
+                <p class="spoken">Aikaa jäljellä</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Keskeytä" data-go="Jatka">Keskeytä</button>
+                <button type="button" class="longer">+1 minuutti</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Jokaisella on kolme ääntä, enintään yksi lappua kohden.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Soittorasia</span></li>
+                <li class="sky"><span>Kahvinkeitin</span></li>
+                <li class="mint"><span>Kolme polkupyörää</span></li>
+                <li class="lilac"><span>Radio vuodelta 1974</span></li>
+                <li class="salmon"><span>Farkut</span></li>
+                <li class="straw"><span>Mummin kello</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Aloita äänestys" data-end="Lopeta äänestys" data-again="Aloita alusta" hidden>Aloita äänestys</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
         </div>
       </section>
 
@@ -403,99 +496,6 @@
               <ul><li>Zukumi ei lataa mitään muilta yrityksiltä, eikä siinä ole seurantaa.</li><li>Osoittimia ja läsnäoloa ei koskaan tallenneta. Kukaan ei voi analysoida yksittäisten ihmisten toimintaa, ei edes järjestelmänvalvoja.</li><li>Järjestelmänvalvojan on ilmoitettava syy, ennen kuin hän voi avata sellaisen tiimin taulun, johon hän ei kuulu. Käyttöoikeus on voimassa 60 minuuttia, ja siitä jää merkintä valvontalokiin.</li><li>Tekstin kontrasti on vähintään 4,5:1. Testi tarkistaa jokaisen väriparin.</li></ul>
               <p><strong>Tavoitteemme on noudattaa EU:n lainsäädäntöä. Kukaan ei ole sertifioinut Zukumia.</strong> <a href="#missing">Mitä vielä puuttuu</a></p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="together" id="together">
-        <div class="wide">
-          <div class="lead">
-            <h2>Kaikki kirjoittavat yhtä aikaa, jopa samaa lausetta.</h2>
-            <div>
-              <p>Kolme ihmistä muokkaa tätä lappua juuri nyt. Napsauta tekstiä ja kirjoita mukana: kenenkään ei tarvitse odottaa, eikä yksikään kirjain katoa.</p>
-              <p>Taululla näet kaikkien osoittimet ja nimet. Voit seurata toista käyttäjää, kommentoida ja reagoida.</p>
-            </div>
-          </div>
-          <div class="sheet" role="group" aria-label="Kaikkien yhteinen lappu">
-            <div class="same" data-label="Lapun teksti, myös muut kirjoittavat siihen" data-start="Lauantaina| korjaamme tuomasi tavarat|." data-parts=" klo 10–16| vanhassa raitiovaunuhallissa| Leivänpaahtimet, lamput, jopa soittorasiat.">Lauantaina klo 10–16 korjaamme tuomasi tavarat vanhassa raitiovaunuhallissa. Leivänpaahtimet, lamput, jopa soittorasiat.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
-            <div class="reactions" role="group" aria-label="Reagoi lappuun" hidden>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Peukku ylös</span><b>2</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Sydän</span><b>1</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Juhli</span><b>0</b></button>
-              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
-            </div>
-          </div>
-          <p class="halt" hidden><button type="button" data-pause="Pysäytä muut" data-go="Anna muiden jatkaa">Pysäytä muut</button></p>
-        </div>
-      </section>
-
-      <section class="offline" id="offline">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Yhteys katkeaa.</span> <span>Sinä jatkat kirjoittamista.</span></h2>
-            <div>
-              <p>Avoinna oleva taulu toimii myös ilman yhteyttä. Muutoksesi odottavat selaimessa, ja ne lähetetään heti, kun yhteys palaa.</p>
-              <p>Katkaise yhteys, muuta jotain omalla näytölläsi ja yhdistä uudelleen.</p>
-            </div>
-          </div>
-          <div class="link" role="group" aria-label="Kaksi näyttöä, joilla on samat laput" data-saved="Tallennettu" data-off="Ei yhteyttä" data-counts="Ei yhteyttä, 0 kohdetta tallentamatta|Ei yhteyttä, 1 kohde tallentamatta|Ei yhteyttä, 2 kohdetta tallentamatta|Ei yhteyttä, 3 kohdetta tallentamatta|Ei yhteyttä, 4 kohdetta tallentamatta|Ei yhteyttä, 5 kohdetta tallentamatta|Ei yhteyttä, 6 kohdetta tallentamatta|Ei yhteyttä, 7 kohdetta tallentamatta|Ei yhteyttä, 8 kohdetta tallentamatta|Ei yhteyttä, 9 kohdetta tallentamatta" data-back="Yhdistetään uudelleen" data-text="Lapun teksti" data-new="Polttimoita lamppuihin|Maitoa|Pahvimukeja">
-            <div class="device mine">
-              <p>Sinun näyttösi</p>
-              <p class="state" role="status">Tallennettu</p>
-              <ul><li class="straw">Kahvia, kaksi pakettia</li><li class="mint">Luumupiirakkaa, kolme pellillistä</li><li class="sky">Juotostinaa</li></ul>
-              <button type="button" class="more" hidden>Uusi lappu</button>
-            </div>
-            <div class="between">
-              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
-              <button type="button" class="cut" data-cut="Katkaise yhteys" data-join="Yhdistä uudelleen" hidden>Katkaise yhteys</button>
-            </div>
-            <div class="device theirs">
-              <p>Aylinin näyttö</p>
-              <p class="state">Tallennettu</p>
-              <ul><li class="straw">Kahvia, kaksi pakettia</li><li class="mint">Luumupiirakkaa, kolme pellillistä</li><li class="sky">Juotostinaa</li></ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="workshop" id="workshop">
-        <div class="wide">
-          <div class="lead">
-            <h2><span>Sinä ohjaat.</span> <span>Zukumi seuraa aikaa ja laskee äänet.</span></h2>
-            <div>
-              <p>Valmistele työpajan vaiheet ja käynnistä ne yksi kerrallaan: kirjoittaminen, äänestys, esittäminen. Ajastin ja tehtävänanto näkyvät kaikkien näytöillä.</p>
-              <p>Loppuun asti jokainen näkee vain omat äänensä. Zukumi ei koskaan näytä, kuka äänesti mitäkin.</p>
-            </div>
-          </div>
-          <div class="session" role="group" aria-label="Äänestys kokeiltavaksi" data-step="1" data-left="{n}/3 ääntä jäljellä" data-done="{n}/4 valmiina" data-over="Äänestys on päättynyt." data-votes="0 ääntä|1 ääni|2 ääntä|3 ääntä|4 ääntä|5 ääntä|6 ääntä|7 ääntä|8 ääntä|9 ääntä" data-given="Ääni annettu, jäljellä {n}/3." data-taken="Ääni peruttu, jäljellä {n}/3." data-none="Sinulla ei ole enää ääniä jäljellä." data-winner="Äänestys on päättynyt. Kärjessä: {text}, {votes}.">
-            <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Tehtävänanto</li><li>Äänestys</li><li>Tuloslista</li></ol>
-              <p class="question">Mitä korjaamme ensin?</p>
-              <div class="clock">
-                <p class="spoken">Aikaa jäljellä</p>
-                <p class="time">1:00</p>
-              </div>
-              <p class="clock-buttons" hidden>
-                <button type="button" class="hold" data-pause="Keskeytä" data-go="Jatka">Keskeytä</button>
-                <button type="button" class="longer">+1 minuutti</button>
-              </p>
-            </div>
-            <div class="ballot">
-              <p class="progress"><span>Jokaisella on kolme ääntä, enintään yksi lappua kohden.</span><span class="finished"></span></p>
-              <ul>
-                <li class="straw"><span>Soittorasia</span></li>
-                <li class="sky"><span>Kahvinkeitin</span></li>
-                <li class="mint"><span>Kolme polkupyörää</span></li>
-                <li class="lilac"><span>Radio vuodelta 1974</span></li>
-                <li class="salmon"><span>Farkut</span></li>
-                <li class="straw"><span>Mummin kello</span></li>
-              </ul>
-              <button type="button" class="next" data-start="Aloita äänestys" data-end="Lopeta äänestys" data-again="Aloita alusta" hidden>Aloita äänestys</button>
-            </div>
-            <p class="spoken said-vote" role="status"></p>
           </div>
         </div>
       </section>
