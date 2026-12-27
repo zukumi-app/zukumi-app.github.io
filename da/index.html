@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="da" dir="ltr" id="da" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, online-whiteboardet med åben kildekode</title>
+    <link rel="canonical" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Flere skriver på den samme tavle på samme tid. Gratis, open source og skabt med europæisk ret for øje.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, online-whiteboardet med åben kildekode">
+    <meta property="og:description" content="Flere skriver på den samme tavle på samme tid. Gratis, open source og skabt med europæisk ret for øje.">
+    <meta property="og:url" content="https://zukumi.app/da/">
+    <meta property="og:locale" content="da">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="En petroleumsfarvet tavle med klæbesedler og markørerne fra tre personer, ved siden af logoet og de engelske ord: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../da/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Kapitler</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Kapitler">
+        <ul>
+          <li><a href="#hidden">Skriv skjult</a></li>
+          <li><a href="#law">EU-ret</a></li>
+          <li><a href="#together">Sammen</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">På tavlen</a></li>
+          <li><a href="#free">Gratis</a></li>
+          <li><a href="#missing">Det, der stadig mangler</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Sprog">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Dansk</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da" aria-current="page">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">En maskine har oversat denne side, og ingen med dansk som modersmål har læst den endnu. Selve Zukumi findes indtil videre kun på engelsk og tysk. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Et online-whiteboard til teams. <span>Gratis og open source.</span> <span>Du bestemmer, hvor dine data ligger.</span></h1>
+          <p>Saml idéer, planlæg og hold workshops sammen, alle på den samme tavle på samme tid.</p>
+          <p>Vores fokus er europæisk ret, først og fremmest databeskyttelse og tilgængelighed.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Se på GitHub</a>
+            <a class="button quiet" href="#start">Sådan starter du</a>
+          </p>
+          <p class="small">Version 0.1.0 er til at prøve af. <a href="#missing">Det, der stadig mangler</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Demotavle, du kan prøve" data-text="Notens tekst" data-move="Flyt noten, også med piletasterne" data-moved="Note flyttet" data-typed="En radio fra 1974|Jeans med hul på knæet">
+          <div class="frame" aria-hidden="true"><span>Inden lørdag</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Flyt noten, også med piletasterne"></button><div class="text">Brødristere. Altid brødristere.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Flyt noten, også med piletasterne"></button><div class="text">En spilledåse, der går for langsomt</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Flyt noten, også med piletasterne"></button><div class="text">Hvem tager værktøj med?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Flyt noten, også med piletasterne"></button><div class="text">Kaffe og kage</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Flyt noten, også med piletasterne"></button><div class="text">Find en symaskine mere</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Flyt noten, også med piletasterne"></button><div class="text">En radio fra 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Ny note</button>
+          <button type="button" class="pause" data-pause="Sæt de andre på pause" data-go="Lad de andre fortsætte">Sæt de andre på pause</button>
+          <button type="button" class="depth" aria-pressed="true">3D-noter</button>
+          <p>Prøv selv: Træk i noterne, og skriv på dem. Det er en demo, intet forlader din browser.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Først skriver alle hver for sig.</span> <span>Så ser alle det hele.</span></h2>
+            <div>
+              <p>Ingen skal rette sig efter den, der skriver først eller taler højest. I en skjult runde ser de andre kun bagsiden af din note, indtil alle noter afsløres på én gang.</p>
+              <p>Du vælger, om der skal stå navne på noterne bagefter. I en anonym runde gemmer Zukumi ikke, hvem der har skrevet hvad.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Din note" data-hidden="Skjult note" data-counts="0 noter|1 note|2 noter|3 noter|4 noter|5 noter|6 noter|7 noter|8 noter|9 noter" data-shown="Alle 8 afsløret">
+            <div class="strip">
+              <p class="task">Hvad skal vi gøre anderledes næste gang?</p>
+              <p class="count">Alle 8 afsløret</p>
+              <button type="button" class="reveal" data-reveal="Afslør alle" data-again="Skjul igen" hidden>Afslør alle</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Start med kaffen, ikke med skruerne</div><p>Dig</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">To personer ved sybordet</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Mere lys nede bagved</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Et stille hjørne</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Tag dit eget krus med</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Flere krus til kaffen</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Et større skilt til numrene</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Start en time senere</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Ingen kan se, hvem der skriver hvor</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Hvem kigger?</legend>
+                <label><input type="radio" name="view" value="own" checked>Dig</label>
+                <label><input type="radio" name="view" value="others">De andre</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Sæt de andre på pause" data-go="Lad de andre fortsætte" hidden>Sæt de andre på pause</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Serveren sender ikke skjulte tekster til andre før afsløringen. Den, der driver serveren, kan læse dem.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Med europæisk ret for øje.</span> <span>Dine data bliver hos dig.</span> <span>Ingen behøver en mus.</span></h2>
+            <div>
+              <p>EU’s krav til databeskyttelse og tilgængelighed er med til at afgøre, hvad vi bygger, og i hvilken rækkefølge.</p>
+              <p>Prøv det her: først tavlen uden mus, derefter rettighederne til en tavle.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Læg musen væk</h3>
+            <p>Zukumi viser den samme tavle på to måder: som en flade med noter og som en liste. En ændring det ene sted slår straks igennem det andet sted. Begge steder kan du skrive, flytte og stemme med tastaturet.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Tavle og liste, du kan prøve med tastaturet" data-solved="”Hent nøglen” står nu under ”Færdig”, både på tavlen og på listen." data-note="Note, {color}: {text}. I ”{frame}”, {n} af {count}." data-outside="Note, {color}: {text}. Uden for rammerne." data-selected="{note} Valgt, piletasterne flytter den." data-released="{note} Ikke længere valgt." data-first="Intet er valgt. Mellemrumstasten vælger noten." data-moved="”{text}” er nu i ”{frame}”." data-writing="Du skriver i noten. Escape afslutter." data-added="Note tilføjet ved siden af ”{text}”." data-empty="Tom note" data-move="Flyt til ”{frame}”" data-straw="gul" data-sky="blå" data-mint="grøn" data-lilac="lilla">
+            <div class="goal">
+              <p data-task="Få ”Hent nøglen” over i ”Færdig” uden mus.">Få ”Hent nøglen” over i ”Færdig” uden mus.</p>
+              <button type="button" class="begin" data-start="Start" data-again="En gang til" hidden>Start</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Skal gøres</span></div>
+                <div class="lane done" data-frame="done"><span>Færdig</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Lån 40 stole</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Hent nøglen</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Print numrene</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Reservér depotet</span></div>
+              </div>
+              <div class="outline">
+                <h4>Liste</h4>
+                <p id="list-open">Skal gøres</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Lån 40 stole</li><li>Hent nøglen</li><li>Print numrene</li></ul>
+                <p id="list-done">Færdig</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Reservér depotet</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Tekst til skærmlæsere</b><p>Tryk på ”Start”, eller tryk på tasterne herunder.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>næste</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Mellemrum</button><span>vælg</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>flyt</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>skriv</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>ny note</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Du bestemmer, hvem der ser hvad</h2>
+              <div>
+                <p>Hver tavle har sine egne rettigheder. Vælg, hvad Jonas må, og se, hvad der sker på hans skærm.</p>
+                <p>Tavlens historik registrerer hver ændring af adgangen. Den registrerer ikke, hvor meget den enkelte har arbejdet.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Adgang for Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich har ingen adgang">Ingen adgang</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich kan se tavlen">Kan se</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich kan kommentere" checked>Kan kommentere</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich kan redigere tavlen">Kan redigere</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Det ser Jonas</p>
+                <div class="window">
+                  <p class="shut">Du har ikke længere adgang til denne tavle.</p>
+                  <div class="open-board">
+                    <p class="title">Reparationsdag</p>
+                    <div class="slip straw">Brødristere. Altid brødristere.</div>
+                    <div class="slip sky">Hvem tager værktøj med?</div>
+                    <div class="slip mint">Kaffe og kage</div>
+                    <div class="slip white own">En radio fra 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Jeg har en værktøjskasse mere.</p>
+                    <p class="only">Du har kun læseadgang til denne tavle.</p>
+                    <p class="write">Skriv en kommentar</p>
+                    <ul class="toolbar"><li>Note</li><li>Tekst</li><li>Figur</li><li>Pen</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Tavlens historik</p>
+                <ol data-by="Dig, {time}"><li>Jonas Perlich kan kommentere<span>Dig</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Det, du sletter, bliver ikke liggende for evigt</h3>
+              <p>Træk i dagene, og se, hvad der er væk for altid. Administratorer kan forkorte nogle af disse frister.</p>
+            </div>
+            <div class="keep" data-day="Dag {n}" data-gone="slettet">
+              <div class="days" hidden>
+                <label for="days">Dage</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Log over ændringerne</span><i aria-hidden="true"></i><b>7 dage</b></li>
+                <li class="d30" data-days="30"><span>Tavler i papirkurven</span><i aria-hidden="true"></i><b>30 dage</b></li>
+                <li class="d30" data-days="30"><span>Slettede noter og kommentarer</span><i aria-hidden="true"></i><b>30 dage</b></li>
+                <li class="d30" data-days="30"><span>Versioner uden navn</span><i aria-hidden="true"></i><b>30 dage</b></li>
+                <li class="d30" data-days="30"><span>Udløbne links og deres gæster</span><i aria-hidden="true"></i><b>30 dage</b></li>
+                <li class="d90" data-days="90"><span>Notifikationer</span><i aria-hidden="true"></i><b>90 dage</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Det gør Zukumi for det</h3>
+              <ul><li>Zukumi henter intet fra andre firmaer og har ingen trackere.</li><li>Markører og tilstedeværelse gemmes aldrig. Ingen kan få enkeltpersoner evalueret, heller ikke administratorer.</li><li>Administratorer skal angive en grund, før de åbner en tavle, der tilhører et team, de ikke er med i. Adgangen varer 60 minutter og står i revisionsloggen.</li><li>Tekst har en kontrast på mindst 4,5:1. En test tjekker alle farvepar.</li></ul>
+              <p><strong>Europæisk ret er vores mål. Ingen har certificeret Zukumi.</strong> <a href="#missing">Det, der stadig mangler</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Alle skriver på samme tid, selv i den samme sætning.</h2>
+            <div>
+              <p>Tre personer arbejder på denne note lige nu. Klik i teksten, og skriv med. Ingen skal vente, og ikke et bogstav går tabt.</p>
+              <p>På tavlen ser du alles markører med navn. Du kan følge en person, kommentere og reagere.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="En note til alle">
+            <div class="same" data-label="Notens tekst, andre skriver også i den" data-start="På lørdag| reparerer vi det, du tager med|." data-parts=" fra kl. 10 til 16| til det gamle sporvognsdepot| Brødristere, lamper, endda spilledåser.">På lørdag fra kl. 10 til 16 reparerer vi det, du tager med til det gamle sporvognsdepot. Brødristere, lamper, endda spilledåser.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reagér på noten" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tommel op</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjerte</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Fejr</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Sæt de andre på pause" data-go="Lad de andre fortsætte">Sæt de andre på pause</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Forbindelsen ryger.</span> <span>Du skriver videre.</span></h2>
+            <div>
+              <p>En åben tavle virker også uden forbindelse. Dine ændringer venter i browseren og sendes, så snart forbindelsen er tilbage.</p>
+              <p>Afbryd forbindelsen, ret noget på din skærm, og opret forbindelse igen.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="To skærme med de samme noter" data-saved="Gemt" data-off="Offline" data-counts="Offline, 0 objekter er ikke gemt endnu|Offline, 1 objekt er ikke gemt endnu|Offline, 2 objekter er ikke gemt endnu|Offline, 3 objekter er ikke gemt endnu|Offline, 4 objekter er ikke gemt endnu|Offline, 5 objekter er ikke gemt endnu|Offline, 6 objekter er ikke gemt endnu|Offline, 7 objekter er ikke gemt endnu|Offline, 8 objekter er ikke gemt endnu|Offline, 9 objekter er ikke gemt endnu" data-back="Opretter forbindelse igen" data-text="Notens tekst" data-new="Pærer til lamperne|Mælk|Papkrus">
+            <div class="device mine">
+              <p>Din skærm</p>
+              <p class="state" role="status">Gemt</p>
+              <ul><li class="straw">Kaffe, to pakker</li><li class="mint">Blommekage, tre plader</li><li class="sky">Loddetin</li></ul>
+              <button type="button" class="more" hidden>Ny note</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Afbryd forbindelsen" data-join="Opret forbindelse igen" hidden>Afbryd forbindelsen</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylins skærm</p>
+              <p class="state">Gemt</p>
+              <ul><li class="straw">Kaffe, to pakker</li><li class="mint">Blommekage, tre plader</li><li class="sky">Loddetin</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Du leder workshoppen.</span> <span>Zukumi holder øje med tiden og tæller stemmerne.</span></h2>
+            <div>
+              <p>Forbered trinene i en workshop, og start dem så et ad gangen: skriv, stem, præsentér. Timeren og oplægget vises på alles skærme.</p>
+              <p>Indtil afstemningen slutter, ser alle kun deres egne stemmer. Zukumi viser aldrig, hvem der har stemt på hvad.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="En afstemning, du kan prøve" data-step="1" data-left="{n} af 3 stemmer tilbage" data-done="Færdige: {n} af 4" data-over="Afstemningen er slut." data-votes="0 stemmer|1 stemme|2 stemmer|3 stemmer|4 stemmer|5 stemmer|6 stemmer|7 stemmer|8 stemmer|9 stemmer" data-given="Stemme afgivet, {n} af 3 tilbage." data-taken="Stemme trukket tilbage, {n} af 3 tilbage." data-none="Du har ikke flere stemmer." data-winner="Afstemningen er slut. I spidsen: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Oplæg</li><li>Afstemning</li><li>Rangliste</li></ol>
+              <p class="question">Hvad reparerer vi først?</p>
+              <div class="clock">
+                <p class="spoken">Tid tilbage</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pause" data-go="Fortsæt">Pause</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Alle har tre stemmer, højst én pr. note.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Spilledåsen</span></li>
+                <li class="sky"><span>Kaffemaskinen</span></li>
+                <li class="mint"><span>Tre cykler</span></li>
+                <li class="lilac"><span>Radioen fra 1974</span></li>
+                <li class="salmon"><span>Et par jeans</span></li>
+                <li class="straw"><span>Bedstemors ur</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Start afstemning" data-end="Afslut afstemning" data-again="Start forfra" hidden>Start afstemning</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Der er plads til et helt projekt på én tavle</h2>
+            <div>
+              <p>Saml, sortér, beslut og fordel opgaverne uden at skifte værktøj. En tavle har plads til 20.000 objekter.</p>
+              <p>Det her er en rigtig tavle. Vælg, hvad du vil se på.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Der er plads til et helt projekt på én tavle" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Noter, et rutediagram, opgaver, en tabel og et mindmap til én reparationsdag, side om side.">Hele tavlen</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Skriv, kommentér, og brug pennen til at ringe det ind, der hører sammen.">Noter</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Forbindelseslinjer bliver siddende, når du flytter en figur.">Rutediagram</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Kortene har en forfaldsdato og en ansvarlig. Jonas har lige valgt et.">Kanban-tavle</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Figurer i en ramme bliver til en plan over depotet. Lotte peger på den ledige plads.">Lokaleplan</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Rækker og kolonner kan flyttes, og flere skriver i cellerne.">Tabel</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tab tilføjer et underemne, Enter tilføjer et emne ved siden af.">Mindmap</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="En tavle i Zukumi med navnet Reparationsdag: klæbesedler med ting, der skal repareres, et rutediagram, en Kanban-tavle, en lokaleplan, en tabel og et mindmap. Tre andre personer har deres markører på den.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Reparationsdag</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Lørdag 16. januar kl. 10–16 i det gamle sporvognsdepot</span></div>
+                <div class="part at-2 heading"><span class="f-18">Det tager folk med</span></div>
+                <div class="part at-3 paper straw"><span class="f-20">Brødristere. Altid brødristere.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-20">Lampen med løs forbindelse</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-18">En spilledåse, der går for langsomt</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-24">Jeans med hul på knæet</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-26">En radio fra 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-24">Cykler, men kun flade dæk</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Bedstemors ur. Det er højere end mig</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Hvem kan ordne sådan nogle?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Sådan foregår det</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Træk et nummer</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Sig, hvad der er i stykker</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Kan den reddes?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Reparér den sammen</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Prøv den</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Kasse med reservedele</span></div>
+                <div class="part at-20 caption"><span class="f-11">ja</span></div>
+                <div class="part at-21 caption"><span class="f-11">nej</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Inden lørdag</span></div>
+                <div class="part at-23 column"><span class="f-11">Skal gøres</span></div>
+                <div class="part at-24 column"><span class="f-11">I gang</span></div>
+                <div class="part at-25 column"><span class="f-11">Færdig</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Lån 40 stole af skolen</span><small>8. jan. 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Print numrene</span><small>14. jan. 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Sortér skruekassen</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Find en symaskine mere</span><small>12. jan. 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Hent nøglen til depotet</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Depotet, stueetagen</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">El</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Træ</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Syning</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Cykler</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Kaffe og kage</span></div>
+                <div class="part at-39 box white"><span class="f-13">Dør</span></div>
+                <div class="part at-40 heading"><span class="f-18">Ved disken</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Hvad</span><span class="f-11">Hvor meget</span><span class="f-11">Hvem</span><span class="f-11">Suppe</span><span class="f-11">2 gryder</span><span class="f-11">Lotte</span><span class="f-11">Blommekage</span><span class="f-11">3 plader</span><span class="f-11">Jonas</span><span class="f-11">Kaffe</span><span class="f-11">så længe den rækker</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Kolonihaver</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Fra mund til mund</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Sig det videre</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Plakater</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Lokalavisen</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Opgange</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Bagerens rude</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Reparationsdag</b><small>Personlig</small></span><small>Gemt</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Dig</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Del</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Vælg</span></span><span class="tool"><i></i><span class="f-12">Note</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Tekst</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Figur</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-8">Forbindelseslinje</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Pen</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Kommentar</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Mere</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66 %</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Noter, et rutediagram, opgaver, en tabel og et mindmap til én reparationsdag, side om side.</p><p class="small">Eksempeltavlen ”Reparationsdag”</p></figcaption>
+          </figure>
+          <h3 class="more-title">Det får du også</h3>
+          <dl class="also">
+            <div><dt>Versioner</dt><dd>Gå tilbage til en tidligere version af tavlen.</dd></div>
+            <div><dt>Søgning</dt><dd>Find en tekst på tavlen eller på alle dine tavler.</dd></div>
+            <div><dt>Eksport</dt><dd>Tag dit arbejde med dig som PDF, PNG, SVG, CSV eller en tavlefil.</dd></div>
+            <div><dt>Skabeloner</dt><dd>Start med en færdig tavle, eller gem din egen som skabelon.</dd></div>
+            <div><dt>Præsentation</dt><dd>Hver ramme bliver til et dias, og de andre følger med.</dd></div>
+            <div><dt>Gæster</dt><dd>Invitér folk med et link, som du kan tilbagekalde.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Det koster ikke noget.</span> <span>Du forbliver uafhængig.</span></h2>
+          <div>
+            <p>Zukumi er open source under licensen Apache-2.0. Du må bruge det, ændre det og give det videre, også til kommercielle formål.</p>
+            <p>Du driver selv Zukumi. Ingen udbyder kan lukke det, sætte prisen op eller kigge i dine tavler.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Det, der stadig mangler</h2>
+            <div>
+              <p><strong>Brug ikke Zukumi på et netværk eller med rigtige data endnu.</strong></p>
+              <ul>
+                <li>Zukumi kører indtil videre kun på din egen computer, ikke på en server til andre.</li>
+                <li>Der er ikke noget rigtigt login, du vælger en opdigtet person.</li>
+                <li>Konti kan låses, men ikke slettes.</li>
+                <li>AI-agenter har tjekket sikkerheden, men det har ingen menneskelig ekspert gjort endnu.</li>
+                <li>Ingen har afprøvet det manuelt i Safari, med en rigtig skærmlæser eller på en tablet.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Alle kendte fejl (engelsk)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Kom i gang, og vær med</h2>
+          <div>
+            <p>Du skal bruge Git og Docker med Docker Compose. Så er tre kommandoer nok.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">De tre kommandoer på GitHub (engelsk)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Meld en fejl, eller foreslå noget</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Sæt projektet op, og ret i koden</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Indberet en sårbarhed fortroligt</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi er udgivet under licensen <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Skrifttypen er Figtree, under <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Zu er japansk for tegning, kumi for gruppe. Vi har sat Zukumi sammen af de to.</p>
+          <p>Teksterne og billederne på dette website er lavet med AI, og det er oversættelsen også.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Juridiske oplysninger (engelsk)</a></li>
+          <li><a href="../privacy/" hreflang="en">Privatlivspolitik (engelsk)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pl" dir="ltr" id="pl" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, tablica online open source</title>
+    <link rel="canonical" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Kilka osób pisze jednocześnie na tej samej tablicy. Za darmo, open source i z myślą o europejskim prawie.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, tablica online open source">
+    <meta property="og:description" content="Kilka osób pisze jednocześnie na tej samej tablicy. Za darmo, open source i z myślą o europejskim prawie.">
+    <meta property="og:url" content="https://zukumi.app/pl/">
+    <meta property="og:locale" content="pl">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Tablica w kolorze morskim z karteczkami i kursorami trzech osób, obok logo i angielskie słowa: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../pl/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Rozdziały</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Rozdziały">
+        <ul>
+          <li><a href="#hidden">Ukryta runda</a></li>
+          <li><a href="#law">Prawo UE</a></li>
+          <li><a href="#together">Razem</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Warsztaty</a></li>
+          <li><a href="#everything">Na tablicy</a></li>
+          <li><a href="#free">Za darmo</a></li>
+          <li><a href="#missing">Czego brakuje</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Język">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Polski</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl" aria-current="page">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Tę stronę przetłumaczyła maszyna i nie przeczytał jej jeszcze nikt, dla kogo polski jest językiem ojczystym. Samo Zukumi jest na razie dostępne tylko po angielsku i niemiecku. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Tablica online dla zespołów. <span>Za darmo i open source.</span> <span>Ty decydujesz, gdzie leżą Twoje dane.</span></h1>
+          <p>Zbieraj pomysły, planuj i prowadź warsztaty razem z innymi, wszyscy naraz na tej samej tablicy.</p>
+          <p>Stawiamy na europejskie prawo, przede wszystkim na ochronę danych i dostępność.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Zobacz w serwisie GitHub</a>
+            <a class="button quiet" href="#start">Jak zacząć</a>
+          </p>
+          <p class="small">Wersja 0.1.0 jest do wypróbowania. <a href="#missing">Czego brakuje</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Tablica demo do wypróbowania" data-text="Tekst notatki" data-move="Przesuń notatkę, także klawiszami strzałek" data-moved="Przesunięto notatkę" data-typed="Radio z 1974 roku|Dżinsy z dziurą na kolanie">
+          <div class="frame" aria-hidden="true"><span>Przed sobotą</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Przesuń notatkę, także klawiszami strzałek"></button><div class="text">Tostery. Zawsze tostery.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Przesuń notatkę, także klawiszami strzałek"></button><div class="text">Pozytywka, która gra za wolno</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Przesuń notatkę, także klawiszami strzałek"></button><div class="text">Kto przynosi narzędzia?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Przesuń notatkę, także klawiszami strzałek"></button><div class="text">Kawa i ciasto</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Przesuń notatkę, także klawiszami strzałek"></button><div class="text">Znaleźć drugą maszynę do szycia</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Przesuń notatkę, także klawiszami strzałek"></button><div class="text">Radio z 1974 roku</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Nowa notatka</button>
+          <button type="button" class="pause" data-pause="Zatrzymaj pozostałych" data-go="Pozwól pozostałym działać dalej">Zatrzymaj pozostałych</button>
+          <button type="button" class="depth" aria-pressed="true">Notatki 3D</button>
+          <p>Wypróbuj: przeciągaj notatki i pisz na nich. To demo, nic nie opuszcza Twojej przeglądarki.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Najpierw każdy pisze sam.</span> <span>Potem wszyscy widzą wszystko.</span></h2>
+            <div>
+              <p>Pomysły nie zależą od tego, kto pisze pierwszy albo mówi najgłośniej. W ukrytej rundzie inni widzą tylko tył Twojej notatki, dopóki wszystkie notatki nie zostaną razem odkryte.</p>
+              <p>Ty decydujesz, czy potem na notatkach widać imiona. W rundzie anonimowej Zukumi nie zapisuje, kto co napisał.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Twoja notatka" data-hidden="Ukryta notatka" data-counts="0 notatek|1 notatka|2 notatki|3 notatki|4 notatki|5 notatek|6 notatek|7 notatek|8 notatek|9 notatek" data-shown="Odkryto wszystkie 8">
+            <div class="strip">
+              <p class="task">Co następnym razem zrobimy inaczej?</p>
+              <p class="count">Odkryto wszystkie 8</p>
+              <button type="button" class="reveal" data-reveal="Odkryj wszystkie" data-again="Ukryj ponownie" hidden>Odkryj wszystkie</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Zacząć od kawy, nie od śrubek</div><p>Ty</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Dwie osoby przy stole do szycia</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Więcej światła z tyłu</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Spokojny kącik</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Przynieść własny kubek</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Więcej kubków na kawę</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Większa tablica z numerkami</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Zacząć godzinę później</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Nikt nie widzi, kto gdzie pisze</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Kto patrzy?</legend>
+                <label><input type="radio" name="view" value="own" checked>Ty</label>
+                <label><input type="radio" name="view" value="others">Pozostali</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Zatrzymaj pozostałych" data-go="Pozwól pozostałym działać dalej" hidden>Zatrzymaj pozostałych</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Przed odkryciem serwer nie wysyła ukrytych tekstów nikomu innemu. Osoba zarządzająca serwerem może je przeczytać.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Z myślą o europejskim prawie.</span> <span>Twoje dane zostają u Ciebie.</span> <span>Mysz nie jest nikomu potrzebna.</span></h2>
+            <div>
+              <p>To, czego UE wymaga w zakresie ochrony danych i dostępności, wpływa na to, co budujemy i w jakiej kolejności.</p>
+              <p>Wypróbuj od razu: najpierw tablica bez myszy, potem uprawnienia do tablicy.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Odłóż mysz</h3>
+            <p>Zukumi pokazuje tę samą tablicę na dwa sposoby: jako powierzchnię z notatkami i jako listę. Zmiana w jednym widoku od razu pojawia się w drugim. W obu możesz pisać, przesuwać i głosować za pomocą klawiatury.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Tablica i lista do wypróbowania za pomocą klawiatury" data-solved="Zadanie „Odebrać klucz” jest gotowe, na tablicy i na liście." data-note="Notatka, {color}: {text}. W ramce „{frame}”, {n} z {count}." data-outside="Notatka, {color}: {text}. Poza ramkami." data-selected="{note} Zaznaczona, klawisze strzałek ją przesuwają." data-released="{note} Już niezaznaczona." data-first="Nic nie jest zaznaczone. Spacja zaznacza notatkę." data-moved="„{text}” jest teraz w ramce „{frame}”." data-writing="Piszesz w notatce. Escape kończy pisanie." data-added="Dodano notatkę obok „{text}”." data-empty="Pusta notatka" data-move="Przenieś do ramki „{frame}”" data-straw="żółta" data-sky="niebieska" data-mint="zielona" data-lilac="fioletowa">
+            <div class="goal">
+              <p data-task="Przenieś „Odebrać klucz” do „Gotowe”, bez myszy.">Przenieś „Odebrać klucz” do „Gotowe”, bez myszy.</p>
+              <button type="button" class="begin" data-start="Start" data-again="Jeszcze raz" hidden>Start</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Do zrobienia</span></div>
+                <div class="lane done" data-frame="done"><span>Gotowe</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Pożyczyć 40 krzeseł</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Odebrać klucz</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Wydrukować numerki</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Zarezerwować zajezdnię</span></div>
+              </div>
+              <div class="outline">
+                <h4>Lista</h4>
+                <p id="list-open">Do zrobienia</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Pożyczyć 40 krzeseł</li><li>Odebrać klucz</li><li>Wydrukować numerki</li></ul>
+                <p id="list-done">Gotowe</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Zarezerwować zajezdnię</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Tekst dla czytników ekranu</b><p>Naciśnij „Start” albo klawisze poniżej.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>dalej</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Spacja</button><span>zaznacz</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>przesuń</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>pisz</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>nowa notatka</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Ty decydujesz, kto co widzi</h2>
+              <div>
+                <p>Każda tablica ma własne uprawnienia. Wybierz, co może Jonas, i zajrzyj na jego ekran.</p>
+                <p>Historia tablicy odnotowuje każdą zmianę dostępu. Nie odnotowuje, kto ile pracował.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Dostęp dla: Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich nie ma dostępu">Brak dostępu</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich może wyświetlać tablicę">Może wyświetlać</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich może komentować" checked>Może komentować</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich może edytować tablicę">Może edytować</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Co widzi Jonas</p>
+                <div class="window">
+                  <p class="shut">Nie masz już dostępu do tej tablicy.</p>
+                  <div class="open-board">
+                    <p class="title">Dzień napraw</p>
+                    <div class="slip straw">Tostery. Zawsze tostery.</div>
+                    <div class="slip sky">Kto przynosi narzędzia?</div>
+                    <div class="slip mint">Kawa i ciasto</div>
+                    <div class="slip white own">Radio z 1974 roku</div>
+                    <p class="remark"><b>Jonas Perlich</b> Mam jeszcze drugą skrzynkę z narzędziami.</p>
+                    <p class="only">Możesz tylko wyświetlać tę tablicę.</p>
+                    <p class="write">Napisz komentarz</p>
+                    <ul class="toolbar"><li>Notatka</li><li>Tekst</li><li>Kształt</li><li>Pióro</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Historia tablicy</p>
+                <ol data-by="Ty, {time}"><li>Jonas Perlich może komentować<span>Ty</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>To, co usuniesz, nie zostaje na zawsze</h3>
+              <p>Przesuwaj suwak „Dni” i zobacz, co znika na dobre. Niektóre z tych okresów administratorzy mogą skrócić.</p>
+            </div>
+            <div class="keep" data-day="Dzień {n}" data-gone="usunięte">
+              <div class="days" hidden>
+                <label for="days">Dni</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Dziennik zmian</span><i aria-hidden="true"></i><b>7 dni</b></li>
+                <li class="d30" data-days="30"><span>Tablice w koszu</span><i aria-hidden="true"></i><b>30 dni</b></li>
+                <li class="d30" data-days="30"><span>Usunięte notatki i komentarze</span><i aria-hidden="true"></i><b>30 dni</b></li>
+                <li class="d30" data-days="30"><span>Wersje bez nazwy</span><i aria-hidden="true"></i><b>30 dni</b></li>
+                <li class="d30" data-days="30"><span>Wygasłe linki i ich goście</span><i aria-hidden="true"></i><b>30 dni</b></li>
+                <li class="d90" data-days="90"><span>Powiadomienia</span><i aria-hidden="true"></i><b>90 dni</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Co Zukumi robi w tym celu</h3>
+              <ul><li>Zukumi nie wczytuje niczego od innych firm i nie zawiera elementów śledzących.</li><li>Kursory i obecność nigdy nie są zapisywane. Nikt nie może analizować aktywności pojedynczych osób, nawet administratorzy.</li><li>Administratorzy muszą podać powód, zanim otworzą tablicę zespołu, do którego nie należą. Dostęp trwa 60 minut i trafia do dziennika audytu.</li><li>Tekst ma kontrast co najmniej 4,5:1. Test sprawdza każdą parę kolorów.</li></ul>
+              <p><strong>Zgodność z europejskim prawem to nasz cel. Zukumi nie ma żadnego certyfikatu.</strong> <a href="#missing">Czego brakuje</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Wszyscy piszą jednocześnie, nawet w tym samym zdaniu.</h2>
+            <div>
+              <p>Nad tą notatką pracują właśnie trzy osoby. Kliknij w tekst i pisz razem z nimi: nikt nie musi czekać i żadna litera nie ginie.</p>
+              <p>Na tablicy widzisz kursor każdej osoby z imieniem. Możesz za kimś podążać, komentować i reagować.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Notatka dla wszystkich">
+            <div class="same" data-label="Tekst notatki, inni też w niej piszą" data-start="W sobotę| naprawiamy to, co przyniesiesz|." data-parts=" od 10 do 16| do starej zajezdni tramwajowej| Tostery, lampy, a nawet pozytywki.">W sobotę od 10 do 16 naprawiamy to, co przyniesiesz do starej zajezdni tramwajowej. Tostery, lampy, a nawet pozytywki.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Zareaguj na notatkę" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Kciuk w górę</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Serce</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Świętowanie</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Pomysł</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Zatrzymaj pozostałych" data-go="Pozwól pozostałym działać dalej">Zatrzymaj pozostałych</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Połączenie się zrywa.</span> <span>Ty piszesz dalej.</span></h2>
+            <div>
+              <p>Otwarta tablica działa dalej bez połączenia. Twoje zmiany czekają w przeglądarce i są wysyłane, gdy tylko wróci łączność.</p>
+              <p>Przerwij połączenie, zmień coś po swojej stronie i połącz się ponownie.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Dwa ekrany z tymi samymi notatkami" data-saved="Zapisano" data-off="Offline" data-counts="Offline, 0 obiektów jeszcze niezapisanych|Offline, 1 obiekt jeszcze niezapisany|Offline, 2 obiekty jeszcze niezapisane|Offline, 3 obiekty jeszcze niezapisane|Offline, 4 obiekty jeszcze niezapisane|Offline, 5 obiektów jeszcze niezapisanych|Offline, 6 obiektów jeszcze niezapisanych|Offline, 7 obiektów jeszcze niezapisanych|Offline, 8 obiektów jeszcze niezapisanych|Offline, 9 obiektów jeszcze niezapisanych" data-back="Ponowne łączenie" data-text="Tekst notatki" data-new="Żarówki do lamp|Mleko|Papierowe kubki">
+            <div class="device mine">
+              <p>Twój ekran</p>
+              <p class="state" role="status">Zapisano</p>
+              <ul><li class="straw">Kawa, dwie paczki</li><li class="mint">Placek ze śliwkami, trzy blachy</li><li class="sky">Cyna</li></ul>
+              <button type="button" class="more" hidden>Nowa notatka</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Przerwij połączenie" data-join="Połącz ponownie" hidden>Przerwij połączenie</button>
+            </div>
+            <div class="device theirs">
+              <p>Ekran: Aylin</p>
+              <p class="state">Zapisano</p>
+              <ul><li class="straw">Kawa, dwie paczki</li><li class="mint">Placek ze śliwkami, trzy blachy</li><li class="sky">Cyna</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Ty prowadzisz.</span> <span>Zukumi pilnuje czasu i liczy głosy.</span></h2>
+            <div>
+              <p>Przygotuj etapy warsztatów i uruchamiaj jeden po drugim: pisanie, głosowanie, prezentację. Minutnik i polecenie są na ekranie u wszystkich.</p>
+              <p>Do końca głosowania każdy widzi tylko własne głosy. Zukumi nigdy nie pokazuje, kto na co głosował.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Głosowanie do wypróbowania" data-step="1" data-left="Zostało głosów: {n} z 3" data-done="Skończyło: {n} z 4 osób" data-over="Głosowanie zakończone." data-votes="0 głosów|1 głos|2 głosy|3 głosy|4 głosy|5 głosów|6 głosów|7 głosów|8 głosów|9 głosów" data-given="Głos oddany, zostało: {n} z 3." data-taken="Głos cofnięty, zostało: {n} z 3." data-none="Nie masz już głosów." data-winner="Głosowanie zakończone. Na czele: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Polecenie</li><li>Głosowanie</li><li>Ranking</li></ol>
+              <p class="question">Co naprawimy najpierw?</p>
+              <div class="clock">
+                <p class="spoken">Pozostały czas</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Wstrzymaj" data-go="Wznów">Wstrzymaj</button>
+                <button type="button" class="longer">+1 minuta</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Każdy ma trzy głosy, najwyżej jeden na notatkę.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Pozytywka</span></li>
+                <li class="sky"><span>Ekspres do kawy</span></li>
+                <li class="mint"><span>Trzy rowery</span></li>
+                <li class="lilac"><span>Radio z 1974 roku</span></li>
+                <li class="salmon"><span>Para dżinsów</span></li>
+                <li class="straw"><span>Zegar babci</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Rozpocznij głosowanie" data-end="Zakończ głosowanie" data-again="Od nowa" hidden>Rozpocznij głosowanie</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Cały projekt mieści się na jednej tablicy</h2>
+            <div>
+              <p>Zbieraj, porządkuj, decyduj i rozdzielaj zadania bez zmiany narzędzia. Na tablicy mieści się 20 000 obiektów.</p>
+              <p>To prawdziwa tablica. Wybierz, co chcesz obejrzeć.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Cały projekt mieści się na jednej tablicy" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Notatki, schemat blokowy, zadania, tabela i mapa myśli na jeden dzień napraw, obok siebie.">Cała tablica</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Pisz, komentuj i zakreślaj piórem to, co do siebie pasuje.">Notatki</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Łączniki pozostają przypięte, gdy przesuwasz kształt.">Schemat blokowy</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Karty mają termin i osobę, która się nimi zajmuje. Jonas właśnie wybrał jedną z kart.">Tablica Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Kształty w ramce stają się planem zajezdni. Lotte wskazuje wolne miejsce.">Plan sali</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Wiersze i kolumny można przesuwać, a w komórkach pisze kilka osób.">Tabela</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tab dodaje podtemat, Enter dodaje temat obok.">Mapa myśli</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Tablica w Zukumi o nazwie „Dzień napraw”: karteczki z rzeczami do naprawy, schemat blokowy, tablica Kanban, plan sali, tabela i mapa myśli. Są na niej kursory trzech innych osób.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Dzień napraw</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Sobota, 16 stycznia, 10–16, w starej zajezdni tramwajowej</span></div>
+                <div class="part at-2 heading"><span class="f-18">Co ludzie przyniosą</span></div>
+                <div class="part at-3 paper straw"><span class="f-24">Tostery. Zawsze tostery.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-24">Lampa z luźnym stykiem</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-18">Pozytywka, która gra za wolno</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-24">Dżinsy z dziurą na kolanie</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">Radio z 1974 roku</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-24">Rowery, ale same kapcie</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Zegar babci. Jest wyższy ode mnie</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Kto umie to naprawić?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Jak to przebiega</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Weź numerek</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Powiedz, co nie działa</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Da się uratować?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Naprawiamy razem</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Sprawdź</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Pudło z częściami</span></div>
+                <div class="part at-20 caption"><span class="f-11">tak</span></div>
+                <div class="part at-21 caption"><span class="f-11">nie</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Przed sobotą</span></div>
+                <div class="part at-23 column"><span class="f-11">Do zrobienia</span></div>
+                <div class="part at-24 column"><span class="f-11">W toku</span></div>
+                <div class="part at-25 column"><span class="f-11">Gotowe</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Pożyczyć 40 krzeseł ze szkoły</span><small>8 sty 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Wydrukować numerki</span><small>14 sty 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Posortować pudło śrubek</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Znaleźć drugą maszynę do szycia</span><small>12 sty 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Odebrać klucz do zajezdni</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Zajezdnia, parter</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Elektryka</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Drewno</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Szycie</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Rowery</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Kawa i ciasto</span></div>
+                <div class="part at-39 box white"><span class="f-13">Drzwi</span></div>
+                <div class="part at-40 heading"><span class="f-18">Przy ladzie</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Co</span><span class="f-11">Ile</span><span class="f-11">Kto</span><span class="f-11">Zupa</span><span class="f-11">2 garnki</span><span class="f-11">Lotte</span><span class="f-11">Placek ze śliwkami</span><span class="f-11">3 blachy</span><span class="f-11">Jonas</span><span class="f-11">Kawa</span><span class="f-11">aż się skończy</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Działki</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Poczta pantoflowa</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Dać znać</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Plakaty</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Lokalna gazeta</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Klatki schodowe</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Piekarnia</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Dzień napraw</b><small>Osobiste</small></span><small>Zapisano</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Ty</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Warsztaty</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Udostępnij</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Zaznacz</span></span><span class="tool"><i></i><span class="f-12">Notatka</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Tekst</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Kształt</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Łącznik</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Pióro</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Komentarz</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Więcej</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Notatki, schemat blokowy, zadania, tabela i mapa myśli na jeden dzień napraw, obok siebie.</p><p class="small">Przykładowa tablica „Dzień napraw”</p></figcaption>
+          </figure>
+          <h3 class="more-title">Co jeszcze jest w środku</h3>
+          <dl class="also">
+            <div><dt>Wersje</dt><dd>Wróć do wcześniejszego stanu tablicy.</dd></div>
+            <div><dt>Wyszukiwanie</dt><dd>Znajdź tekst na tablicy albo na wszystkich swoich tablicach.</dd></div>
+            <div><dt>Eksport</dt><dd>Zabierz swoją pracę jako PDF, PNG, SVG, CSV lub plik tablicy.</dd></div>
+            <div><dt>Szablony</dt><dd>Zacznij od gotowej tablicy albo zapisz własną jako szablon.</dd></div>
+            <div><dt>Prezentacja</dt><dd>Każda ramka staje się slajdem, a pozostali podążają za Tobą.</dd></div>
+            <div><dt>Goście</dt><dd>Zapraszaj ludzi linkiem, który możesz unieważnić.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Nic nie kosztuje.</span> <span>Zachowujesz niezależność.</span></h2>
+          <div>
+            <p>Zukumi to oprogramowanie open source na licencji Apache-2.0. Możesz go używać, zmieniać je i przekazywać dalej, także w celach komercyjnych.</p>
+            <p>Zukumi uruchamiasz i utrzymujesz samodzielnie. Żaden dostawca nie może go wyłączyć, podnieść ceny ani zaglądać do Twoich tablic.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Czego brakuje</h2>
+            <div>
+              <p><strong>Nie uruchamiaj jeszcze Zukumi w żadnej sieci ani z prawdziwymi danymi.</strong></p>
+              <ul>
+                <li>Zukumi działa na razie tylko na Twoim komputerze, jeszcze nie na serwerze dla innych.</li>
+                <li>Nie ma prawdziwego logowania, wybierasz zmyśloną osobę.</li>
+                <li>Konta można zablokować, ale nie usunąć.</li>
+                <li>Bezpieczeństwo sprawdzili agenci AI, ale nie zrobił tego jeszcze żaden ludzki ekspert.</li>
+                <li>Nikt jeszcze nie wypróbował Zukumi ręcznie w Safari, z prawdziwym czytnikiem ekranu ani na tablecie.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Wszystkie znane problemy (po angielsku)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Zacznij i dołącz</h2>
+          <div>
+            <p>Potrzebne są Git oraz Docker z Docker Compose. Potem wystarczą trzy polecenia.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Trzy polecenia w serwisie GitHub (po angielsku)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Zgłoś problem lub zaproponuj coś</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Skonfiguruj projekt i zmieniaj kod</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Zgłoś poufnie lukę w zabezpieczeniach</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi jest udostępniane na licencji <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Krój pisma to Figtree, na licencji <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Zu to po japońsku rysunek, a kumi to grupa. Z tych dwóch słów powstało Zukumi.</p>
+          <p>Teksty i obrazy na tej stronie powstały z użyciem AI, tłumaczenie też.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Nota prawna (angielski)</a></li>
+          <li><a href="../privacy/" hreflang="en">Prywatność (angielski)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

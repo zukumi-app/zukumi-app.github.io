@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="bg" dir="ltr" id="bg" data-letters="system">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, онлайн бяла дъска с отворен код</title>
+    <link rel="canonical" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Няколко души пишат едновременно на една и съща дъска. Безплатно, с отворен код и с мисъл за европейското право.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, онлайн бяла дъска с отворен код">
+    <meta property="og:description" content="Няколко души пишат едновременно на една и съща дъска. Безплатно, с отворен код и с мисъл за европейското право.">
+    <meta property="og:url" content="https://zukumi.app/bg/">
+    <meta property="og:locale" content="bg">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Дъска в петролено синьо с лепящи бележки и курсорите на трима души, до нея логото и думите на английски: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../bg/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Раздели</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Раздели">
+        <ul>
+          <li><a href="#hidden">Скрито писане</a></li>
+          <li><a href="#law">Право на ЕС</a></li>
+          <li><a href="#together">Заедно</a></li>
+          <li><a href="#offline">Офлайн</a></li>
+          <li><a href="#workshop">Уъркшоп</a></li>
+          <li><a href="#everything">На дъската</a></li>
+          <li><a href="#free">Безплатно</a></li>
+          <li><a href="#missing">Какво липсва</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Език">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Български</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg" aria-current="page">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Тази страница е преведена от машина и още никой, за когото българският е роден език, не я е прочел. Засега самото Zukumi е достъпно само на английски и немски. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Онлайн бяла дъска за екипи. <span>Безплатна и с отворен код.</span> <span>Вие решавате къде да се пазят данните ви.</span></h1>
+          <p>Събирайте идеи, планирайте и провеждайте уъркшопи заедно, всички едновременно на една и съща дъска.</p>
+          <p>Нашият фокус е европейското право, на първо място защитата на данните и достъпността.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Преглед в GitHub</a>
+            <a class="button quiet" href="#start">Как да започнете</a>
+          </p>
+          <p class="small">Версия 0.1.0 е за изпробване. <a href="#missing">Какво липсва</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Демонстрационна дъска за изпробване" data-text="Текст на бележката" data-move="Местене на бележката, също и със стрелките" data-moved="Бележката е преместена" data-typed="Радио от 1974 година|Дънки, скъсани на коляното">
+          <div class="frame" aria-hidden="true"><span>Преди събота</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Местене на бележката, също и със стрелките"></button><div class="text">Тостери. Все тостери.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Местене на бележката, също и със стрелките"></button><div class="text">Музикална кутийка, която свири твърде бавно</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Местене на бележката, също и със стрелките"></button><div class="text">Кой ще донесе инструменти?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Местене на бележката, също и със стрелките"></button><div class="text">Кафе и сладкиш</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Местене на бележката, също и със стрелките"></button><div class="text">Да намерим втора шевна машина</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Местене на бележката, също и със стрелките"></button><div class="text">Радио от 1974 година</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Нова бележка</button>
+          <button type="button" class="pause" data-pause="Пауза за другите" data-go="Другите да продължат">Пауза за другите</button>
+          <button type="button" class="depth" aria-pressed="true">3D бележки</button>
+          <p>Опитайте: местете бележките и пишете върху тях. Това е демонстрация, нищо не напуска браузъра ви.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Първо всеки пише сам.</span> <span>После всички виждат всичко.</span></h2>
+            <div>
+              <p>Идеите не се влияят от това кой пише пръв или говори най-силно. В скрит кръг другите виждат само гърба на бележката ви, докато всички бележки не бъдат разкрити заедно.</p>
+              <p>Вие избирате дали след това на бележките да има имена. При анонимен кръг Zukumi не запазва кой какво е написал.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Вашата бележка" data-hidden="Скрита бележка" data-counts="0 бележки|1 бележка|2 бележки|3 бележки|4 бележки|5 бележки|6 бележки|7 бележки|8 бележки|9 бележки" data-shown="Всичките 8 са разкрити">
+            <div class="strip">
+              <p class="task">Какво да направим различно следващия път?</p>
+              <p class="count">Всичките 8 са разкрити</p>
+              <button type="button" class="reveal" data-reveal="Разкриване на всички" data-again="Скриване отново" hidden>Разкриване на всички</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Да започнем с кафето, не с винтовете</div><p>Вие</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Двама души на масата за шиене</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Повече светлина в дъното</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Тихо кътче</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Всеки да си носи чаша</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Повече чаши за кафето</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">По-голяма табела за номерата</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Да започнем един час по-късно</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Никой не вижда кой къде пише</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Кой гледа?</legend>
+                <label><input type="radio" name="view" value="own" checked>Вие</label>
+                <label><input type="radio" name="view" value="others">Другите</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Пауза за другите" data-go="Другите да продължат" hidden>Пауза за другите</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Преди разкриването сървърът не изпраща скритите текстове на никой друг. Който поддържа сървъра, може да ги прочете.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>С мисъл за европейското право.</span> <span>Данните ви остават при вас.</span> <span>Мишка не е нужна на никого.</span></h2>
+            <div>
+              <p>Изискванията на ЕС за защита на данните и достъпност влияят на това какво разработваме и в какъв ред.</p>
+              <p>Опитайте направо тук: първо дъската без мишка, после правата за достъп до дъска.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Оставете мишката настрана</h3>
+            <p>Zukumi показва една и съща дъска по два начина: като поле с бележки и като списък. Всяка промяна на едното място веднага се вижда и на другото. И на двете можете да пишете, да местите и да гласувате с клавиатурата.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Дъска и списък за изпробване с клавиатурата" data-solved="„Да вземем ключа“ е изпълнено и на дъската, и в списъка." data-note="Бележка, {color}: {text}. В „{frame}“, {n} от {count}." data-outside="Бележка, {color}: {text}. Извън рамките." data-selected="{note} Избрана е, клавишите със стрелки я местят." data-released="{note} Вече не е избрана." data-first="Нищо не е избрано. Клавишът за интервал избира бележката." data-moved="„{text}“ сега е в „{frame}“." data-writing="В момента пишете в бележката. С Escape приключвате." data-added="Добавена е бележка до „{text}“." data-empty="Празна бележка" data-move="Преместване в „{frame}“" data-straw="жълта" data-sky="синя" data-mint="зелена" data-lilac="лилава">
+            <div class="goal">
+              <p data-task="Преместете „Да вземем ключа“ в „Готово“ без мишка.">Преместете „Да вземем ключа“ в „Готово“ без мишка.</p>
+              <button type="button" class="begin" data-start="Старт" data-again="Още веднъж" hidden>Старт</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Предстои</span></div>
+                <div class="lane done" data-frame="done"><span>Готово</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Да заемем 40 стола</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Да вземем ключа</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Да отпечатаме номерата</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Да запазим депото</span></div>
+              </div>
+              <div class="outline">
+                <h4>Списък</h4>
+                <p id="list-open">Предстои</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Да заемем 40 стола</li><li>Да вземем ключа</li><li>Да отпечатаме номерата</li></ul>
+                <p id="list-done">Готово</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Да запазим депото</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Текст за екранни четци</b><p>Натиснете „Старт“ или клавишите по-долу.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>напред</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Интервал</button><span>избор</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>местене</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>писане</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>нова бележка</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Вие решавате кой какво вижда</h2>
+              <div>
+                <p>Всяка дъска има собствени права за достъп. Изберете какво може да прави Jonas и погледнете неговия екран.</p>
+                <p>Историята на дъската отбелязва всяка промяна на достъпа. Тя не отбелязва кой колко е работил.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Достъп за Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich няма достъп">Без достъп</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich може да преглежда дъската">Преглед</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich може да коментира" checked>Коментиране</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich може да редактира дъската">Редактиране</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Какво вижда Jonas</p>
+                <div class="window">
+                  <p class="shut">Вече нямате достъп до тази дъска.</p>
+                  <div class="open-board">
+                    <p class="title">Ден за поправки</p>
+                    <div class="slip straw">Тостери. Все тостери.</div>
+                    <div class="slip sky">Кой ще донесе инструменти?</div>
+                    <div class="slip mint">Кафе и сладкиш</div>
+                    <div class="slip white own">Радио от 1974 година</div>
+                    <p class="remark"><b>Jonas Perlich</b> Имам и втора кутия с инструменти.</p>
+                    <p class="only">Можете само да преглеждате тази дъска.</p>
+                    <p class="write">Напишете коментар</p>
+                    <ul class="toolbar"><li>Бележка</li><li>Текст</li><li>Фигура</li><li>Писалка</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>История на дъската</p>
+                <ol data-by="Вие, {time}"><li>Jonas Perlich може да коментира<span>Вие</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Изтритото не остава завинаги</h3>
+              <p>Плъзнете дните и вижте какво изчезва окончателно. Администраторите могат да съкратят някои от тези срокове.</p>
+            </div>
+            <div class="keep" data-day="Ден {n}" data-gone="изтрито">
+              <div class="days" hidden>
+                <label for="days">Дни</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Журнал на промените</span><i aria-hidden="true"></i><b>7 дни</b></li>
+                <li class="d30" data-days="30"><span>Дъски в кошчето</span><i aria-hidden="true"></i><b>30 дни</b></li>
+                <li class="d30" data-days="30"><span>Изтрити бележки и коментари</span><i aria-hidden="true"></i><b>30 дни</b></li>
+                <li class="d30" data-days="30"><span>Версии без име</span><i aria-hidden="true"></i><b>30 дни</b></li>
+                <li class="d30" data-days="30"><span>Изтекли линкове и техните гости</span><i aria-hidden="true"></i><b>30 дни</b></li>
+                <li class="d90" data-days="90"><span>Известия</span><i aria-hidden="true"></i><b>90 дни</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Какво прави Zukumi за това</h3>
+              <ul><li>Zukumi не зарежда нищо от други компании и няма инструменти за проследяване.</li><li>Курсорите и присъствието никога не се запазват. Никой не може да прави анализи на отделни хора, дори администраторите.</li><li>Администраторите трябва да посочат причина, преди да отворят дъска на екип, в който не участват. Достъпът важи 60 минути и се вписва в одитния журнал.</li><li>Текстът е с контраст поне 4,5:1. Тест проверява всяка двойка цветове.</li></ul>
+              <p><strong>Европейското право е нашата цел. Никой не е сертифицирал Zukumi.</strong> <a href="#missing">Какво липсва</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Всички пишат едновременно, дори в едно и също изречение.</h2>
+            <div>
+              <p>В момента трима души работят по тази бележка. Щракнете в текста и пишете заедно с тях: не се налага никой да чака и нито една буква не се губи.</p>
+              <p>На дъската виждате курсорите на всички с имената им. Можете да следвате някого, да коментирате и да реагирате.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Бележка за всички">
+            <div class="same" data-label="Текст на бележката, в която пишат и други" data-start="В събота| поправяме това, което донесете|." data-parts=" от 10 до 16 часа| в старото трамвайно депо| Тостери, лампи, дори музикални кутийки.">В събота от 10 до 16 часа поправяме това, което донесете в старото трамвайно депо. Тостери, лампи, дори музикални кутийки.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Реакция на бележката" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Палец нагоре</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Сърце</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Празнуване</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Идея</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Пауза за другите" data-go="Другите да продължат">Пауза за другите</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Връзката прекъсва.</span> <span>Вие продължавате да пишете.</span></h2>
+            <div>
+              <p>Отворената дъска продължава да работи и без връзка. Промените ви чакат в браузъра и се изпращат, веднага щом връзката се възстанови.</p>
+              <p>Прекъснете връзката, променете нещо на своя екран и се свържете отново.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Два екрана с едни и същи бележки" data-saved="Запазено" data-off="Офлайн" data-counts="Офлайн, 0 обекта още не са запазени|Офлайн, 1 обект още не е запазен|Офлайн, 2 обекта още не са запазени|Офлайн, 3 обекта още не са запазени|Офлайн, 4 обекта още не са запазени|Офлайн, 5 обекта още не са запазени|Офлайн, 6 обекта още не са запазени|Офлайн, 7 обекта още не са запазени|Офлайн, 8 обекта още не са запазени|Офлайн, 9 обекта още не са запазени" data-back="Връзката се възстановява" data-text="Текст на бележката" data-new="Крушки за лампите|Мляко|Картонени чаши">
+            <div class="device mine">
+              <p>Вашият екран</p>
+              <p class="state" role="status">Запазено</p>
+              <ul><li class="straw">Кафе, два пакета</li><li class="mint">Сливов сладкиш, три тави</li><li class="sky">Тинол</li></ul>
+              <button type="button" class="more" hidden>Нова бележка</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Прекъсване на връзката" data-join="Свързване отново" hidden>Прекъсване на връзката</button>
+            </div>
+            <div class="device theirs">
+              <p>Екранът на Aylin</p>
+              <p class="state">Запазено</p>
+              <ul><li class="straw">Кафе, два пакета</li><li class="mint">Сливов сладкиш, три тави</li><li class="sky">Тинол</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Вие водите.</span> <span>Zukumi следи времето и брои гласовете.</span></h2>
+            <div>
+              <p>Подгответе стъпките на уъркшопа и ги стартирайте една след друга: писане, гласуване, представяне. Таймерът и заданието са на екрана на всички.</p>
+              <p>До края всеки вижда само своите гласове. Zukumi никога не показва кой за какво е гласувал.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Гласуване за изпробване" data-step="1" data-left="Оставащи гласове: {n} от 3" data-done="Готови: {n} от 4" data-over="Гласуването приключи." data-votes="0 гласа|1 глас|2 гласа|3 гласа|4 гласа|5 гласа|6 гласа|7 гласа|8 гласа|9 гласа" data-given="Гласът е даден, оставащи: {n} от 3." data-taken="Гласът е оттеглен, оставащи: {n} от 3." data-none="Нямате повече гласове." data-winner="Гласуването приключи. Начело: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Задание</li><li>Гласуване</li><li>Класиране</li></ol>
+              <p class="question">Какво да поправим първо?</p>
+              <div class="clock">
+                <p class="spoken">Оставащо време</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Пауза" data-go="Продължаване">Пауза</button>
+                <button type="button" class="longer">+1 минута</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Всеки има три гласа, най-много по един на бележка.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Музикалната кутийка</span></li>
+                <li class="sky"><span>Кафемашината</span></li>
+                <li class="mint"><span>Три велосипеда</span></li>
+                <li class="lilac"><span>Радиото от 1974 година</span></li>
+                <li class="salmon"><span>Чифт дънки</span></li>
+                <li class="straw"><span>Часовникът на баба</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Старт на гласуването" data-end="Край на гласуването" data-again="Отначало" hidden>Старт на гласуването</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Всичко за един проект се побира на една дъска</h2>
+            <div>
+              <p>Събирайте, подреждайте, решавайте и разпределяйте задачите, без да сменяте инструмента. На една дъска има място за 20 000 обекта.</p>
+              <p>Това е истинска дъска. Изберете какво искате да разгледате.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Всичко за един проект се побира на една дъска" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Бележки, блоксхема, задачи, таблица и мисловна карта за един ден за поправки, подредени една до друга.">Цялата дъска</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Пишете, коментирайте и ограждайте с писалката нещата, които вървят заедно.">Бележки</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Съединителите остават закрепени, когато местите фигура.">Блоксхема</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Картите имат срок и човек, който отговаря за тях. Jonas току-що избра една.">Kanban дъска</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Фигурите в една рамка се превръщат в план на депото. Lotte сочи свободното място.">План на залата</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Редовете и колоните могат да се местят, а в клетките пишат няколко души.">Таблица</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tab добавя подтема, Enter добавя съседна тема.">Мисловна карта</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Дъска в Zukumi с име „Ден за поправки“: лепящи бележки с неща за поправяне, блоксхема, Kanban дъска, план на залата, таблица и мисловна карта. На нея са курсорите на още трима души.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Ден за поправки</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Събота, 16 януари, от 10 до 16 часа в старото трамвайно депо</span></div>
+                <div class="part at-2 heading"><span class="f-18">Какво ще донесат хората</span></div>
+                <div class="part at-3 paper straw"><span class="f-24">Тостери. Все тостери.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-20">Лампата с хлабавия контакт</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-16">Музикална кутийка, която свири твърде бавно</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-20">Дънки, скъсани на коляното</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">Радио от 1974 година</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-17">Велосипеди, но само спукани гуми</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Часовникът на баба. По-висок е от мен</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Кой може да ги поправи?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Как протича</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Вземете номер</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Кажете какво е счупено</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Може ли да се спаси?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Поправяме заедно</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Изпробваме</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Кутия с резервни части</span></div>
+                <div class="part at-20 caption"><span class="f-11">да</span></div>
+                <div class="part at-21 caption"><span class="f-11">не</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Преди събота</span></div>
+                <div class="part at-23 column"><span class="f-11">Предстои</span></div>
+                <div class="part at-24 column"><span class="f-11">В процес</span></div>
+                <div class="part at-25 column"><span class="f-11">Готово</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Да заемем 40 стола от училището</span><small>8.01.2027 г.<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Да отпечатаме номерата</span><small>14.01.2027 г.</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Да подредим кутията с винтове</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Да намерим втора шевна машина</span><small>12.01.2027 г.<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Да вземем ключа за депото</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Депо, партер</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Електроуреди</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Дърво</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Шиене</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Велосипеди</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Кафе и сладкиш</span></div>
+                <div class="part at-39 box white"><span class="f-13">Врата</span></div>
+                <div class="part at-40 heading"><span class="f-18">На щанда</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Какво</span><span class="f-11">Колко</span><span class="f-11">Кой</span><span class="f-11">Супа</span><span class="f-11">2 тенджери</span><span class="f-11">Lotte</span><span class="f-11">Сливов сладкиш</span><span class="f-11">3 тави</span><span class="f-11">Jonas</span><span class="f-11">Кафе</span><span class="f-11">докато свърши</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Градини</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">От уста на уста</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Разгласяване</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Плакати</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Местен вестник</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Стълбища</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Витрина на пекарната</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Ден за поправки</b><small>Лично</small></span><small>Запазено</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Вие</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Уъркшоп</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Споделяне</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Избор</span></span><span class="tool"><i></i><span class="f-12">Бележка</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Текст</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Фигура</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Съединител</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Писалка</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Коментар</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Още</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Бележки, блоксхема, задачи, таблица и мисловна карта за един ден за поправки, подредени една до друга.</p><p class="small">Примерна дъска „Ден за поправки“</p></figcaption>
+          </figure>
+          <h3 class="more-title">Какво още има вътре</h3>
+          <dl class="also">
+            <div><dt>Версии</dt><dd>Върнете се към по-ранно състояние на дъската.</dd></div>
+            <div><dt>Търсене</dt><dd>Намерете текст на дъската или във всичките си дъски.</dd></div>
+            <div><dt>Експорт</dt><dd>Вземете работата си като PDF, PNG, SVG, CSV или файл с дъската.</dd></div>
+            <div><dt>Шаблони</dt><dd>Започнете с готова дъска или запазете своя като шаблон.</dd></div>
+            <div><dt>Представяне</dt><dd>Всяка рамка става слайд, а другите ви следват.</dd></div>
+            <div><dt>Гости</dt><dd>Поканете хора с линк, който можете да отмените.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Не струва нищо.</span> <span>Оставате независими.</span></h2>
+          <div>
+            <p>Zukumi е с отворен код под лиценза Apache-2.0. Можете да го използвате, да го променяте и да го разпространявате, също и с търговска цел.</p>
+            <p>Вие сами хоствате Zukumi. Никой доставчик не може да го спре, да вдигне цената или да гледа в дъските ви.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Какво липсва</h2>
+            <div>
+              <p><strong>Все още не използвайте Zukumi в мрежа или с истински данни.</strong></p>
+              <ul>
+                <li>Zukumi засега работи само на собствения ви компютър, още не и на сървър за други.</li>
+                <li>Няма истинско влизане в профил, избирате измислен човек.</li>
+                <li>Профилите могат да се заключват, но не и да се изтриват.</li>
+                <li>Сигурността е проверена от ИИ агенти, но все още не и от човек специалист.</li>
+                <li>Никой още не е изпробвал Zukumi ръчно в Safari, с истински екранен четец или на таблет.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Всички известни проблеми (на английски)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Започнете и се включете</h2>
+          <div>
+            <p>Нужни са ви Git и Docker с Docker Compose. След това са достатъчни три команди.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Трите команди в GitHub (на английски)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Съобщете за проблем или предложете нещо</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Настройте проекта и променяйте кода</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Съобщете поверително за уязвимост</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi се разпространява под лиценза <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Шрифтът е Figtree, под лиценза <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>На японски zu означава рисунка, а kumi – група. От двете думи създадохме Zukumi.</p>
+          <p>Текстовете и изображенията на този сайт са създадени с ИИ, преводът също.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Правна информация (английски)</a></li>
+          <li><a href="../privacy/" hreflang="en">Поверителност (английски)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

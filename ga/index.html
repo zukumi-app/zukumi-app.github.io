@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="ga" dir="ltr" id="ga" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, an clár bán ar líne foinse oscailte</title>
+    <link rel="canonical" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Is féidir le roinnt daoine scríobh ar an gclár céanna ag an am céanna. Saor in aisce, foinse oscailte agus aird ar dhlí na hEorpa.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, an clár bán ar líne foinse oscailte">
+    <meta property="og:description" content="Is féidir le roinnt daoine scríobh ar an gclár céanna ag an am céanna. Saor in aisce, foinse oscailte agus aird ar dhlí na hEorpa.">
+    <meta property="og:url" content="https://zukumi.app/ga/">
+    <meta property="og:locale" content="ga">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Clár gormghlas le nótaí greamaitheacha agus pointeoirí triúir, in aice leis an lógó agus leis na focail Bhéarla: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../ga/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Caibidlí</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Caibidlí">
+        <ul>
+          <li><a href="#hidden">Scríobh folaithe</a></li>
+          <li><a href="#law">Dlí an AE</a></li>
+          <li><a href="#together">Le chéile</a></li>
+          <li><a href="#offline">As líne</a></li>
+          <li><a href="#workshop">Ceardlann</a></li>
+          <li><a href="#everything">Ar an gclár</a></li>
+          <li><a href="#free">Saor in aisce</a></li>
+          <li><a href="#missing">In easnamh</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Teanga">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Gaeilge</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga" aria-current="page">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Meaisín a d’aistrigh an leathanach seo, agus níor léigh aon chainteoir dúchais fós é. Go dtí seo níl Zukumi féin ar fáil ach i mBéarla agus i nGearmáinis. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Clár bán ar líne d’fhoirne. <span>Saor in aisce agus foinse oscailte.</span> <span>Socraíonn tusa cá gcoinnítear do chuid sonraí.</span></h1>
+          <p>Bailigh smaointe, déan pleanáil agus reáchtáil ceardlanna le daoine eile, gach duine ar an gclár céanna ag an am céanna.</p>
+          <p>Dírímid ar dhlí na hEorpa, ar chosaint sonraí agus ar inrochtaineacht ar dtús.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Féach ar GitHub</a>
+            <a class="button quiet" href="#start">Conas tosú</a>
+          </p>
+          <p class="small">Tá leagan 0.1.0 ann le triail a bhaint as. <a href="#missing">Cad atá fós in easnamh</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Clár taispeántais le triail" data-text="Téacs an nóta" data-move="Bog an nóta, leis na saigheadeochracha freisin" data-moved="Nóta bogtha" data-typed="Raidió ó 1974|Bríste géine, stróicthe ag an nglúin">
+          <div class="frame" aria-hidden="true"><span>Roimh an Satharn</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Bog an nóta, leis na saigheadeochracha freisin"></button><div class="text">Tóstaeir. Tóstaeir i gcónaí.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Bog an nóta, leis na saigheadeochracha freisin"></button><div class="text">Bosca ceoil a sheinneann rómhall</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Bog an nóta, leis na saigheadeochracha freisin"></button><div class="text">Cé a thabharfaidh uirlisí?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Bog an nóta, leis na saigheadeochracha freisin"></button><div class="text">Caife agus cáca</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Bog an nóta, leis na saigheadeochracha freisin"></button><div class="text">Faigh an dara meaisín fuála</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Bog an nóta, leis na saigheadeochracha freisin"></button><div class="text">Raidió ó 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Nóta nua</button>
+          <button type="button" class="pause" data-pause="Cuir na daoine eile ar sos" data-go="Lig do na daoine eile leanúint ar aghaidh">Cuir na daoine eile ar sos</button>
+          <button type="button" class="depth" aria-pressed="true">Nótaí 3T</button>
+          <p>Bain triail as: tarraing na nótaí agus scríobh orthu. Taispeántas é seo, ní fhágann aon rud do bhrabhsálaí.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Scríobhann gach duine ina aonar ar dtús.</span> <span>Ansin feiceann cách gach rud.</span></h2>
+            <div>
+              <p>Ní leanann na smaointe an té is túisce a scríobhann ná an té is airde glór. I mbabhta folaithe ní fheiceann na daoine eile ach cúl do nóta go dtí go nochtar na nótaí go léir in éineacht.</p>
+              <p>Roghnaíonn tusa an mbeidh ainmneacha ar na nótaí ina dhiaidh sin. I mbabhta anaithnid ní stórálann Zukumi cé a scríobh aon nóta ar leith.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Do nóta" data-hidden="Nóta folaithe" data-counts="0 nóta|1 nóta|2 nóta|3 nóta|4 nóta|5 nóta|6 nóta|7 nóta|8 nóta|9 nóta" data-shown="Tá na 8 nóta nochta">
+            <div class="strip">
+              <p class="task">Cad a dhéanfaimid ar bhealach eile an chéad uair eile?</p>
+              <p class="count">Tá na 8 nóta nochta</p>
+              <button type="button" class="reveal" data-reveal="Nocht gach nóta" data-again="Folaigh arís" hidden>Nocht gach nóta</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Tosaigh leis an gcaife, ní leis na scriúnna</div><p>Tusa</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Beirt ag an mbord fuála</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Níos mó solais ar chúl</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Cúinne ciúin</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Tabhair do mhuga féin leat</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Níos mó mugaí don chaife</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Comhartha níos mó do na huimhreacha</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Tosaigh uair an chloig níos déanaí</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Ní fheictear cá bhfuil aon duine ag scríobh</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Cé atá ag féachaint?</legend>
+                <label><input type="radio" name="view" value="own" checked>Tusa</label>
+                <label><input type="radio" name="view" value="others">Na daoine eile</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Cuir na daoine eile ar sos" data-go="Lig do na daoine eile leanúint ar aghaidh" hidden>Cuir na daoine eile ar sos</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Ní sheolann an freastalaí téacsanna folaithe chuig aon duine eile sula nochtar iad. Is féidir leis an té atá i mbun an fhreastalaí iad a léamh.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Tugaimid aird ar dhlí na hEorpa.</span> <span>Fanann do chuid sonraí agatsa.</span> <span>Níl luch de dhíth ar aon duine.</span></h2>
+            <div>
+              <p>Múnlaíonn éilimh an AE maidir le cosaint sonraí agus inrochtaineacht an méid a thógaimid, agus an t-ord ina dtógaimid é.</p>
+              <p>Bain triail as anseo láithreach: an clár gan luch ar dtús, ansin na cearta a bhaineann le clár.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Cuir an luch i leataobh</h3>
+            <p>Taispeánann Zukumi an clár céanna faoi dhó: mar spás le nótaí agus mar liosta. Nuair a athraíonn tú rud ar thaobh amháin, bíonn sé athraithe ar an taobh eile láithreach. Is féidir leat scríobh, nótaí a bhogadh agus vótáil leis an méarchlár ar an dá thaobh.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Clár agus liosta le triail leis an méarchlár" data-solved="Tá “Faigh an eochair” déanta, ar an gclár agus sa liosta." data-note="Nóta, {color}: {text}. Sa fhráma “{frame}”, {n} as {count}." data-outside="Nóta, {color}: {text}. Lasmuigh de na frámaí." data-selected="{note} Roghnaithe, bogann na saigheadeochracha é." data-released="{note} Níl sé roghnaithe a thuilleadh." data-first="Níl aon rud roghnaithe. Roghnaíonn an spásbharra an nóta." data-moved="Tá “{text}” sa fhráma “{frame}” anois." data-writing="Tá tú ag scríobh sa nóta. Cuireann Escape deireadh leis an scríobh." data-added="Cruthaíodh nóta in aice le “{text}”." data-empty="Nóta folamh" data-move="Bog go “{frame}”" data-straw="buí" data-sky="gorm" data-mint="glas" data-lilac="corcra">
+            <div class="goal">
+              <p data-task="Bog “Faigh an eochair” go “Déanta”, gan luch.">Bog “Faigh an eochair” go “Déanta”, gan luch.</p>
+              <button type="button" class="begin" data-start="Tosaigh" data-again="Arís eile" hidden>Tosaigh</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Le déanamh</span></div>
+                <div class="lane done" data-frame="done"><span>Déanta</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Faigh 40 cathaoir ar iasacht</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Faigh an eochair</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Priontáil na huimhreacha</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Cuir an t-iosta in áirithe</span></div>
+              </div>
+              <div class="outline">
+                <h4>Liosta</h4>
+                <p id="list-open">Le déanamh</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Faigh 40 cathaoir ar iasacht</li><li>Faigh an eochair</li><li>Priontáil na huimhreacha</li></ul>
+                <p id="list-done">Déanta</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Cuir an t-iosta in áirithe</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Téacs do léitheoirí scáileáin</b><p>Brúigh “Tosaigh”, nó brúigh na heochracha thíos.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>ar aghaidh</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Spás</button><span>roghnaigh</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>bog</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>scríobh</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>nóta nua</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Socraíonn tusa cad a fheiceann gach duine</h2>
+              <div>
+                <p>Tá a chearta féin ag gach clár. Roghnaigh cad atá ceadaithe do Jonas agus féach ar a scáileán.</p>
+                <p>Taifeadann stair an chláir gach athrú ar an rochtain. Ní thaifeadann sí cé mhéad oibre a rinne aon duine.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Rochtain do Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Níl rochtain ag Jonas Perlich">Gan rochtain</label>
+                <label><input type="radio" name="right" value="view" data-history="Is féidir le Jonas Perlich féachaint ar an gclár">Cead féachana</label>
+                <label><input type="radio" name="right" value="comment" data-history="Is féidir le Jonas Perlich trácht a dhéanamh" checked>Cead tráchta</label>
+                <label><input type="radio" name="right" value="edit" data-history="Is féidir le Jonas Perlich an clár a athrú">Cead athraithe</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Cad a fheiceann Jonas</p>
+                <div class="window">
+                  <p class="shut">Níl rochtain agat ar an gclár seo a thuilleadh.</p>
+                  <div class="open-board">
+                    <p class="title">Lá deisiúcháin</p>
+                    <div class="slip straw">Tóstaeir. Tóstaeir i gcónaí.</div>
+                    <div class="slip sky">Cé a thabharfaidh uirlisí?</div>
+                    <div class="slip mint">Caife agus cáca</div>
+                    <div class="slip white own">Raidió ó 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Tá bosca uirlisí eile agam fós.</p>
+                    <p class="only">Níl cead agat ach féachaint ar an gclár seo.</p>
+                    <p class="write">Scríobh trácht</p>
+                    <ul class="toolbar"><li>Nóta</li><li>Téacs</li><li>Cruth</li><li>Peann</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Stair an chláir</p>
+                <ol data-by="Tusa, {time}"><li>Is féidir le Jonas Perlich trácht a dhéanamh<span>Tusa</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Ní fhanann an méid a scriosann tú ann go deo</h3>
+              <p>Tarraing na laethanta agus féach cad atá imithe go buan. Is féidir le riarthóirí cuid de na tréimhsí seo a ghiorrú.</p>
+            </div>
+            <div class="keep" data-day="Lá {n}" data-gone="scriosta">
+              <div class="days" hidden>
+                <label for="days">Laethanta</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Loga na n-athruithe</span><i aria-hidden="true"></i><b>7 lá</b></li>
+                <li class="d30" data-days="30"><span>Cláir sa bhosca bruscair</span><i aria-hidden="true"></i><b>30 lá</b></li>
+                <li class="d30" data-days="30"><span>Nótaí agus tráchtanna scriosta</span><i aria-hidden="true"></i><b>30 lá</b></li>
+                <li class="d30" data-days="30"><span>Leaganacha gan ainm</span><i aria-hidden="true"></i><b>30 lá</b></li>
+                <li class="d30" data-days="30"><span>Naisc atá imithe in éag agus a n-aíonna</span><i aria-hidden="true"></i><b>30 lá</b></li>
+                <li class="d90" data-days="90"><span>Fógraí</span><i aria-hidden="true"></i><b>90 lá</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Cad a dhéanann Zukumi chuige sin</h3>
+              <ul><li>Ní lódálann Zukumi aon rud ó chuideachtaí eile agus níl aon rianaitheoirí ann.</li><li>Ní stóráiltear pointeoirí ná láithreacht riamh. Ní féidir le haon duine, fiú riarthóirí, measúnú a fháil ar dhaoine aonair.</li><li>Ní mór do riarthóirí cúis a thabhairt sula n-osclaíonn siad clár de chuid foirne nach baill di iad. Maireann an rochtain 60 nóiméad agus bíonn sí sa loga iniúchta.</li><li>Bíonn codarsnacht 4.5:1 ar a laghad ag an téacs. Seiceálann tástáil gach péire dathanna.</li></ul>
+              <p><strong>Is é dlí na hEorpa ár sprioc. Níl Zukumi deimhnithe ag aon duine.</strong> <a href="#missing">Cad atá fós in easnamh</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Scríobhann gach duine ag an am céanna, fiú san abairt chéanna.</h2>
+            <div>
+              <p>Tá triúr ag obair ar an nóta seo faoi láthair. Cliceáil sa téacs agus scríobh leo. Ní gá d’aon duine fanacht agus ní chailltear aon litir.</p>
+              <p>Ar an gclár feiceann tú pointeoir gach duine agus ainm leis. Is féidir leat duine a leanúint, trácht a dhéanamh agus freagairt a thabhairt.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Nóta do gach duine">
+            <div class="same" data-label="Téacs an nóta, tá daoine eile ag scríobh ann freisin" data-start="Dé Sathairn| deiseoimid a dtabharfaidh tú leat|." data-parts=", óna 10 go dtí a 4,| chuig an seaniosta tramanna| Tóstaeir, lampaí, fiú boscaí ceoil.">Dé Sathairn, óna 10 go dtí a 4, deiseoimid a dtabharfaidh tú leat chuig an seaniosta tramanna. Tóstaeir, lampaí, fiú boscaí ceoil.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Tabhair freagairt ar an nóta" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Ordóg in airde</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Croí</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Ceiliúradh</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idé</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Cuir na daoine eile ar sos" data-go="Lig do na daoine eile leanúint ar aghaidh">Cuir na daoine eile ar sos</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Briseann an ceangal.</span> <span>Leanann tusa ort ag scríobh.</span></h2>
+            <div>
+              <p>Leanann clár atá ar oscailt ag obair gan cheangal. Fanann do chuid athruithe sa bhrabhsálaí agus seoltar iad a luaithe a bhíonn an ceangal ar ais.</p>
+              <p>Gearr an ceangal, athraigh rud éigin ar do thaobh féin agus ceangail arís.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Dhá scáileán leis na nótaí céanna" data-saved="Sábháilte" data-off="As líne" data-counts="As líne, 0 réad gan sábháil fós|As líne, 1 réad gan sábháil fós|As líne, 2 réad gan sábháil fós|As líne, 3 réad gan sábháil fós|As líne, 4 réad gan sábháil fós|As líne, 5 réad gan sábháil fós|As líne, 6 réad gan sábháil fós|As líne, 7 réad gan sábháil fós|As líne, 8 réad gan sábháil fós|As líne, 9 réad gan sábháil fós" data-back="Ag athcheangal" data-text="Téacs an nóta" data-new="Bolgáin do na lampaí|Bainne|Cupáin pháipéir">
+            <div class="device mine">
+              <p>Do scáileán</p>
+              <p class="state" role="status">Sábháilte</p>
+              <ul><li class="straw">Caife, dhá phaicéad</li><li class="mint">Cáca plumaí, trí thráidire</li><li class="sky">Sádar</li></ul>
+              <button type="button" class="more" hidden>Nóta nua</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Gearr an ceangal" data-join="Ceangail arís" hidden>Gearr an ceangal</button>
+            </div>
+            <div class="device theirs">
+              <p>Scáileán Aylin</p>
+              <p class="state">Sábháilte</p>
+              <ul><li class="straw">Caife, dhá phaicéad</li><li class="mint">Cáca plumaí, trí thráidire</li><li class="sky">Sádar</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Tusa atá i gceannas.</span> <span>Coinníonn Zukumi an t-am agus comhaireann sé na vótaí.</span></h2>
+            <div>
+              <p>Ullmhaigh céimeanna na ceardlainne, ansin tosaigh iad ceann i ndiaidh a chéile: scríobh, vótáil, cur i láthair. Bíonn an t-amadóir agus an treoir ar scáileán gach duine.</p>
+              <p>Go dtí an deireadh ní fheiceann aon duine ach a chuid vótaí féin. Ní thaispeánann Zukumi riamh cad dó ar vótáil aon duine.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Vótáil le triail" data-step="1" data-left="{n} as 3 vóta fágtha" data-done="{n} as 4 críochnaithe" data-over="Tá deireadh leis an vótáil." data-votes="0 vóta|1 vóta|2 vóta|3 vóta|4 vóta|5 vóta|6 vóta|7 vóta|8 vóta|9 vóta" data-given="Vóta tugtha, {n} as 3 fágtha." data-taken="Vóta tarraingthe siar, {n} as 3 fágtha." data-none="Níl aon vóta fágtha agat." data-winner="Tá deireadh leis an vótáil. Chun tosaigh: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Treoir</li><li>Vótáil</li><li>Rangú</li></ol>
+              <p class="question">Cad a dheiseoimid ar dtús?</p>
+              <div class="clock">
+                <p class="spoken">Am fágtha</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Sos" data-go="Lean ar aghaidh">Sos</button>
+                <button type="button" class="longer">+1 nóiméad</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Tá trí vóta ag gach duine, ceann amháin an nóta ar a mhéad.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>An bosca ceoil</span></li>
+                <li class="sky"><span>An meaisín caife</span></li>
+                <li class="mint"><span>Trí rothar</span></li>
+                <li class="lilac"><span>An raidió ó 1974</span></li>
+                <li class="salmon"><span>Bríste géine</span></li>
+                <li class="straw"><span>Clog Mhamó</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Tosaigh an vótáil" data-end="Críochnaigh an vótáil" data-again="Tosaigh arís" hidden>Tosaigh an vótáil</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Tá spás ar chlár amháin do thionscadal iomlán</h2>
+            <div>
+              <p>Bailigh, sórtáil, déan cinntí agus roinn na tascanna amach gan an uirlis a athrú. Tá spás do 20,000 réad ar chlár.</p>
+              <p>Fíorchlár é seo. Roghnaigh cad ba mhaith leat a fheiceáil.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Tá spás ar chlár amháin do thionscadal iomlán" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Nótaí, sreabhchairt, tascanna, tábla agus meabhairmhapa do lá deisiúcháin amháin, taobh le taobh.">An clár iomlán</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Scríobh, déan trácht agus cuir ciorcal leis an bpeann thart ar na rudaí a bhaineann le chéile.">Nótaí</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Fanann nascóirí ceangailte nuair a bhogann tú cruth.">Sreabhchairt</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Bíonn dáta dlite ar chártaí agus duine atá freagrach astu. Tá Jonas díreach tar éis ceann a roghnú.">Clár Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Déantar plean den iosta as cruthanna i bhfráma. Tá Lotte ag taispeáint an spáis fholaimh.">Plean urláir</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Is féidir rónna agus colúin a bhogadh, agus scríobhann roinnt daoine sna cealla.">Tábla</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Cuireann Tab fothopaic le topaic, agus cuireann Enter ceann eile in aice léi.">Meabhairmhapa</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Clár in Zukumi darb ainm Lá deisiúcháin: nótaí greamaitheacha faoi rudaí le deisiú, sreabhchairt, clár Kanban, plean urláir, tábla agus meabhairmhapa. Tá pointeoirí triúir eile air.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Lá deisiúcháin</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Dé Sathairn 16 Eanáir, óna 10 go dtí a 4, sa seaniosta tramanna</span></div>
+                <div class="part at-2 heading"><span class="f-18">Cad a thabharfaidh daoine leo</span></div>
+                <div class="part at-3 paper straw"><span class="f-24">Tóstaeir. Tóstaeir i gcónaí.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-18">An lampa leis an gceangal scaoilte</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-18">Bosca ceoil a sheinneann rómhall</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-18">Bríste géine, stróicthe ag an nglúin</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-26">Raidió ó 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-18">Rothair, ach boinn phollta amháin</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Clog Mhamó. Tá sé níos airde ná mé</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Cé atá in ann iad seo a dheisiú?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Conas a oibríonn sé</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Tóg uimhir</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Abair cad atá briste</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">An bhfuil leigheas air?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Deisigh le chéile é</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Tástáil é</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Bosca páirteanna spártha</span></div>
+                <div class="part at-20 caption"><span class="f-11">tá</span></div>
+                <div class="part at-21 caption"><span class="f-11">níl</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Roimh an Satharn</span></div>
+                <div class="part at-23 column"><span class="f-11">Le déanamh</span></div>
+                <div class="part at-24 column"><span class="f-11">Ar siúl</span></div>
+                <div class="part at-25 column"><span class="f-11">Déanta</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Faigh 40 cathaoir ar iasacht ón scoil</span><small>8 Ean 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Priontáil na huimhreacha</span><small>14 Ean 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Sórtáil an bosca scriúnna</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Faigh an dara meaisín fuála</span><small>12 Ean 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Bailigh eochair an iosta</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Iosta, urlár na talún</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Leictreachas</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Adhmad</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Fuáil</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Rothair</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Caife agus cáca</span></div>
+                <div class="part at-39 box white"><span class="f-13">Doras</span></div>
+                <div class="part at-40 heading"><span class="f-18">Ag an gcuntar</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Cad</span><span class="f-11">Cé mhéad</span><span class="f-11">Cé</span><span class="f-11">Anraith</span><span class="f-11">2 phota</span><span class="f-11">Lotte</span><span class="f-11">Cáca plumaí</span><span class="f-11">3 thráidire</span><span class="f-11">Jonas</span><span class="f-11">Caife</span><span class="f-11">fad a mhairfidh sé</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Garraithe</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Ó bhéal go béal</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Scaip an scéal</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Póstaeir</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Páipéar áitiúil</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Staighrí</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Fuinneog an bhácúis</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Lá deisiúcháin</b><small>Pearsanta</small></span><small>Sábháilte</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Tusa</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Ceardlann</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Roinn</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Roghnaigh</span></span><span class="tool"><i></i><span class="f-12">Nóta</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Téacs</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Cruth</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Nascóir</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Peann</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Trácht</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Tuilleadh</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Nótaí, sreabhchairt, tascanna, tábla agus meabhairmhapa do lá deisiúcháin amháin, taobh le taobh.</p><p class="small">Clár samplach “Lá deisiúcháin”</p></figcaption>
+          </figure>
+          <h3 class="more-title">Cad eile atá ann</h3>
+          <dl class="also">
+            <div><dt>Leaganacha</dt><dd>Téigh ar ais chuig staid níos luaithe den chlár.</dd></div>
+            <div><dt>Cuardach</dt><dd>Aimsigh téacs ar an gclár nó i do chláir uile.</dd></div>
+            <div><dt>Easpórtáil</dt><dd>Tabhair do chuid oibre leat mar PDF, PNG, SVG, CSV nó mar chomhad cláir.</dd></div>
+            <div><dt>Teimpléid</dt><dd>Tosaigh le clár réidh nó sábháil do cheann féin mar theimpléad.</dd></div>
+            <div><dt>Cur i láthair</dt><dd>Déantar sleamhnán de gach fráma, agus leanann na daoine eile thú.</dd></div>
+            <div><dt>Aíonna</dt><dd>Tabhair cuireadh do dhaoine le nasc is féidir leat a chúlghairm.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Ní chosnaíonn sé aon rud.</span> <span>Fanann tú neamhspleách.</span></h2>
+          <div>
+            <p>Is bogearra foinse oscailte é Zukumi faoin gceadúnas Apache-2.0. Tá cead agat é a úsáid, a athrú agus a thabhairt do dhaoine eile, chun críoch tráchtála freisin.</p>
+            <p>Ritheann tú féin Zukumi. Ní féidir le haon soláthraí é a mhúchadh, an praghas a ardú ná féachaint isteach i do chláir.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Cad atá fós in easnamh</h2>
+            <div>
+              <p><strong>Ná rith Zukumi ar líonra ná le fíorshonraí fós.</strong></p>
+              <ul>
+                <li>Ní ritheann Zukumi ach ar do ríomhaire féin, níl sé ar fáil ar fhreastalaí do dhaoine eile fós.</li>
+                <li>Níl síniú isteach ceart ann, roghnaíonn tú duine cumtha.</li>
+                <li>Is féidir cuntais a chur faoi ghlas ach ní féidir iad a scriosadh.</li>
+                <li>Sheiceáil gníomhairí IS an tslándáil, ach níor sheiceáil aon saineolaí daonna í fós.</li>
+                <li>Níor bhain aon duine triail as de láimh fós in Safari, le fíorléitheoir scáileáin ná ar tháibléad.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Gach fadhb atá ar eolas (i mBéarla)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Tosaigh agus glac páirt</h2>
+          <div>
+            <p>Teastaíonn Git agus Docker le Docker Compose uait. Ansin is leor trí ordú.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Na trí ordú ar GitHub (i mBéarla)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Tuairiscigh fadhb nó mol rud éigin</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Socraigh an tionscadal agus athraigh an cód</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Tuairiscigh leochaileacht go príobháideach</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Tá Zukumi ceadúnaithe faoi <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Is é Figtree an cló, faoin <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Sa tSeapáinis ciallaíonn zu líníocht agus ciallaíonn kumi grúpa. Rinneamar Zukumi as an dá fhocal.</p>
+          <p>Rinneadh téacsanna agus pictiúir an tsuímh seo le hintleacht shaorga, agus an t-aistriúchán freisin.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Fógra dlíthiúil (Béarla)</a></li>
+          <li><a href="../privacy/" hreflang="en">Príobháideachas (Béarla)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

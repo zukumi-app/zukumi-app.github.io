@@ -7,6 +7,7 @@ const halt = document.querySelector('.halt');
 const button = halt.querySelector('button');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const longestText = 260;
+const isRtl = document.dir === 'rtl';
 let isPaused = calm.matches;
 let isTouched = false;
 const time = timeOf(sheet, isPaused);
@@ -39,11 +40,12 @@ function draw() {
     letter.setStart(text, Math.max(offset - 1, 0));
     letter.setEnd(text, offset);
     const place = [...letter.getClientRects()].at(-1) ?? field.getBoundingClientRect();
-    person.caret.style.left = `${place.right - box.left}px`;
+    const edge = isRtl ? place.left : place.right;
+    person.caret.style.left = `${edge - box.left}px`;
     person.caret.style.top = `${place.top - box.top}px`;
     person.caret.style.height = `${Math.min(place.height, 60)}px`;
     const { offsetWidth: label } = person.caret.firstElementChild;
-    person.caret.classList.toggle('turned', place.right + label > box.right - 8);
+    person.caret.classList.toggle('turned', edge + label > box.right - 8);
   }
 }
 

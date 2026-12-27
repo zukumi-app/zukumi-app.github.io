@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="mt" dir="ltr" id="mt" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, il-whiteboard online b’sors miftuħ</title>
+    <link rel="canonical" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Diversi persuni jiktbu fuq l-istess bord fl-istess ħin. Bla ħlas, b’sors miftuħ u bil-liġi Ewropea f’moħħna.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, il-whiteboard online b’sors miftuħ">
+    <meta property="og:description" content="Diversi persuni jiktbu fuq l-istess bord fl-istess ħin. Bla ħlas, b’sors miftuħ u bil-liġi Ewropea f’moħħna.">
+    <meta property="og:url" content="https://zukumi.app/mt/">
+    <meta property="og:locale" content="mt">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bord blu jagħti fl-aħdar b’noti adeżivi u l-kursuri ta’ tliet persuni, ħdejn il-logo u l-kliem bl-Ingliż: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../mt/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Kapitli</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Kapitli">
+        <ul>
+          <li><a href="#hidden">Kitba moħbija</a></li>
+          <li><a href="#law">Liġi tal-UE</a></li>
+          <li><a href="#together">Flimkien</a></li>
+          <li><a href="#offline">Offline</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#everything">Fuq il-bord</a></li>
+          <li><a href="#free">Bla ħlas</a></li>
+          <li><a href="#missing">X’għadu nieqes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Lingwa">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Malti</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt" aria-current="page">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Din il-paġna ġiet tradotta minn magna, u għadu ma qraha ħadd li l-Malti huwa l-ewwel lingwa tiegħu. S’issa Zukumi nnifsu jitkellem biss bl-Ingliż u bil-Ġermaniż. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Whiteboard online għat-timijiet. <span>Bla ħlas u b’sors miftuħ.</span> <span>Int tiddeċiedi fejn tinżamm id-data tiegħek.</span></h1>
+          <p>Iġbor l-ideat, ippjana u mexxi workshops flimkien, kulħadd fuq l-istess bord fl-istess ħin.</p>
+          <p>Niffukaw fuq il-liġi Ewropea, l-ewwel nett fuq il-protezzjoni tad-data u l-aċċessibbiltà.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Ara fuq GitHub</a>
+            <a class="button quiet" href="#start">Kif tibda</a>
+          </p>
+          <p class="small">Il-verżjoni 0.1.0 qiegħda hemm biex tipprovaha. <a href="#missing">X’għadu nieqes</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Bord demo biex tipprovah" data-text="Test tan-nota" data-move="Mexxi n-nota, anke bit-tasti tal-vleġeġ" data-moved="In-nota tmexxiet" data-typed="Radju tal-1974|Jeans imqatta’ fl-irkoppa">
+          <div class="frame" aria-hidden="true"><span>Qabel is-Sibt</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Mexxi n-nota, anke bit-tasti tal-vleġeġ"></button><div class="text">Toasters. Dejjem toasters.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Mexxi n-nota, anke bit-tasti tal-vleġeġ"></button><div class="text">Kaxxa tal-mużika li ddoqq bil-mod wisq</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Mexxi n-nota, anke bit-tasti tal-vleġeġ"></button><div class="text">Min se jġib l-għodda?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Mexxi n-nota, anke bit-tasti tal-vleġeġ"></button><div class="text">Kafè u kejk</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Mexxi n-nota, anke bit-tasti tal-vleġeġ"></button><div class="text">Sib it-tieni magna tal-ħjata</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Mexxi n-nota, anke bit-tasti tal-vleġeġ"></button><div class="text">Radju tal-1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Nota ġdida</button>
+          <button type="button" class="pause" data-pause="Waqqaf lill-oħrajn" data-go="Ħalli lill-oħrajn ikomplu">Waqqaf lill-oħrajn</button>
+          <button type="button" class="depth" aria-pressed="true">Noti 3D</button>
+          <p>Ipprova: kaxkar in-noti u ikteb fuqhom. Din hija demo, xejn ma joħroġ mill-browser tiegħek.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>L-ewwel kulħadd jikteb għalih.</span> <span>Imbagħad kulħadd jara kollox.</span></h2>
+            <div>
+              <p>Hekk l-ideat ma jimxux wara min jikteb l-ewwel jew min jgħolli leħnu l-iktar. F’rawnd moħbi l-oħrajn jaraw biss in-naħa ta’ wara tan-nota tiegħek sakemm in-noti kollha jinkixfu flimkien.</p>
+              <p>Int tagħżel jekk l-ismijiet jidhrux fuq in-noti wara. F’rawnd anonimu Zukumi ma jaħżinx min kiteb xiex.</p>
+            </div>
+          </div>
+          <div class="round" data-own="In-nota tiegħek" data-hidden="Nota moħbija" data-counts="0 noti|1 nota|2 noti|3 noti|4 noti|5 noti|6 noti|7 noti|8 noti|9 noti" data-shown="It-8 noti kollha nkixfu">
+            <div class="strip">
+              <p class="task">X’għandna nagħmlu differenti d-darba li jmiss?</p>
+              <p class="count">It-8 noti kollha nkixfu</p>
+              <button type="button" class="reveal" data-reveal="Ikxef kollox" data-again="Erġa’ aħbihom" hidden>Ikxef kollox</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Nibdew bil-kafè, mhux bil-viti</div><p>Int</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Żewġ persuni fuq il-mejda tal-ħjata</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Iktar dawl fuq wara</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Rokna kwieta</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Kulħadd iġib il-mug tiegħu</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Iktar mugs għall-kafè</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Tabella ikbar għan-numri</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Nibdew siegħa iktar tard</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Ħadd ma jara min qed jikteb fejn</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Min qed iħares?</legend>
+                <label><input type="radio" name="view" value="own" checked>Int</label>
+                <label><input type="radio" name="view" value="others">L-oħrajn</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Waqqaf lill-oħrajn" data-go="Ħalli lill-oħrajn ikomplu" hidden>Waqqaf lill-oħrajn</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Is-server ma jibgħat it-testi moħbija lil ħadd ieħor qabel ma jinkixfu. Min iħaddem is-server jista’ jaqrahom.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Bil-liġi Ewropea f’moħħna.</span> <span>Id-data tiegħek tibqa’ għandek.</span> <span>Ħadd m’għandu bżonn maws.</span></h2>
+            <div>
+              <p>Dak li titlob l-UE dwar il-protezzjoni tad-data u l-aċċessibbiltà jsawwar x’nibnu, u f’liema ordni.</p>
+              <p>Ipprova hawn stess: l-ewwel il-bord mingħajr maws, imbagħad id-drittijiet fuq bord.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Warrab il-maws</h3>
+            <p>Zukumi juri l-istess bord darbtejn: bħala spazju bin-noti u bħala lista. Kull bidla fuq naħa waħda tidher minnufih fuq l-oħra. Fuq it-tnejn tista’ tikteb, tmexxi n-noti u tivvota bit-tastiera.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Bord u lista biex tipprovahom bit-tastiera" data-solved="“Ġib il-muftieħ” lest, fuq il-bord u fil-lista." data-note="Nota, {color}: {text}. Fil-qafas “{frame}”, {n} minn {count}." data-outside="Nota, {color}: {text}. Barra mill-oqfsa." data-selected="{note} Magħżula, it-tasti tal-vleġeġ imexxuha." data-released="{note} M’għadhiex magħżula." data-first="M’hemm xejn magħżul. It-tast tal-ispazju jagħżel in-nota." data-moved="“{text}” issa tinsab fil-qafas “{frame}”." data-writing="Qed tikteb fin-nota. Escape itemm il-kitba." data-added="In-nota żdiedet, ħdejn “{text}”." data-empty="Nota vojta" data-move="Mexxi għal “{frame}”" data-straw="safra" data-sky="blu" data-mint="ħadra" data-lilac="vjola">
+            <div class="goal">
+              <p data-task="Mexxi “Ġib il-muftieħ” għal “Lest”, mingħajr maws.">Mexxi “Ġib il-muftieħ” għal “Lest”, mingħajr maws.</p>
+              <button type="button" class="begin" data-start="Ibda" data-again="Darb’oħra" hidden>Ibda</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Għad irid isir</span></div>
+                <div class="lane done" data-frame="done"><span>Lest</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Issellef 40 siġġu</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Ġib il-muftieħ</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Ipprintja n-numri</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Irriżerva d-depot</span></div>
+              </div>
+              <div class="outline">
+                <h4>Lista</h4>
+                <p id="list-open">Għad irid isir</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Issellef 40 siġġu</li><li>Ġib il-muftieħ</li><li>Ipprintja n-numri</li></ul>
+                <p id="list-done">Lest</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Irriżerva d-depot</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Test għall-qarrejja tal-iskrin</b><p>Agħfas “Ibda”, jew agħfas it-tasti hawn taħt.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>li jmiss</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Spazju</button><span>agħżel</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>mexxi</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>ikteb</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>nota ġdida</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Int tiddeċiedi min jara xiex</h2>
+              <div>
+                <p>Kull bord għandu d-drittijiet tiegħu. Agħżel x’jista’ jagħmel Jonas u ħares lejn l-iskrin tiegħu.</p>
+                <p>L-istorja tal-bord tirreġistra kull bidla fl-aċċess. Ma tirreġistrax min ħadem kemm.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Aċċess għal Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich m’għandux aċċess">Bla aċċess</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich jista’ jara l-bord">Jista’ jara</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich jista’ jikkummenta" checked>Jista’ jikkummenta</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich jista’ jeditja l-bord">Jista’ jeditja</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">X’jara Jonas</p>
+                <div class="window">
+                  <p class="shut">M’għadx għandek aċċess għal dan il-bord.</p>
+                  <div class="open-board">
+                    <p class="title">Jum it-tiswija</p>
+                    <div class="slip straw">Toasters. Dejjem toasters.</div>
+                    <div class="slip sky">Min se jġib l-għodda?</div>
+                    <div class="slip mint">Kafè u kejk</div>
+                    <div class="slip white own">Radju tal-1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> Għad għandi kaxxa tal-għodda oħra.</p>
+                    <p class="only">Tista’ biss tara dan il-bord.</p>
+                    <p class="write">Ikteb kumment</p>
+                    <ul class="toolbar"><li>Nota</li><li>Test</li><li>Forma</li><li>Pinna</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Storja tal-bord</p>
+                <ol data-by="Int, {time}"><li>Jonas Perlich jista’ jikkummenta<span>Int</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Dak li tħassar ma jibqax għal dejjem</h3>
+              <p>Mexxi l-jiem u ara x’jitħassar b’mod definittiv. L-amministraturi jistgħu jqassru xi wħud minn dawn il-perjodi.</p>
+            </div>
+            <div class="keep" data-day="Jum {n}" data-gone="imħassra">
+              <div class="days" hidden>
+                <label for="days">Jiem</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Reġistri tal-bidliet</span><i aria-hidden="true"></i><b>7 ijiem</b></li>
+                <li class="d30" data-days="30"><span>Bordijiet fil-landa taż-żibel</span><i aria-hidden="true"></i><b>30 jum</b></li>
+                <li class="d30" data-days="30"><span>Noti u kummenti mħassra</span><i aria-hidden="true"></i><b>30 jum</b></li>
+                <li class="d30" data-days="30"><span>Verżjonijiet bla isem</span><i aria-hidden="true"></i><b>30 jum</b></li>
+                <li class="d30" data-days="30"><span>Links skaduti u l-mistednin tagħhom</span><i aria-hidden="true"></i><b>30 jum</b></li>
+                <li class="d90" data-days="90"><span>Notifiki</span><i aria-hidden="true"></i><b>90 jum</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>X’jagħmel Zukumi għal dan</h3>
+              <ul><li>Zukumi ma jniżżel xejn minn kumpaniji oħra u m’għandu ebda tracker.</li><li>Il-kursuri u l-preżenza qatt ma jinħażnu. Ħadd ma jista’ jagħmel evalwazzjoni ta’ persuni individwali, lanqas l-amministraturi.</li><li>L-amministraturi jridu jagħtu raġuni qabel ma jiftħu bord ta’ tim li mhumiex parti minnu. L-aċċess idum 60 minuta u jitniżżel fir-reġistru tal-awditjar.</li><li>Il-kitba għandha kuntrast ta’ mill-inqas 4.5:1. Test jiċċekkja kull par kuluri.</li></ul>
+              <p><strong>Il-liġi Ewropea hija l-għan tagħna. Ħadd ma ċċertifika Zukumi.</strong> <a href="#missing">X’għadu nieqes</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Kulħadd jikteb fl-istess ħin, anke fl-istess sentenza.</h2>
+            <div>
+              <p>Bħalissa tliet persuni qed jaħdmu fuq din in-nota. Ikklikkja fit-test u ikteb magħhom: ħadd m’għandu għalfejn jistenna u ebda ittra ma tintilef.</p>
+              <p>Fuq il-bord tara l-kursur ta’ kulħadd bl-isem. Tista’ ssegwi lil xi ħadd, tikkummenta u tirreaġixxi.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Nota għal kulħadd">
+            <div class="same" data-label="Test tan-nota, oħrajn qed jiktbu fiha wkoll" data-start="Is-Sibt| insewwu dak li ġġibu|." data-parts=" mill-10 sal-4| fid-depot il-qadim tat-tramm| Toasters, lampi, anke kaxex tal-mużika.">Is-Sibt mill-10 sal-4 insewwu dak li ġġibu fid-depot il-qadim tat-tramm. Toasters, lampi, anke kaxex tal-mużika.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Irreaġixxi għan-nota" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Saba’ l-kbir ’l fuq</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Qalb</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Iċċelebra</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idea</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Waqqaf lill-oħrajn" data-go="Ħalli lill-oħrajn ikomplu">Waqqaf lill-oħrajn</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Taqa’ l-konnessjoni.</span> <span>Int tkompli tikteb.</span></h2>
+            <div>
+              <p>Bord miftuħ jibqa’ jaħdem mingħajr konnessjoni. Il-bidliet tiegħek jistennew fil-browser u jintbagħtu hekk kif il-konnessjoni terġa’ tiġi.</p>
+              <p>Aqta’ l-konnessjoni, ibdel xi ħaġa fuq in-naħa tiegħek u erġa’ qabbad.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Żewġ skrins bl-istess noti" data-saved="Issejvjat" data-off="Offline" data-counts="Offline, 0 oġġetti għadhom mhux issejvjati|Offline, 1 oġġett għadu mhux issejvjat|Offline, 2 oġġetti għadhom mhux issejvjati|Offline, 3 oġġetti għadhom mhux issejvjati|Offline, 4 oġġetti għadhom mhux issejvjati|Offline, 5 oġġetti għadhom mhux issejvjati|Offline, 6 oġġetti għadhom mhux issejvjati|Offline, 7 oġġetti għadhom mhux issejvjati|Offline, 8 oġġetti għadhom mhux issejvjati|Offline, 9 oġġetti għadhom mhux issejvjati" data-back="Il-konnessjoni qed terġa’ tiġi" data-text="Test tan-nota" data-new="Bozoz għal-lampi|Ħalib|Tazzi tal-karti">
+            <div class="device mine">
+              <p>L-iskrin tiegħek</p>
+              <p class="state" role="status">Issejvjat</p>
+              <ul><li class="straw">Kafè, żewġ pakketti</li><li class="mint">Kejk tal-għajnbaqar, tliet trejs</li><li class="sky">Stann</li></ul>
+              <button type="button" class="more" hidden>Nota ġdida</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Aqta’ l-konnessjoni" data-join="Erġa’ qabbad" hidden>Aqta’ l-konnessjoni</button>
+            </div>
+            <div class="device theirs">
+              <p>L-iskrin ta’ Aylin</p>
+              <p class="state">Issejvjat</p>
+              <ul><li class="straw">Kafè, żewġ pakketti</li><li class="mint">Kejk tal-għajnbaqar, tliet trejs</li><li class="sky">Stann</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Int tmexxi.</span> <span>Zukumi jżomm il-ħin u jgħodd il-voti.</span></h2>
+            <div>
+              <p>Ħejji l-passi ta’ workshop, imbagħad ibdihom wieħed wara l-ieħor: kitba, votazzjoni, preżentazzjoni. It-timer u l-istruzzjonijiet jidhru fuq l-iskrin ta’ kulħadd.</p>
+              <p>Sal-aħħar kulħadd jara biss il-voti tiegħu stess. Zukumi qatt ma juri min ivvota għal xiex.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Votazzjoni biex tipprovaha" data-step="1" data-left="Fadallek {n} minn 3 voti" data-done="{n} minn 4 lesti" data-over="Il-votazzjoni ntemmet." data-votes="0 voti|1 vot|2 voti|3 voti|4 voti|5 voti|6 voti|7 voti|8 voti|9 voti" data-given="Tajt vot, fadallek {n} minn 3." data-taken="Ħadt il-vot lura, fadallek {n} minn 3." data-none="M’għadx fadallek voti." data-winner="Il-votazzjoni ntemmet. Fl-ewwel post: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Istruzzjonijiet</li><li>Votazzjoni</li><li>Klassifika</li></ol>
+              <p class="question">X’se nsewwu l-ewwel?</p>
+              <div class="clock">
+                <p class="spoken">Ħin li fadal</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Pawża" data-go="Kompli">Pawża</button>
+                <button type="button" class="longer">+1 minuta</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Kulħadd għandu tliet voti, mhux iktar minn wieħed għal kull nota.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Il-kaxxa tal-mużika</span></li>
+                <li class="sky"><span>Il-magna tal-kafè</span></li>
+                <li class="mint"><span>Tliet roti</span></li>
+                <li class="lilac"><span>Ir-radju tal-1974</span></li>
+                <li class="salmon"><span>Par jeans</span></li>
+                <li class="straw"><span>L-arloġġ tan-nanna</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Ibda l-votazzjoni" data-end="Temm il-votazzjoni" data-again="Ibda mill-ġdid" hidden>Ibda l-votazzjoni</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Proġett sħiħ joqgħod fuq bord wieħed</h2>
+            <div>
+              <p>Iġbor, issortja, iddeċiedi u qassam il-kompiti mingħajr ma tbiddel l-għodda. Bord jesa’ 20,000 oġġett.</p>
+              <p>Dan huwa bord veru. Agħżel x’tixtieq tara.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Proġett sħiħ joqgħod fuq bord wieħed" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Noti, flowchart, kompiti, tabella u mappa mentali għal jum wieħed ta’ tiswija, kollha ħdejn xulxin.">Il-bord kollu</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Ikteb, ikkummenta u dawwar ċirku bil-pinna ma’ dak li jmur flimkien.">Noti</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Il-konnetturi jibqgħu mqabbda meta tmexxi forma.">Flowchart</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Il-karti għandhom skadenza u persuna li tieħu ħsiebhom. Jonas għadu kemm għażel waħda.">Bord Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Forom f’qafas isiru pjanta tad-depot. Lotte qed tipponta lejn l-ispazju vojt.">Pjanta tal-post</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Ir-ringieli u l-kolonni jistgħu jitmexxew, u diversi persuni jiktbu fiċ-ċelloli.">Tabella</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="B’Tab iżżid suġġett, b’Enter iżżid ieħor ħdejh.">Mappa mentali</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Bord f’Zukumi bl-isem Jum it-tiswija: noti adeżivi b’affarijiet li jridu jissewwew, flowchart, bord Kanban, pjanta tal-post, tabella u mappa mentali. Fuqu hemm il-kursuri ta’ tliet persuni oħra.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Jum it-tiswija</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Is-Sibt 16 ta’ Jannar, mill-10 sal-4, fid-depot il-qadim tat-tramm</span></div>
+                <div class="part at-2 heading"><span class="f-18">X’se jġibu n-nies</span></div>
+                <div class="part at-3 paper straw"><span class="f-24">Toasters. Dejjem toasters.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-20">Il-lampa bil-kuntatt laxk</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-17">Kaxxa tal-mużika li ddoqq bil-mod wisq</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-22">Jeans imqatta’ fl-irkoppa</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-26">Radju tal-1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-20">Roti, imma pancers biss</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">L-arloġġ tan-nanna. Huwa itwal minni</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Min jaf isewwi dawn?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Kif jimxi l-jum</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Ħu numru</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Għid x’inhu mkisser</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Jista’ jissewwa?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Insewwuh flimkien</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Nippruvawh</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Kaxxa tal-ispare parts</span></div>
+                <div class="part at-20 caption"><span class="f-11">iva</span></div>
+                <div class="part at-21 caption"><span class="f-11">le</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Qabel is-Sibt</span></div>
+                <div class="part at-23 column"><span class="f-11">Għad irid isir</span></div>
+                <div class="part at-24 column"><span class="f-11">Qed isir</span></div>
+                <div class="part at-25 column"><span class="f-11">Lest</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Issellef 40 siġġu mill-iskola</span><small>08 Jan 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Ipprintja n-numri</span><small>14 Jan 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Issortja l-kaxxa tal-viti</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Sib it-tieni magna tal-ħjata</span><small>12 Jan 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Ġib il-muftieħ tad-depot</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Depot, pjan terran</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Elettriku</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Injam</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Ħjata</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Roti</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Kafè u kejk</span></div>
+                <div class="part at-39 box white"><span class="f-13">Bieb</span></div>
+                <div class="part at-40 heading"><span class="f-18">Fuq il-bank</span></div>
+                <div class="part at-41 table-part"><span class="f-11">X’hemm</span><span class="f-11">Kemm</span><span class="f-11">Min</span><span class="f-11">Soppa</span><span class="f-11">2 borom</span><span class="f-11">Lotte</span><span class="f-11">Kejk tal-għajnbaqar</span><span class="f-11">3 trejs</span><span class="f-11">Jonas</span><span class="f-11">Kafè</span><span class="f-11">sakemm jispiċċa</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Ġonna żgħar</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Bil-fomm</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Għarraf lin-nies</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Posters</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Gazzetta lokali</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Taraġ tal-flats</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Vetrina tal-forn</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Jum it-tiswija</b><small>Personali</small></span><small>Issejvjat</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Int</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Workshop</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Aqsam</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Agħżel</span></span><span class="tool"><i></i><span class="f-12">Nota</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Test</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Forma</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Konnettur</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Pinna</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Kumment</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Iktar</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Noti, flowchart, kompiti, tabella u mappa mentali għal jum wieħed ta’ tiswija, kollha ħdejn xulxin.</p><p class="small">Bord ta’ eżempju “Jum it-tiswija”</p></figcaption>
+          </figure>
+          <h3 class="more-title">X’iktar fih</h3>
+          <dl class="also">
+            <div><dt>Verżjonijiet</dt><dd>Erġa’ lura għal stat preċedenti tal-bord.</dd></div>
+            <div><dt>Tiftix</dt><dd>Sib test fuq il-bord jew fil-bordijiet kollha tiegħek.</dd></div>
+            <div><dt>Esportazzjoni</dt><dd>Ħu x-xogħol tiegħek miegħek bħala PDF, PNG, SVG, CSV jew fajl tal-bord.</dd></div>
+            <div><dt>Mudelli</dt><dd>Ibda b’bord lest jew issejvja l-bord tiegħek bħala mudell.</dd></div>
+            <div><dt>Preżentazzjoni</dt><dd>Kull qafas isir slide, u l-oħrajn isegwu.</dd></div>
+            <div><dt>Mistednin</dt><dd>Stieden lin-nies b’link li tista’ tirrevoka.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>Ma tħallas xejn.</span> <span>Tibqa’ indipendenti.</span></h2>
+          <div>
+            <p>Zukumi huwa b’sors miftuħ taħt il-liċenzja Apache-2.0. Tista’ tużah, tibdlu u tgħaddih lil ħaddieħor, anke għal skopijiet kummerċjali.</p>
+            <p>Zukumi tħaddmu int stess. L-ebda fornitur ma jista’ jitfih, jgħolli l-prezz jew iħares ġol-bordijiet tiegħek.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>X’għadu nieqes</h2>
+            <div>
+              <p><strong>Għalissa tħaddimx Zukumi fuq network jew b’data vera.</strong></p>
+              <ul>
+                <li>Zukumi jaħdem biss fuq il-kompjuter tiegħek, għadu mhux fuq server għal oħrajn.</li>
+                <li>M’hemmx login veru, tagħżel persuna vvintata.</li>
+                <li>Il-kontijiet jistgħu jiġu mblukkati, iżda mhux imħassra.</li>
+                <li>Is-sigurtà ċċekkjawha aġenti tal-IA, iżda għadu ma ċċekkjaha l-ebda espert uman.</li>
+                <li>Għadu ħadd ma pprovah bl-idejn f’Safari, b’qarrej tal-iskrin veru jew fuq tablet.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Il-problemi magħrufa kollha (bl-Ingliż)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Ibda u ħu sehem</h2>
+          <div>
+            <p>Għandek bżonn Git u Docker b’Docker Compose. Imbagħad tliet kmandi huma biżżejjed.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">It-tliet kmandi fuq GitHub (bl-Ingliż)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Irrapporta problema jew issuġġerixxi xi ħaġa</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Ħejji l-proġett u ibdel il-kodiċi</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Irrapporta vulnerabbiltà b’mod kunfidenzjali</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi huwa ppubblikat taħt il-liċenzja <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>It-tipa hija Figtree, taħt il-liċenzja <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Bil-Ġappuniż, zu tfisser tpinġija u kumi tfisser grupp. Mit-tnejn għamilna Zukumi.</p>
+          <p>It-testi u l-istampi ta’ dan is-sit web saru bl-IA, u anke t-traduzzjoni.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Avviż legali (Ingliż)</a></li>
+          <li><a href="../privacy/" hreflang="en">Privatezza (Ingliż)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

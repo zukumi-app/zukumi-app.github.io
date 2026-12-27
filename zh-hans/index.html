@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" id="zh-Hans" data-letters="system high">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi：开源在线白板</title>
+    <link rel="canonical" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="多人同时在同一块白板上书写。免费、开源，并以欧洲法律为重点。">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi：开源在线白板">
+    <meta property="og:description" content="多人同时在同一块白板上书写。免费、开源，并以欧洲法律为重点。">
+    <meta property="og:url" content="https://zukumi.app/zh-hans/">
+    <meta property="og:locale" content="zh-Hans">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="一块深蓝绿色的白板，上面有便签和三个人的光标，旁边是标志和英文字样：An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../zh-hans/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>章节</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="章节">
+        <ul>
+          <li><a href="#hidden">隐藏环节</a></li>
+          <li><a href="#law">欧盟法律</a></li>
+          <li><a href="#together">协作</a></li>
+          <li><a href="#offline">离线</a></li>
+          <li><a href="#workshop">工作坊</a></li>
+          <li><a href="#everything">白板内容</a></li>
+          <li><a href="#free">免费</a></li>
+          <li><a href="#missing">还缺什么</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="语言">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>简体中文</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans" aria-current="page">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">本页由机器翻译，还没有母语人士读过。目前 Zukumi 本身只有英文版和德文版。 <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>面向团队的在线白板。 <span>免费且开源。</span> <span>数据存放在哪里，由您决定。</span></h1>
+          <p>收集想法、制定计划、举办工作坊，所有人同时在同一块白板上进行。</p>
+          <p>我们以欧洲法律为重点，首先是数据保护和无障碍。</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">在 GitHub 上查看</a>
+            <a class="button quiet" href="#start">如何开始</a>
+          </p>
+          <p class="small">版本 0.1.0 仅供试用。<a href="#missing">还缺什么</a></p>
+        </div>
+        <div class="play" role="group" aria-label="可试用的演示白板" data-text="便签文字" data-move="移动便签，也可使用方向键" data-moved="便签已移动" data-typed="1974 年的收音机|膝盖破洞的牛仔裤">
+          <div class="frame" aria-hidden="true"><span>周六之前</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="移动便签，也可使用方向键"></button><div class="text">烤面包机，总是烤面包机。</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="移动便签，也可使用方向键"></button><div class="text">转得太慢的八音盒</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="移动便签，也可使用方向键"></button><div class="text">谁带工具？</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="移动便签，也可使用方向键"></button><div class="text">咖啡和蛋糕</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="移动便签，也可使用方向键"></button><div class="text">再找一台缝纫机</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="移动便签，也可使用方向键"></button><div class="text">1974 年的收音机</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>新建便签</button>
+          <button type="button" class="pause" data-pause="让其他人暂停" data-go="让其他人继续">让其他人暂停</button>
+          <button type="button" class="depth" aria-pressed="true">3D 便签</button>
+          <p>试一试：拖动便签，在上面写字。这只是演示，任何内容都不会离开您的浏览器。</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2>先各自书写，再一起看全部内容。</h2>
+            <div>
+              <p>这样，想法就不会跟着最先动笔或嗓门最大的人走。在隐藏环节中，其他人只能看到您便签的背面，直到所有便签一起揭晓。</p>
+              <p>之后便签上是否显示姓名，由您决定。在匿名环节中，Zukumi 不会存储谁写了什么。</p>
+            </div>
+          </div>
+          <div class="round" data-own="您的便签" data-hidden="隐藏的便签" data-counts="0 张便签|1 张便签|2 张便签|3 张便签|4 张便签|5 张便签|6 张便签|7 张便签|8 张便签|9 张便签" data-shown="8 张已全部揭晓">
+            <div class="strip">
+              <p class="task">下次我们要改变哪些做法？</p>
+              <p class="count">8 张已全部揭晓</p>
+              <button type="button" class="reveal" data-reveal="全部揭晓" data-again="重新隐藏" hidden>全部揭晓</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">先喝咖啡，再拧螺丝</div><p>您</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">缝纫桌安排两个人</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">后面的灯再亮些</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">留一个安静的角落</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">自带杯子</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">多备些咖啡杯</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">号码指示牌做大一点</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">晚一小时开始</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>没有人能看到谁在哪里书写</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>谁在看？</legend>
+                <label><input type="radio" name="view" value="own" checked>您</label>
+                <label><input type="radio" name="view" value="others">其他人</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="让其他人暂停" data-go="让其他人继续" hidden>让其他人暂停</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">揭晓之前，服务器不会把隐藏的文字发送给其他任何人。但运行服务器的人可以读到这些文字。</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>以欧洲法律为重点。</span> <span>您的数据留在您手中。</span> <span>没有鼠标也能用。</span></h2>
+            <div>
+              <p>欧盟对数据保护和无障碍的要求，影响着我们开发什么，以及先开发什么。</p>
+              <p>就在这里试一试：先只用键盘操作白板，再设置白板的权限。</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>把鼠标放到一边</h3>
+            <p>Zukumi 以两种方式显示同一块白板：带便签的画布和列表。在一边所做的更改会立即出现在另一边。在两边都可以用键盘输入文字、移动便签和投票。</p>
+          </div>
+          <div class="desk" role="group" aria-label="可用键盘试用的白板和列表" data-solved="“取钥匙”已完成，白板和列表中都是如此。" data-note="便签，{color}：{text}。位于“{frame}”，第 {n} 张，共 {count} 张。" data-outside="便签，{color}：{text}。位于画框之外。" data-selected="{note}已选择，可用方向键移动。" data-released="{note}已取消选择。" data-first="尚未选择任何内容。按空格键选择便签。" data-moved="“{text}”现在位于“{frame}”。" data-writing="正在便签中输入文字。按 Esc 键结束。" data-added="已添加便签，位于“{text}”旁边。" data-empty="空便签" data-move="移到“{frame}”" data-straw="黄色" data-sky="蓝色" data-mint="绿色" data-lilac="紫色">
+            <div class="goal">
+              <p data-task="不用鼠标，把“取钥匙”移到“已完成”。">不用鼠标，把“取钥匙”移到“已完成”。</p>
+              <button type="button" class="begin" data-start="开始" data-again="再来一次" hidden>开始</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>待办</span></div>
+                <div class="lane done" data-frame="done"><span>已完成</span></div>
+                <div class="slip straw" data-id="b"><span class="words">借 40 把椅子</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">取钥匙</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">打印号码牌</span></div>
+                <div class="slip mint" data-id="d"><span class="words">预订电车库</span></div>
+              </div>
+              <div class="outline">
+                <h4>列表</h4>
+                <p id="list-open">待办</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>借 40 把椅子</li><li>取钥匙</li><li>打印号码牌</li></ul>
+                <p id="list-done">已完成</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>预订电车库</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>供屏幕阅读器朗读的文字</b><p>请按“开始”，或按下方所列的按键。</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>下一个</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">空格</button><span>选择</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>移动</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>输入</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>新建便签</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>谁能看到什么，由您决定</h2>
+              <div>
+                <p>每块白板都有各自的权限。选择 Jonas 可以做什么，再看看他的屏幕。</p>
+                <p>白板的历史记录会记下访问权限的每次更改，但不会记录谁做了多少工作。</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Jonas Perlich 的访问权限</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich 无访问权限">无访问权限</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich 可查看白板">可查看</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich 可评论" checked>可评论</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich 可编辑白板">可编辑</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Jonas 看到的内容</p>
+                <div class="window">
+                  <p class="shut">您已无权访问此白板。</p>
+                  <div class="open-board">
+                    <p class="title">维修日</p>
+                    <div class="slip straw">烤面包机，总是烤面包机。</div>
+                    <div class="slip sky">谁带工具？</div>
+                    <div class="slip mint">咖啡和蛋糕</div>
+                    <div class="slip white own">1974 年的收音机</div>
+                    <p class="remark"><b>Jonas Perlich</b> 我这里还有一个工具箱。</p>
+                    <p class="only">您只能查看此白板。</p>
+                    <p class="write">写评论</p>
+                    <ul class="toolbar"><li>便签</li><li>文字</li><li>形状</li><li>画笔</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>白板的历史记录</p>
+                <ol data-by="您，{time}"><li>Jonas Perlich 可评论<span>您</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>删除的内容不会永久保留</h3>
+              <p>拖动滑块调整天数，看看哪些内容已被彻底删除。部分保留期限可由管理员缩短。</p>
+            </div>
+            <div class="keep" data-day="第 {n} 天" data-gone="已彻底删除">
+              <div class="days" hidden>
+                <label for="days">天数</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>更改记录</span><i aria-hidden="true"></i><b>7 天</b></li>
+                <li class="d30" data-days="30"><span>回收站中的白板</span><i aria-hidden="true"></i><b>30 天</b></li>
+                <li class="d30" data-days="30"><span>已删除的便签和评论</span><i aria-hidden="true"></i><b>30 天</b></li>
+                <li class="d30" data-days="30"><span>未命名的版本</span><i aria-hidden="true"></i><b>30 天</b></li>
+                <li class="d30" data-days="30"><span>已过期的链接及其访客</span><i aria-hidden="true"></i><b>30 天</b></li>
+                <li class="d90" data-days="90"><span>通知</span><i aria-hidden="true"></i><b>90 天</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Zukumi 为此做了什么</h3>
+              <ul><li>Zukumi 不从其他公司加载任何内容，也没有跟踪器。</li><li>光标和在线状态从不存储。任何人都无法对个人进行单独分析，管理员也不行。</li><li>管理员若要打开其他团队的白板，而自己不是该团队的成员，必须先说明理由。此次访问限时 60 分钟，并会记入审计日志。</li><li>文字的对比度至少为 4.5:1。有一项测试会检查每一对颜色。</li></ul>
+              <p><strong>符合欧洲法律是我们的目标。Zukumi 没有经过任何机构认证。</strong> <a href="#missing">还缺什么</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>所有人同时书写，甚至在同一句话里。</h2>
+            <div>
+              <p>现在有三个人正在编辑这张便签。点击文字，一起来写，谁都不用等待，一个字也不会丢失。</p>
+              <p>在白板上，您能看到每个人的光标和姓名。您可以跟随他人、发表评论和作出回应。</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="大家共用的便签">
+            <div class="same" data-label="便签文字，其他人也在其中书写" data-start="周六|，我们|修理您带来的东西。" data-parts="上午 10 点到下午 4 点|在老电车库|烤面包机、灯具，连八音盒也修。">周六上午 10 点到下午 4 点，我们在老电车库修理您带来的东西。烤面包机、灯具，连八音盒也修。</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="对便签作出回应" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">点赞</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">爱心</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">庆祝</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">想法</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="让其他人暂停" data-go="让其他人继续">让其他人暂停</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2>连接断了，您也可以接着写。</h2>
+            <div>
+              <p>已打开的白板在没有网络连接时仍可使用。您的更改会暂存在浏览器中，连接恢复后立即发送。</p>
+              <p>断开连接，在您这边做些更改，然后重新连接。</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="显示相同便签的两个屏幕" data-saved="已保存" data-off="离线" data-counts="离线，0 个对象尚未保存|离线，1 个对象尚未保存|离线，2 个对象尚未保存|离线，3 个对象尚未保存|离线，4 个对象尚未保存|离线，5 个对象尚未保存|离线，6 个对象尚未保存|离线，7 个对象尚未保存|离线，8 个对象尚未保存|离线，9 个对象尚未保存" data-back="正在重新连接" data-text="便签文字" data-new="修灯用的灯泡|牛奶|纸杯">
+            <div class="device mine">
+              <p>您的屏幕</p>
+              <p class="state" role="status">已保存</p>
+              <ul><li class="straw">咖啡，两包</li><li class="mint">李子蛋糕，三盘</li><li class="sky">焊锡</li></ul>
+              <button type="button" class="more" hidden>新建便签</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="断开连接" data-join="重新连接" hidden>断开连接</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylin 的屏幕</p>
+              <p class="state">已保存</p>
+              <ul><li class="straw">咖啡，两包</li><li class="mint">李子蛋糕，三盘</li><li class="sky">焊锡</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2>您来主持，Zukumi 负责计时和计票。</h2>
+            <div>
+              <p>先准备好工作坊的各个步骤，再逐一开始：书写、投票、演示。计时器和任务说明会显示在每个人的屏幕上。</p>
+              <p>投票结束前，每个人只能看到自己投的票。Zukumi 从不显示谁把票投给了哪一项。</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="可试用的投票" data-step="1" data-left="还剩 {n} 票，共 3 票" data-done="{n} 人已完成，共 4 人" data-over="投票已结束。" data-votes="0 票|1 票|2 票|3 票|4 票|5 票|6 票|7 票|8 票|9 票" data-given="已投票，还剩 {n} 票，共 3 票。" data-taken="已撤回投票，还剩 {n} 票，共 3 票。" data-none="您的票已用完。" data-winner="投票已结束。得票最多的是：{text}，{votes}。">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">任务说明</li><li>投票</li><li>排名</li></ol>
+              <p class="question">我们先修什么？</p>
+              <div class="clock">
+                <p class="spoken">剩余时间</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="暂停" data-go="继续">暂停</button>
+                <button type="button" class="longer">+1 分钟</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>每人三票，每张便签最多投一票。</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>八音盒</span></li>
+                <li class="sky"><span>咖啡机</span></li>
+                <li class="mint"><span>三辆自行车</span></li>
+                <li class="lilac"><span>1974 年的收音机</span></li>
+                <li class="salmon"><span>一条牛仔裤</span></li>
+                <li class="straw"><span>奶奶的钟</span></li>
+              </ul>
+              <button type="button" class="next" data-start="开始投票" data-end="结束投票" data-again="从头开始" hidden>开始投票</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>一块白板，容得下整个项目</h2>
+            <div>
+              <p>收集、整理、决定、分配任务，无需更换工具。一块白板可容纳 20,000 个对象。</p>
+              <p>这是一块真实的白板。选择您想看的部分。</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="一块白板，容得下整个项目" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="为维修日准备的便签、流程图、任务、表格和思维导图，并排放在一起。">整块白板</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="书写、评论，并用画笔把相互关联的内容圈在一起。">便签</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="移动形状时，连接线始终与它相连。">流程图</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="卡片有截止日期和负责人。Jonas 刚刚选择了一张。">Kanban 看板</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="画框中的形状组成了电车库的平面图。Lotte 正指着空位。">平面图</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="行和列都可以移动，多人可以在单元格中书写。">表格</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="按 Tab 键添加下级主题，按 Enter 键添加同级主题。">思维导图</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Zukumi 中一块名为“维修日”的白板：写有待修物品的便签、流程图、Kanban 看板、平面图、表格和思维导图。上面还有另外三个人的光标。">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-42">维修日</span></div>
+                <div class="part at-1 subtitle"><span class="f-14">1 月 16 日（周六）10:00—16:00，老电车库</span></div>
+                <div class="part at-2 heading"><span class="f-16">大家会带什么来</span></div>
+                <div class="part at-3 paper straw"><span class="f-20">烤面包机，总是烤面包机。</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-26">接触不良的灯</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-26">转得太慢的八音盒</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-26">膝盖破洞的牛仔裤</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-26">1974 年的收音机</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-26">自行车，但只补胎</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-20">奶奶的落地钟，比我还高</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">谁会修这些？</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-16">活动流程</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">取号</span></div>
+                <div class="part at-15 box mist"><span class="f-12">说明哪里坏了</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">还能修吗？</span></div>
+                <div class="part at-17 box mint"><span class="f-12">一起修理</span></div>
+                <div class="part at-18 box mint"><span class="f-12">试用一下</span></div>
+                <div class="part at-19 box sand"><span class="f-12">备件箱</span></div>
+                <div class="part at-20 caption"><span class="f-10">能</span></div>
+                <div class="part at-21 caption"><span class="f-10">不能</span></div>
+                <div class="part at-22 kanban"><span class="f-11">周六之前</span></div>
+                <div class="part at-23 column"><span class="f-10">待办</span></div>
+                <div class="part at-24 column"><span class="f-10">进行中</span></div>
+                <div class="part at-25 column"><span class="f-10">已完成</span></div>
+                <div class="part at-26 card straw"><span class="f-11">向学校借 40 把椅子</span><small>2027年1月8日<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">打印号码牌</span><small>2027年1月14日</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">整理螺丝箱</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">再找一台缝纫机</span><small>2027年1月12日<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">取电车库的钥匙</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-12">电车库，一层</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">电器</span></div>
+                <div class="part at-35 box sand"><span class="f-13">木工</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">缝纫</span></div>
+                <div class="part at-37 box sky"><span class="f-13">自行车</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">咖啡和蛋糕</span></div>
+                <div class="part at-39 box white"><span class="f-13">门</span></div>
+                <div class="part at-40 heading"><span class="f-16">餐台</span></div>
+                <div class="part at-41 table-part"><span class="f-11">品名</span><span class="f-11">数量</span><span class="f-11">负责人</span><span class="f-11">汤</span><span class="f-11">2 锅</span><span class="f-11">Lotte</span><span class="f-11">李子蛋糕</span><span class="f-11">3 盘</span><span class="f-11">Jonas</span><span class="f-11">咖啡</span><span class="f-11">喝完为止</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">市民农园</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">口口相传</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">通知大家</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">海报</span></div>
+                <div class="part at-46 topic green"><span class="f-11">社区报纸</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">楼道</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">面包店橱窗</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>维修日</b><small>个人</small></span><small>已保存</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>您</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>工作坊</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>分享</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-10">选择</span></span><span class="tool"><i></i><span class="f-10">便签</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-10">文字</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-10">形状</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-10">连接线</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-10">画笔</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-10">评论</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-10">更多</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">为维修日准备的便签、流程图、任务、表格和思维导图，并排放在一起。</p><p class="small">示例白板“维修日”</p></figcaption>
+          </figure>
+          <h3 class="more-title">还有哪些功能</h3>
+          <dl class="also">
+            <div><dt>版本</dt><dd>将白板恢复到较早的状态。</dd></div>
+            <div><dt>搜索</dt><dd>在当前白板或您的所有白板中查找文字。</dd></div>
+            <div><dt>导出</dt><dd>将您的成果导出为 PDF、PNG、SVG、CSV 或白板文件。</dd></div>
+            <div><dt>模板</dt><dd>从现成的白板开始，或将自己的白板保存为模板。</dd></div>
+            <div><dt>演示</dt><dd>每个画框变成一张幻灯片，其他人跟随观看。</dd></div>
+            <div><dt>访客</dt><dd>通过可以撤销的链接邀请他人。</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2>无需付费，也不受制于人。</h2>
+          <div>
+            <p>Zukumi 是采用 Apache-2.0 许可证的开源软件。您可以使用、修改和分发，商业用途也不例外。</p>
+            <p>Zukumi 由您自己运行。没有任何供应商能关停它、提高价格或查看您的白板。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>还缺什么</h2>
+            <div>
+              <p><strong>目前请勿在网络中运行 Zukumi，也请勿将它用于真实数据。</strong></p>
+              <ul>
+                <li>Zukumi 目前只能在您自己的电脑上运行，还不能在服务器上供他人使用。</li>
+                <li>没有真正的登录功能，您选择的是一个虚构的人物。</li>
+                <li>账号可以锁定，但不能删除。</li>
+                <li>AI 智能体检查过安全性，但还没有人类专家检查过。</li>
+                <li>还没有人在 Safari 中、在平板电脑上或配合真正的屏幕阅读器亲手试用过。</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">所有已知问题（英文）</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>开始使用，参与其中</h2>
+          <div>
+            <p>您需要 Git 以及带有 Docker Compose 的 Docker。之后只需三条命令。</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">GitHub 上的三条命令（英文）</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">报告问题或提出建议</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">搭建项目并修改代码</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">私下报告安全漏洞</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi 采用 <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a> 许可证。</p>
+          <p>字体为 Figtree，采用 <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a> 许可。</p>
+          <p>在日语中，Zu 意为“图”，kumi 意为“组”。我们把两者合在一起，便有了 Zukumi。</p>
+          <p>本网站的文字和图片是用 AI 制作的，翻译也是。</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">法律声明 (英语)</a></li>
+          <li><a href="../privacy/" hreflang="en">隐私声明 (英语)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

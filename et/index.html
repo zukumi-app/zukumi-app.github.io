@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="et" dir="ltr" id="et" data-letters="figtree">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi, avatud lähtekoodiga veebitahvel</title>
+    <link rel="canonical" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="Veebitahvel, millele saab korraga kirjutada mitu inimest. Tasuta, avatud lähtekoodiga ja loodud Euroopa õigust silmas pidades.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi, avatud lähtekoodiga veebitahvel">
+    <meta property="og:description" content="Veebitahvel, millele saab korraga kirjutada mitu inimest. Tasuta, avatud lähtekoodiga ja loodud Euroopa õigust silmas pidades.">
+    <meta property="og:url" content="https://zukumi.app/et/">
+    <meta property="og:locale" content="et">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sinakasroheline tahvel kleepmärkmete ja kolme inimese kursoritega, kõrval logo ja ingliskeelne tekst: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../et/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>Peatükid</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="Peatükid">
+        <ul>
+          <li><a href="#hidden">Varjatud voor</a></li>
+          <li><a href="#law">EL-i õigus</a></li>
+          <li><a href="#together">Koos</a></li>
+          <li><a href="#offline">Ühenduseta</a></li>
+          <li><a href="#workshop">Töötuba</a></li>
+          <li><a href="#everything">Tahvlil</a></li>
+          <li><a href="#free">Tasuta</a></li>
+          <li><a href="#missing">Mis on veel puudu</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Keel">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>Eesti</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et" aria-current="page">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">Selle lehe on tõlkinud masin ja ükski eesti emakeelega inimene ei ole seda veel lugenud. Zukumi ise on seni ainult inglise ja saksa keeles. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>Veebitahvel meeskondadele. <span>Tasuta ja avatud lähtekoodiga.</span> <span>Teie otsustate, kus teie andmeid hoitakse.</span></h1>
+          <p>Koguge ideid, plaanige ja viige läbi töötube koos teistega, kõik korraga samal tahvlil.</p>
+          <p>Keskendume Euroopa õigusele, kõigepealt andmekaitsele ja ligipääsetavusele.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">Vaata GitHubis</a>
+            <a class="button quiet" href="#start">Kuidas alustada</a>
+          </p>
+          <p class="small">Versioon 0.1.0 on mõeldud proovimiseks. <a href="#missing">Mis on veel puudu</a></p>
+        </div>
+        <div class="play" role="group" aria-label="Demotahvel proovimiseks" data-text="Märkme tekst" data-move="Teisalda märge, ka nooleklahvidega" data-moved="Märge teisaldatud" data-typed="1974. aasta raadio|Teksad, põlv katki">
+          <div class="frame" aria-hidden="true"><span>Enne laupäeva</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="Teisalda märge, ka nooleklahvidega"></button><div class="text">Röstrid. Aina röstrid.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="Teisalda märge, ka nooleklahvidega"></button><div class="text">Mängutoos, mis mängib liiga aeglaselt</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="Teisalda märge, ka nooleklahvidega"></button><div class="text">Kes toob tööriistad?</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="Teisalda märge, ka nooleklahvidega"></button><div class="text">Kohv ja kook</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="Teisalda märge, ka nooleklahvidega"></button><div class="text">Leia teine õmblusmasin</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="Teisalda märge, ka nooleklahvidega"></button><div class="text">1974. aasta raadio</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>Uus märge</button>
+          <button type="button" class="pause" data-pause="Peata teised" data-go="Lase teistel jätkata">Peata teised</button>
+          <button type="button" class="depth" aria-pressed="true">3D-märkmed</button>
+          <p>Proovige järele: lohistage märkmeid ja kirjutage neisse. See on demo, teie brauserist ei liigu midagi välja.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Kõigepealt kirjutab igaüks omaette.</span> <span>Siis näevad kõik kõike.</span></h2>
+            <div>
+              <p>Nii ei joondu ideed selle järgi, kes kirjutab esimesena või räägib kõige valjemini. Varjatud voorus näevad teised teie märkmest ainult tagakülge, kuni kõik märkmed korraga avaldatakse.</p>
+              <p>Teie otsustate, kas märkmetel on pärast nimed. Anonüümses voorus ei salvesta Zukumi, kes mida kirjutas.</p>
+            </div>
+          </div>
+          <div class="round" data-own="Teie märge" data-hidden="Varjatud märge" data-counts="0 märget|1 märge|2 märget|3 märget|4 märget|5 märget|6 märget|7 märget|8 märget|9 märget" data-shown="Kõik 8 avaldatud">
+            <div class="strip">
+              <p class="task">Mida teeme järgmisel korral teisiti?</p>
+              <p class="count">Kõik 8 avaldatud</p>
+              <button type="button" class="reveal" data-reveal="Avalda kõik" data-again="Varja uuesti" hidden>Avalda kõik</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">Alustada kohvist, mitte kruvidest</div><p>Teie</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">Kaks inimest õmbluslaua taha</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">Tagaossa rohkem valgust</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">Üks vaikne nurk</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">Oma kruus kaasa</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Rohkem kruuse kohvi jaoks</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">Suurem silt numbrite jaoks</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">Alustada tund aega hiljem</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>Keegi ei näe, kes kuhu kirjutab</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>Kes vaatab?</legend>
+                <label><input type="radio" name="view" value="own" checked>Teie</label>
+                <label><input type="radio" name="view" value="others">Teised</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="Peata teised" data-go="Lase teistel jätkata" hidden>Peata teised</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">Enne avaldamist ei saada server varjatud tekste kellelegi teisele. Serveri haldaja saab neid lugeda.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>Euroopa õigust silmas pidades.</span> <span>Teie andmed jäävad teie kätte.</span> <span>Hiirt pole kellelgi vaja.</span></h2>
+            <div>
+              <p>EL-i nõuded andmekaitsele ja ligipääsetavusele mõjutavad seda, mida me loome ja mis järjekorras.</p>
+              <p>Proovige kohe siinsamas: kõigepealt tahvlit ilma hiireta, siis tahvli õigusi.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>Pange hiir kõrvale</h3>
+            <p>Zukumi näitab sama tahvlit kahel viisil: märkmetega pinnana ja loendina. Ühel poolel tehtud muudatus on kohe näha ka teisel. Mõlemal saate klaviatuuriga kirjutada, märkmeid teisaldada ja hääletada.</p>
+          </div>
+          <div class="desk" role="group" aria-label="Tahvel ja loend klaviatuuriga proovimiseks" data-solved="„Too võti ära“ on tehtud, nii tahvlil kui ka loendis." data-note="Märge, {color}: {text}. Raamis „{frame}“, {n}. märge, kokku {count}." data-outside="Märge, {color}: {text}. Väljaspool raame." data-selected="{note} Valitud, nooleklahvid teisaldavad seda." data-released="{note} Pole enam valitud." data-first="Midagi pole valitud. Tühikuklahv valib märkme." data-moved="„{text}“ on nüüd raamis „{frame}“." data-writing="Kirjutate märkmesse. Escape lõpetab kirjutamise." data-added="Märge lisatud, selle kõrval on „{text}“." data-empty="Tühi märge" data-move="Teisalda raami „{frame}“" data-straw="kollane" data-sky="sinine" data-mint="roheline" data-lilac="lilla">
+            <div class="goal">
+              <p data-task="Viige „Too võti ära“ raami „Tehtud“, ilma hiireta.">Viige „Too võti ära“ raami „Tehtud“, ilma hiireta.</p>
+              <button type="button" class="begin" data-start="Alusta" data-again="Veel kord" hidden>Alusta</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>Teha</span></div>
+                <div class="lane done" data-frame="done"><span>Tehtud</span></div>
+                <div class="slip straw" data-id="b"><span class="words">Laena 40 tooli</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">Too võti ära</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">Prindi numbrid</span></div>
+                <div class="slip mint" data-id="d"><span class="words">Broneeri depoo</span></div>
+              </div>
+              <div class="outline">
+                <h4>Loend</h4>
+                <p id="list-open">Teha</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>Laena 40 tooli</li><li>Too võti ära</li><li>Prindi numbrid</li></ul>
+                <p id="list-done">Tehtud</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>Broneeri depoo</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>Tekst ekraanilugejale</b><p>Vajutage „Alusta“ või allolevaid klahve.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>edasi</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">Tühik</button><span>vali</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>teisalda</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>kirjuta</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>uus märge</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>Teie otsustate, kes mida näeb</h2>
+              <div>
+                <p>Igal tahvlil on oma õigused. Valige, mida Jonas teha tohib, ja vaadake tema ekraani.</p>
+                <p>Tahvli ajalukku märgitakse iga juurdepääsu muudatus. Seda, kes kui palju töötas, sinna ei märgita.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>Juurdepääs: Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="Jonas Perlich ei pääse tahvlile">Juurdepääs puudub</label>
+                <label><input type="radio" name="right" value="view" data-history="Jonas Perlich saab tahvlit vaadata">Saab vaadata</label>
+                <label><input type="radio" name="right" value="comment" data-history="Jonas Perlich saab kommenteerida" checked>Saab kommenteerida</label>
+                <label><input type="radio" name="right" value="edit" data-history="Jonas Perlich saab tahvlit muuta">Saab muuta</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">Mida Jonas näeb</p>
+                <div class="window">
+                  <p class="shut">Teil pole enam sellele tahvlile juurdepääsu.</p>
+                  <div class="open-board">
+                    <p class="title">Paranduspäev</p>
+                    <div class="slip straw">Röstrid. Aina röstrid.</div>
+                    <div class="slip sky">Kes toob tööriistad?</div>
+                    <div class="slip mint">Kohv ja kook</div>
+                    <div class="slip white own">1974. aasta raadio</div>
+                    <p class="remark"><b>Jonas Perlich</b> Mul on veel teinegi tööriistakast.</p>
+                    <p class="only">Saate seda tahvlit ainult vaadata.</p>
+                    <p class="write">Kirjuta kommentaar</p>
+                    <ul class="toolbar"><li>Märge</li><li>Tekst</li><li>Kujund</li><li>Pliiats</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>Tahvli ajalugu</p>
+                <ol data-by="Teie, {time}"><li>Jonas Perlich saab kommenteerida<span>Teie</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>Kustutatu ei jää igaveseks alles</h3>
+              <p>Lohistage päevi ja vaadake, mis on jäädavalt kadunud. Mõnda neist tähtaegadest saavad administraatorid lühendada.</p>
+            </div>
+            <div class="keep" data-day="{n}. päev" data-gone="kustutatud">
+              <div class="days" hidden>
+                <label for="days">Päevad</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>Muudatuste logi</span><i aria-hidden="true"></i><b>7 päeva</b></li>
+                <li class="d30" data-days="30"><span>Tahvlid prügikastis</span><i aria-hidden="true"></i><b>30 päeva</b></li>
+                <li class="d30" data-days="30"><span>Kustutatud märkmed ja kommentaarid</span><i aria-hidden="true"></i><b>30 päeva</b></li>
+                <li class="d30" data-days="30"><span>Ilma nimeta versioonid</span><i aria-hidden="true"></i><b>30 päeva</b></li>
+                <li class="d30" data-days="30"><span>Aegunud lingid ja nende külalised</span><i aria-hidden="true"></i><b>30 päeva</b></li>
+                <li class="d90" data-days="90"><span>Teavitused</span><i aria-hidden="true"></i><b>90 päeva</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>Mida Zukumi selleks teeb</h3>
+              <ul><li>Zukumi ei laadi midagi teistelt ettevõtetelt ega kasuta jälgureid.</li><li>Kursoreid ja kohalolekut ei salvestata kunagi. Üksikute inimeste tegevust ei saa analüüsida keegi, ka mitte administraatorid.</li><li>Administraator peab esitama põhjuse, enne kui ta avab sellise meeskonna tahvli, kuhu ta ise ei kuulu. Juurdepääs kestab 60 minutit ja on auditilogis kirjas.</li><li>Teksti kontrastsus on vähemalt 4,5:1. Test kontrollib iga värvipaari.</li></ul>
+              <p><strong>Euroopa õigus on meie eesmärk. Keegi ei ole Zukumit sertifitseerinud.</strong> <a href="#missing">Mis on veel puudu</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>Kõik kirjutavad korraga, isegi samas lauses.</h2>
+            <div>
+              <p>Praegu töötab selle märkmega kolm inimest. Klõpsake teksti ja kirjutage kaasa: keegi ei pea ootama ja ükski täht ei lähe kaduma.</p>
+              <p>Tahvlil näete kõigi kursoreid koos nimedega. Saate kommenteerida, reageerida ja kedagi jälgida.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="Kõigi ühine märge">
+            <div class="same" data-label="Märkme tekst, ka teised kirjutavad sellesse" data-start="Laupäeval| parandame| teie kaasa toodud asju." data-parts=" kell 10–16| vanas trammidepoos| Röstreid, lampe, isegi mängutoose.">Laupäeval kell 10–16 parandame vanas trammidepoos teie kaasa toodud asju. Röstreid, lampe, isegi mängutoose.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="Reageeri märkmele" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Pöial püsti</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Süda</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">Tähistamine</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">Idee</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="Peata teised" data-go="Lase teistel jätkata">Peata teised</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Ühendus katkeb.</span> <span>Teie kirjutate edasi.</span></h2>
+            <div>
+              <p>Juba avatud tahvel töötab ka ühenduseta. Teie muudatused ootavad brauseris ja saadetakse ära kohe, kui ühendus taastub.</p>
+              <p>Katkestage ühendus, muutke midagi enda poolel ja looge ühendus uuesti.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="Kaks samade märkmetega ekraani" data-saved="Salvestatud" data-off="Ühenduseta" data-counts="Ühenduseta, 0 objekti veel salvestamata|Ühenduseta, 1 objekt veel salvestamata|Ühenduseta, 2 objekti veel salvestamata|Ühenduseta, 3 objekti veel salvestamata|Ühenduseta, 4 objekti veel salvestamata|Ühenduseta, 5 objekti veel salvestamata|Ühenduseta, 6 objekti veel salvestamata|Ühenduseta, 7 objekti veel salvestamata|Ühenduseta, 8 objekti veel salvestamata|Ühenduseta, 9 objekti veel salvestamata" data-back="Ühenduse taastamine" data-text="Märkme tekst" data-new="Pirnid lampidele|Piim|Pabertopsid">
+            <div class="device mine">
+              <p>Teie ekraan</p>
+              <p class="state" role="status">Salvestatud</p>
+              <ul><li class="straw">Kohv, kaks pakki</li><li class="mint">Ploomikook, kolm plaaditäit</li><li class="sky">Jootetina</li></ul>
+              <button type="button" class="more" hidden>Uus märge</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="Katkesta ühendus" data-join="Ühenda uuesti" hidden>Katkesta ühendus</button>
+            </div>
+            <div class="device theirs">
+              <p>Aylini ekraan</p>
+              <p class="state">Salvestatud</p>
+              <ul><li class="straw">Kohv, kaks pakki</li><li class="mint">Ploomikook, kolm plaaditäit</li><li class="sky">Jootetina</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>Teie juhite.</span> <span>Zukumi jälgib aega ja loeb hääled kokku.</span></h2>
+            <div>
+              <p>Valmistage töötoa sammud ette ja käivitage need siis üksteise järel: kirjutamine, hääletamine, esitlemine. Taimer ja juhis on kõigi ekraanil.</p>
+              <p>Kuni lõpuni näeb igaüks ainult enda hääli. Zukumi ei näita kunagi, kes mille poolt hääletas.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="Hääletus proovimiseks" data-step="1" data-left="Hääli alles: {n}/3" data-done="Valmis: {n}/4" data-over="Hääletus on lõppenud." data-votes="0 häält|1 hääl|2 häält|3 häält|4 häält|5 häält|6 häält|7 häält|8 häält|9 häält" data-given="Hääl antud, alles {n}/3." data-taken="Hääl tagasi võetud, alles {n}/3." data-none="Teil pole enam hääli alles." data-winner="Hääletus on lõppenud. Esikohal: {text}, {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">Juhis</li><li>Hääletus</li><li>Pingerida</li></ol>
+              <p class="question">Mida parandame esimesena?</p>
+              <div class="clock">
+                <p class="spoken">Aega jäänud</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="Peata" data-go="Jätka">Peata</button>
+                <button type="button" class="longer">+1 minut</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>Igaühel on kolm häält, ühele märkmele kõige rohkem üks.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>Mängutoos</span></li>
+                <li class="sky"><span>Kohvimasin</span></li>
+                <li class="mint"><span>Kolm jalgratast</span></li>
+                <li class="lilac"><span>1974. aasta raadio</span></li>
+                <li class="salmon"><span>Teksad</span></li>
+                <li class="straw"><span>Vanaema kell</span></li>
+              </ul>
+              <button type="button" class="next" data-start="Alusta hääletust" data-end="Lõpeta hääletus" data-again="Alusta uuesti" hidden>Alusta hääletust</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>Terve projekt mahub ühele tahvlile</h2>
+            <div>
+              <p>Koguge, korrastage, otsustage ja jagage ülesandeid tööriista vahetamata. Ühele tahvlile mahub 20 000 objekti.</p>
+              <p>See on päris tahvel. Valige, mida soovite vaadata.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="Terve projekt mahub ühele tahvlile" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="Märkmed, vooskeem, ülesanded, tabel ja mõttekaart ühe paranduspäeva jaoks, kõik kõrvuti.">Terve tahvel</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="Kirjutage, kommenteerige ja tõmmake pliiatsiga ring ümber sellele, mis kokku kuulub.">Märkmed</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="Ühendusjooned jäävad külge, kui kujundit teisaldate.">Vooskeem</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="Kaartidel on tähtaeg ja vastutaja. Jonas valis just ühe kaardi.">Kanban-tahvel</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="Raamis olevatest kujunditest saab depoo plaan. Lotte osutab vabale kohale.">Ruumiplaan</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="Ridu ja veerge saab teisaldada ning lahtritesse kirjutab mitu inimest.">Tabel</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="Tab lisab alateema, Enter uue teema selle kõrvale.">Mõttekaart</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="Zukumi tahvel nimega Paranduspäev: kleepmärkmed parandamist vajavate asjadega, vooskeem, Kanban-tahvel, ruumiplaan, tabel ja mõttekaart. Tahvlil on ka kolme teise inimese kursorid.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-55">Paranduspäev</span></div>
+                <div class="part at-1 subtitle"><span class="f-17">Laupäeval, 16. jaanuaril kell 10–16 vanas trammidepoos</span></div>
+                <div class="part at-2 heading"><span class="f-18">Mida inimesed kaasa toovad</span></div>
+                <div class="part at-3 paper straw"><span class="f-24">Röstrid. Aina röstrid.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-18">Lamp, mille kontakt logiseb</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-18">Mängutoos, mis mängib liiga aeglaselt</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-24">Teksad, põlv katki</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">1974. aasta raadio</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-18">Jalgrattad, aga ainult katkised kummid</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">Vanaema kell. See on minust pikem</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-16">Kes oskab neid parandada?</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-18">Kuidas see käib</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">Võta number</span></div>
+                <div class="part at-15 box mist"><span class="f-12">Ütle, mis on katki</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">Kas saab päästa?</span></div>
+                <div class="part at-17 box mint"><span class="f-12">Parandame koos</span></div>
+                <div class="part at-18 box mint"><span class="f-12">Proovi järele</span></div>
+                <div class="part at-19 box sand"><span class="f-12">Varuosade kast</span></div>
+                <div class="part at-20 caption"><span class="f-11">jah</span></div>
+                <div class="part at-21 caption"><span class="f-11">ei</span></div>
+                <div class="part at-22 kanban"><span class="f-13">Enne laupäeva</span></div>
+                <div class="part at-23 column"><span class="f-11">Teha</span></div>
+                <div class="part at-24 column"><span class="f-11">Pooleli</span></div>
+                <div class="part at-25 column"><span class="f-11">Tehtud</span></div>
+                <div class="part at-26 card straw"><span class="f-11">Laena koolist 40 tooli</span><small>8. jaan 2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">Prindi numbrid</span><small>14. jaan 2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">Sorteeri kruvikast ära</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">Leia teine õmblusmasin</span><small>12. jaan 2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">Too depoo võti ära</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-13">Depoo, esimene korrus</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">Elekter</span></div>
+                <div class="part at-35 box sand"><span class="f-13">Puit</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">Õmblemine</span></div>
+                <div class="part at-37 box sky"><span class="f-13">Jalgrattad</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">Kohv ja kook</span></div>
+                <div class="part at-39 box white"><span class="f-13">Uks</span></div>
+                <div class="part at-40 heading"><span class="f-18">Letis</span></div>
+                <div class="part at-41 table-part"><span class="f-11">Mis</span><span class="f-11">Kui palju</span><span class="f-11">Kes</span><span class="f-11">Supp</span><span class="f-11">2 potti</span><span class="f-11">Lotte</span><span class="f-11">Ploomikook</span><span class="f-11">3 plaaditäit</span><span class="f-11">Jonas</span><span class="f-11">Kohv</span><span class="f-11">kuni otsa saab</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-11">Aiamaad</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">Suust suhu</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">Anna teada</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">Plakatid</span></div>
+                <div class="part at-46 topic green"><span class="f-11">Kohalik leht</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">Trepikojad</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">Pagariäri aken</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>Paranduspäev</b><small>Isiklik</small></span><small>Salvestatud</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>Teie</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>Töötuba</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>Jaga</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-12">Vali</span></span><span class="tool"><i></i><span class="f-12">Märge</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-12">Tekst</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-12">Kujund</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-12">Ühendusjoon</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-12">Pliiats</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-12">Kommentaar</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-12">Veel</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66%</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">Märkmed, vooskeem, ülesanded, tabel ja mõttekaart ühe paranduspäeva jaoks, kõik kõrvuti.</p><p class="small">Näidistahvel „Paranduspäev“</p></figcaption>
+          </figure>
+          <h3 class="more-title">Mis on veel olemas</h3>
+          <dl class="also">
+            <div><dt>Versioonid</dt><dd>Minge tagasi tahvli varasema seisu juurde.</dd></div>
+            <div><dt>Otsing</dt><dd>Leidke tekst tahvlilt või kõigilt oma tahvlitelt.</dd></div>
+            <div><dt>Eksport</dt><dd>Võtke oma töö kaasa PDF-, PNG-, SVG-, CSV- või tahvlifailina.</dd></div>
+            <div><dt>Mallid</dt><dd>Alustage valmis tahvlist või salvestage enda oma mallina.</dd></div>
+            <div><dt>Esitlemine</dt><dd>Igast raamist saab slaid ja teised jälgivad esitlust.</dd></div>
+            <div><dt>Külalised</dt><dd>Kutsuge inimesi lingiga, mille saate tühistada.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>See ei maksa midagi.</span> <span>Jääte sõltumatuks.</span></h2>
+          <div>
+            <p>Zukumi on avatud lähtekoodiga, selle litsents on Apache-2.0. Tohite seda kasutada, muuta ja edasi anda, ka ärilisel eesmärgil.</p>
+            <p>Haldate Zukumit ise. Ükski teenusepakkuja ei saa seda välja lülitada, hinda tõsta ega teie tahvleid vaadata.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>Mis on veel puudu</h2>
+            <div>
+              <p><strong>Ärge kasutage Zukumit veel arvutivõrgus ega päris andmetega.</strong></p>
+              <ul>
+                <li>Zukumi töötab ainult teie enda arvutis, mitte veel serveris teiste jaoks.</li>
+                <li>Päris sisselogimist ei ole, valite väljamõeldud isiku.</li>
+                <li>Kontosid saab lukustada, aga mitte kustutada.</li>
+                <li>Turvalisust on kontrollinud tehisintellekti agendid, aga mitte veel ükski inimekspert.</li>
+                <li>Keegi ei ole Zukumit veel käsitsi proovinud Safaris, päris ekraanilugejaga ega tahvelarvutis.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Kõik teadaolevad probleemid (inglise keeles)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>Alustage ja lööge kaasa</h2>
+          <div>
+            <p>Vaja on programme Git, Docker ja Docker Compose. Siis piisab kolmest käsust.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">Kolm käsku GitHubis (inglise keeles)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">Teata probleemist või paku midagi välja</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">Sea projekt üles ja muuda koodi</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">Teata turvanõrkusest privaatselt</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi litsents on <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>Kirjatüüp on Figtree, selle litsents on <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>Zu tähendab jaapani keeles joonistust ja kumi rühma. Neist kahest tegime nime Zukumi.</p>
+          <p>Selle veebisaidi tekstid ja pildid on loodud tehisintellektiga, tõlge samuti.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">Õigusteave (inglise)</a></li>
+          <li><a href="../privacy/" hreflang="en">Privaatsusteade (inglise)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

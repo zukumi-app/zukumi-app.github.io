@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="ar" dir="rtl" id="ar" data-letters="system high">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
+    <title>Zukumi، لوحة بيضاء مفتوحة المصدر عبر الإنترنت</title>
+    <link rel="canonical" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="en" href="https://zukumi.app/">
+    <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
+    <link rel="alternate" hreflang="da" href="https://zukumi.app/da/">
+    <link rel="alternate" hreflang="de" href="https://zukumi.app/de/">
+    <link rel="alternate" hreflang="et" href="https://zukumi.app/et/">
+    <link rel="alternate" hreflang="es" href="https://zukumi.app/es/">
+    <link rel="alternate" hreflang="fr" href="https://zukumi.app/fr/">
+    <link rel="alternate" hreflang="ga" href="https://zukumi.app/ga/">
+    <link rel="alternate" hreflang="hr" href="https://zukumi.app/hr/">
+    <link rel="alternate" hreflang="it" href="https://zukumi.app/it/">
+    <link rel="alternate" hreflang="lt" href="https://zukumi.app/lt/">
+    <link rel="alternate" hreflang="hu" href="https://zukumi.app/hu/">
+    <link rel="alternate" hreflang="mt" href="https://zukumi.app/mt/">
+    <link rel="alternate" hreflang="nl" href="https://zukumi.app/nl/">
+    <link rel="alternate" hreflang="pl" href="https://zukumi.app/pl/">
+    <link rel="alternate" hreflang="pt" href="https://zukumi.app/pt/">
+    <link rel="alternate" hreflang="ro" href="https://zukumi.app/ro/">
+    <link rel="alternate" hreflang="sk" href="https://zukumi.app/sk/">
+    <link rel="alternate" hreflang="sl" href="https://zukumi.app/sl/">
+    <link rel="alternate" hreflang="fi" href="https://zukumi.app/fi/">
+    <link rel="alternate" hreflang="sv" href="https://zukumi.app/sv/">
+    <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
+    <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
+    <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
+    <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
+    <link rel="stylesheet" href="../scene.css">
+    <meta name="description" content="يكتب عدة أشخاص على اللوحة نفسها في الوقت نفسه. برنامج مجاني ومفتوح المصدر، نطوّره واضعين القانون الأوروبي نصب أعيننا.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zukumi، لوحة بيضاء مفتوحة المصدر عبر الإنترنت">
+    <meta property="og:description" content="يكتب عدة أشخاص على اللوحة نفسها في الوقت نفسه. برنامج مجاني ومفتوح المصدر، نطوّره واضعين القانون الأوروبي نصب أعيننا.">
+    <meta property="og:url" content="https://zukumi.app/ar/">
+    <meta property="og:locale" content="ar">
+    <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="لوحة بلون أزرق بترولي عليها ملاحظات لاصقة ومؤشرات ثلاثة أشخاص، وبجوارها الشعار وهذه الكلمات بالإنجليزية: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../choice.js" defer></script>
+    <script type="module" src="../chapters.js"></script>
+    <script type="module" src="../board.js"></script>
+    <script type="module" src="../hidden.js"></script>
+    <script type="module" src="../keys.js"></script>
+    <script type="module" src="../access.js"></script>
+    <script type="module" src="../together.js"></script>
+    <script type="module" src="../offline.js"></script>
+    <script type="module" src="../workshop.js"></script>
+    <script type="module" src="../look.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="../ar/">
+        <picture>
+          <source srcset="../img/logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../img/logo-light.svg" alt="Zukumi" width="259" height="64">
+        </picture>
+      </a>
+      <button type="button" class="open-chapters" popovertarget="chapters"><span>الأقسام</span></button>
+      <nav class="chapters" id="chapters" popover aria-label="الأقسام">
+        <ul>
+          <li><a href="#hidden">كتابة مخفية</a></li>
+          <li><a href="#law">قانون أوروبي</a></li>
+          <li><a href="#together">معًا</a></li>
+          <li><a href="#offline">دون اتصال</a></li>
+          <li><a href="#workshop">ورشة عمل</a></li>
+          <li><a href="#everything">على اللوحة</a></li>
+          <li><a href="#free">مجاني</a></li>
+          <li><a href="#missing">ما ينقص</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="اللغة">
+        <button type="button" class="open-languages" popovertarget="languages"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c5 4.6 5 10.4 0 15-5-4.6-5-10.4 0-15z"/></svg><span>العربية</span></button>
+        <div class="offer" id="languages" popover>
+        <ul class="languages">
+          <li><a href="../#en" lang="en" dir="ltr" hreflang="en">English</a></li>
+          <li><a href="../cs/" lang="cs" dir="ltr" hreflang="cs">Čeština</a></li>
+          <li><a href="../da/" lang="da" dir="ltr" hreflang="da">Dansk</a></li>
+          <li><a href="../de/" lang="de" dir="ltr" hreflang="de">Deutsch</a></li>
+          <li><a href="../et/" lang="et" dir="ltr" hreflang="et">Eesti</a></li>
+          <li><a href="../es/" lang="es" dir="ltr" hreflang="es">Español</a></li>
+          <li><a href="../fr/" lang="fr" dir="ltr" hreflang="fr">Français</a></li>
+          <li><a href="../ga/" lang="ga" dir="ltr" hreflang="ga">Gaeilge</a></li>
+          <li><a href="../hr/" lang="hr" dir="ltr" hreflang="hr">Hrvatski</a></li>
+          <li><a href="../it/" lang="it" dir="ltr" hreflang="it">Italiano</a></li>
+          <li><a href="../lt/" lang="lt" dir="ltr" hreflang="lt">Lietuvių</a></li>
+          <li><a href="../hu/" lang="hu" dir="ltr" hreflang="hu">Magyar</a></li>
+          <li><a href="../mt/" lang="mt" dir="ltr" hreflang="mt">Malti</a></li>
+          <li><a href="../nl/" lang="nl" dir="ltr" hreflang="nl">Nederlands</a></li>
+          <li><a href="../pl/" lang="pl" dir="ltr" hreflang="pl">Polski</a></li>
+          <li><a href="../pt/" lang="pt" dir="ltr" hreflang="pt">Português</a></li>
+          <li><a href="../ro/" lang="ro" dir="ltr" hreflang="ro">Română</a></li>
+          <li><a href="../sk/" lang="sk" dir="ltr" hreflang="sk">Slovenčina</a></li>
+          <li><a href="../sl/" lang="sl" dir="ltr" hreflang="sl">Slovenščina</a></li>
+          <li><a href="../fi/" lang="fi" dir="ltr" hreflang="fi">Suomi</a></li>
+          <li><a href="../sv/" lang="sv" dir="ltr" hreflang="sv">Svenska</a></li>
+          <li><a href="../el/" lang="el" dir="ltr" hreflang="el">Ελληνικά</a></li>
+          <li><a href="../bg/" lang="bg" dir="ltr" hreflang="bg">Български</a></li>
+          <li><a href="../ar/" lang="ar" dir="rtl" hreflang="ar" aria-current="page">العربية</a></li>
+          <li><a href="../zh-hans/" lang="zh-Hans" dir="ltr" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+        </div>
+      </nav>
+    </header>
+    <p class="translated">ترجمت آلةٌ هذه الصفحة، ولم يقرأها بعد أي شخص لغته الأم هي العربية. وحتى الآن لا يتوفر Zukumi نفسه إلا بالإنجليزية والألمانية. <a href="../#en" lang="en" hreflang="en">English</a></p>
+    <main>
+      <section class="hero" id="board">
+        <div class="wide intro">
+          <h1>لوحة بيضاء عبر الإنترنت للفرق. <span>مجانية ومفتوحة المصدر.</span> <span>أنت تقرر أين تُحفظ بياناتك.</span></h1>
+          <p>لجمع الأفكار والتخطيط وإدارة ورش العمل معًا، والجميع على اللوحة نفسها في الوقت نفسه.</p>
+          <p>ينصبّ تركيزنا على القانون الأوروبي، بدءًا بحماية البيانات وإمكانية الوصول لذوي الإعاقة.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/zukumi-app/zukumi">عرض على GitHub</a>
+            <a class="button quiet" href="#start">كيفية البدء</a>
+          </p>
+          <p class="small">الإصدار 0.1.0 مخصص للتجربة. <a href="#missing">ما ينقص حتى الآن</a></p>
+        </div>
+        <div class="play" role="group" aria-label="لوحة للتجربة" data-text="نص الملاحظة" data-move="نقل الملاحظة، بمفاتيح الأسهم أيضًا" data-moved="نُقلت الملاحظة" data-typed="راديو من عام 1974|بنطال جينز ممزق عند الركبة">
+          <div class="frame" aria-hidden="true"><span>قبل يوم السبت</span></div>
+          <svg class="lines" aria-hidden="true"><path class="line"/></svg>
+          <div class="note straw toaster"><button type="button" class="grip" aria-label="نقل الملاحظة، بمفاتيح الأسهم أيضًا"></button><div class="text">محامص خبز. دائمًا محامص خبز.</div></div>
+          <div class="note salmon music"><button type="button" class="grip" aria-label="نقل الملاحظة، بمفاتيح الأسهم أيضًا"></button><div class="text">صندوق موسيقى يعزف أبطأ مما ينبغي</div></div>
+          <div class="note sky tools"><button type="button" class="grip" aria-label="نقل الملاحظة، بمفاتيح الأسهم أيضًا"></button><div class="text">من سيحضر الأدوات؟</div></div>
+          <div class="note mint cake"><button type="button" class="grip" aria-label="نقل الملاحظة، بمفاتيح الأسهم أيضًا"></button><div class="text">قهوة وكعك</div></div>
+          <div class="note lilac sewing"><button type="button" class="grip" aria-label="نقل الملاحظة، بمفاتيح الأسهم أيضًا"></button><div class="text">العثور على ماكينة خياطة ثانية</div></div>
+          <div class="note white typed"><button type="button" class="grip" aria-label="نقل الملاحظة، بمفاتيح الأسهم أيضًا"></button><div class="text">راديو من عام 1974</div></div>
+          <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+          <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+          <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+        </div>
+        <div class="bar" hidden>
+          <button type="button" class="add"><span class="swatch" aria-hidden="true"></span>ملاحظة جديدة</button>
+          <button type="button" class="pause" data-pause="إيقاف الآخرين مؤقتًا" data-go="السماح للآخرين بالمتابعة">إيقاف الآخرين مؤقتًا</button>
+          <button type="button" class="depth" aria-pressed="true">ملاحظات مجسّمة</button>
+          <p>جرّب بنفسك: اسحب الملاحظات واكتب عليها. هذا عرض تجريبي، ولا يغادر أي شيء متصفحك.</p>
+        </div>
+        <p class="spoken" role="status"></p>
+      </section>
+
+      <section class="hidden-writing" id="hidden">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>أولًا يكتب كل شخص بمفرده.</span> <span>ثم يرى الجميع كل شيء.</span></h2>
+            <div>
+              <p>هكذا لا تنساق الأفكار وراء من يكتب أولًا أو من يتحدث بأعلى صوت. في الجولة المخفية لا يرى الآخرون سوى ظهر ملاحظتك إلى أن تُكشف كل الملاحظات معًا.</p>
+              <p>أنت تختار هل تظهر الأسماء على الملاحظات بعد ذلك. وفي الجولة المجهولة الهوية لا يخزّن Zukumi من كتب ماذا.</p>
+            </div>
+          </div>
+          <div class="round" data-own="ملاحظتك" data-hidden="ملاحظة مخفية" data-counts="لا ملاحظات|ملاحظة واحدة|ملاحظتان|3 ملاحظات|4 ملاحظات|5 ملاحظات|6 ملاحظات|7 ملاحظات|8 ملاحظات|9 ملاحظات" data-shown="كُشفت الملاحظات الـ8">
+            <div class="strip">
+              <p class="task">ما الذي سنفعله بشكل مختلف في المرة القادمة؟</p>
+              <p class="count">كُشفت الملاحظات الـ8</p>
+              <button type="button" class="reveal" data-reveal="كشف الكل" data-again="إخفاء مجددًا" hidden>كشف الكل</button>
+            </div>
+            <div class="table">
+              <ul class="cards">
+                <li class="straw own"><div class="leaf"><div class="front"><div class="text">البدء بالقهوة، لا بالبراغي</div><p>أنت</p></div><div class="back"></div></div></li>
+                <li class="sky"><div class="leaf"><div class="front"><div class="text">شخصان عند طاولة الخياطة</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint"><div class="leaf"><div class="front"><div class="text">إضاءة أكثر في الخلف</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac"><div class="leaf"><div class="front"><div class="text">ركن هادئ</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="sky late"><div class="leaf"><div class="front"><div class="text">ليحضر كل شخص كوبه</div><p>Jonas Perlich</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">أكواب أكثر للقهوة</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+                <li class="lilac late"><div class="leaf"><div class="front"><div class="text">لافتة أكبر لأرقام الدور</div><p>Lotte Winkelried</p></div><div class="back"></div></div></li>
+                <li class="mint late"><div class="leaf"><div class="front"><div class="text">تأخير موعد البدء ساعة</div><p>Aylin Torun</p></div><div class="back"></div></div></li>
+              </ul>
+              <div class="pointer jonas" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Jonas<i> Perlich</i></span></div>
+              <div class="pointer aylin" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Aylin<i> Torun</i></span></div>
+              <div class="pointer lotte" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg><span>Lotte<i> Winkelried</i></span></div>
+              <p class="nobody" hidden>لا أحد يرى من يكتب وأين</p>
+            </div>
+            <div class="below">
+              <fieldset class="view" hidden>
+                <legend>من ينظر؟</legend>
+                <label><input type="radio" name="view" value="own" checked>أنت</label>
+                <label><input type="radio" name="view" value="others">الآخرون</label>
+              </fieldset>
+              <button type="button" class="go-on" data-pause="إيقاف الآخرين مؤقتًا" data-go="السماح للآخرين بالمتابعة" hidden>إيقاف الآخرين مؤقتًا</button>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+          <p class="small">لا يرسل الخادم النصوص المخفية إلى أي شخص آخر قبل الكشف. ويمكن لمن يشغّل الخادم قراءتها.</p>
+        </div>
+      </section>
+
+      <section class="law" id="law">
+        <div class="wide keys-part">
+          <div class="lead">
+            <h2><span>القانون الأوروبي نصب أعيننا.</span> <span>بياناتك تبقى لديك.</span> <span>ولا أحد يحتاج إلى ماوس.</span></h2>
+            <div>
+              <p>ما يطلبه الاتحاد الأوروبي في حماية البيانات وإمكانية الوصول لذوي الإعاقة يؤثر فيما نبنيه وفي ترتيب بنائه.</p>
+              <p>جرّب ذلك هنا مباشرة: اللوحة دون ماوس أولًا، ثم صلاحيات اللوحة.</p>
+            </div>
+          </div>
+          <div class="lead sub">
+            <h3>ضع الماوس جانبًا</h3>
+            <p>يعرض Zukumi اللوحة نفسها مرتين: كمساحة عليها ملاحظات وكقائمة. وأي تغيير في إحداهما يظهر فورًا في الأخرى. وفي كلتيهما يمكنك الكتابة والنقل والتصويت بلوحة المفاتيح.</p>
+          </div>
+          <div class="desk" role="group" aria-label="لوحة وقائمة للتجربة بلوحة المفاتيح" data-solved="مهمة «إحضار المفتاح» مكتملة، على اللوحة وفي القائمة." data-note="ملاحظة، لونها {color}: {text}. في «{frame}»، {n} من {count}." data-outside="ملاحظة، لونها {color}: {text}. خارج الإطارات." data-selected="{note} الملاحظة محددة، ومفاتيح الأسهم تنقلها." data-released="{note} لم تعد محددة." data-first="لم يُحدَّد شيء. مفتاح المسافة يحدد الملاحظة." data-moved="«{text}» الآن في «{frame}»." data-writing="أنت تكتب في الملاحظة. مفتاح Escape ينهي الكتابة." data-added="أُضيفت ملاحظة بجوار «{text}»." data-empty="ملاحظة فارغة" data-move="نقل إلى «{frame}»" data-straw="أصفر" data-sky="أزرق" data-mint="أخضر" data-lilac="بنفسجي">
+            <div class="goal">
+              <p data-task="انقل «إحضار المفتاح» إلى «مكتملة» دون ماوس.">انقل «إحضار المفتاح» إلى «مكتملة» دون ماوس.</p>
+              <button type="button" class="begin" data-start="بدء" data-again="مرة أخرى" hidden>بدء</button>
+            </div>
+            <div class="both">
+              <div class="canvas">
+                <div class="lane todo" data-frame="open"><span>لم تبدأ بعد</span></div>
+                <div class="lane done" data-frame="done"><span>مكتملة</span></div>
+                <div class="slip straw" data-id="b"><span class="words">استعارة 40 كرسيًا</span></div>
+                <div class="slip sky" data-id="a" data-goal><span class="words">إحضار المفتاح</span></div>
+                <div class="slip lilac" data-id="c"><span class="words">طباعة أرقام الدور</span></div>
+                <div class="slip mint" data-id="d"><span class="words">حجز المستودع</span></div>
+              </div>
+              <div class="outline">
+                <h4>قائمة</h4>
+                <p id="list-open">لم تبدأ بعد</p>
+                <ul aria-labelledby="list-open" data-frame="open"><li>استعارة 40 كرسيًا</li><li>إحضار المفتاح</li><li>طباعة أرقام الدور</li></ul>
+                <p id="list-done">مكتملة</p>
+                <ul aria-labelledby="list-done" data-frame="done"><li>حجز المستودع</li></ul>
+              </div>
+            </div>
+            <div class="said" aria-hidden="true"><b>نص لقارئات الشاشة</b><p>اضغط على «بدء» أو على المفاتيح أدناه.</p></div>
+            <div class="caps" aria-hidden="true" hidden>
+              <div><button type="button" tabindex="-1" data-key="Tab">Tab</button><span>التالي</span></div>
+              <div><button type="button" tabindex="-1" data-key=" " class="space">مسافة</button><span>تحديد</span></div>
+              <div><span class="arrows"><button type="button" tabindex="-1" data-key="ArrowLeft">←</button><button type="button" tabindex="-1" data-key="ArrowUp">↑</button><button type="button" tabindex="-1" data-key="ArrowDown">↓</button><button type="button" tabindex="-1" data-key="ArrowRight">→</button></span><span>نقل</span></div>
+              <div><button type="button" tabindex="-1" data-key="Enter">Enter</button><span>كتابة</span></div>
+              <div><button type="button" tabindex="-1" data-key="n">N</button><span>ملاحظة جديدة</span></div>
+            </div>
+            <p class="spoken" role="status"></p>
+          </div>
+        </div>
+
+        <div class="data-part">
+          <div class="wide">
+            <div class="lead">
+              <h2>أنت تقرر من يرى ماذا</h2>
+              <div>
+                <p>لكل لوحة صلاحياتها الخاصة. اختر ما يُسمح به لـ Jonas وانظر إلى شاشته.</p>
+                <p>يدوّن سجل اللوحة كل تغيير في صلاحية الوصول. ولا يدوّن مقدار ما عمله كل شخص.</p>
+              </div>
+            </div>
+            <div class="access" data-right="comment">
+              <fieldset hidden>
+                <legend>صلاحية وصول Jonas Perlich</legend>
+                <label><input type="radio" name="right" value="none" data-history="ليست لدى Jonas Perlich صلاحية وصول">بلا صلاحية وصول</label>
+                <label><input type="radio" name="right" value="view" data-history="يمكن لـ Jonas Perlich عرض اللوحة">العرض</label>
+                <label><input type="radio" name="right" value="comment" data-history="يمكن لـ Jonas Perlich التعليق" checked>التعليق</label>
+                <label><input type="radio" name="right" value="edit" data-history="يمكن لـ Jonas Perlich تعديل اللوحة">التعديل</label>
+              </fieldset>
+              <div class="screen">
+                <p class="whose">ما يراه Jonas</p>
+                <div class="window">
+                  <p class="shut">لم تعد لديك صلاحية الوصول إلى هذه اللوحة.</p>
+                  <div class="open-board">
+                    <p class="title">يوم التصليح</p>
+                    <div class="slip straw">محامص خبز. دائمًا محامص خبز.</div>
+                    <div class="slip sky">من سيحضر الأدوات؟</div>
+                    <div class="slip mint">قهوة وكعك</div>
+                    <div class="slip white own">راديو من عام 1974</div>
+                    <p class="remark"><b>Jonas Perlich</b> لديّ أيضًا صندوق أدوات ثانٍ.</p>
+                    <p class="only">صلاحيتك في هذه اللوحة هي العرض فقط.</p>
+                    <p class="write">كتابة تعليق</p>
+                    <ul class="toolbar"><li>ملاحظة</li><li>نص</li><li>شكل</li><li>قلم</li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <p>سجل اللوحة</p>
+                <ol data-by="أنت، {time}"><li>يمكن لـ Jonas Perlich التعليق<span>أنت</span></li></ol>
+              </div>
+              <p class="spoken" role="status"></p>
+            </div>
+
+            <div class="lead">
+              <h3>ما تحذفه لا يبقى إلى الأبد</h3>
+              <p>حرّك شريط الأيام لترى ما حُذف نهائيًا. ويمكن للمسؤولين تقصير بعض هذه المدد.</p>
+            </div>
+            <div class="keep" data-day="اليوم {n}" data-gone="تم الحذف">
+              <div class="days" hidden>
+                <label for="days">الأيام</label>
+                <input id="days" type="range" min="0" max="95" value="12">
+                <output for="days"></output>
+              </div>
+              <ul>
+                <li class="d7" data-days="7"><span>سجل التغييرات</span><i aria-hidden="true"></i><b>7 أيام</b></li>
+                <li class="d30" data-days="30"><span>اللوحات في سلة المهملات</span><i aria-hidden="true"></i><b>30 يومًا</b></li>
+                <li class="d30" data-days="30"><span>الملاحظات والتعليقات المحذوفة</span><i aria-hidden="true"></i><b>30 يومًا</b></li>
+                <li class="d30" data-days="30"><span>الإصدارات التي بلا اسم</span><i aria-hidden="true"></i><b>30 يومًا</b></li>
+                <li class="d30" data-days="30"><span>الروابط المنتهية وضيوفها</span><i aria-hidden="true"></i><b>30 يومًا</b></li>
+                <li class="d90" data-days="90"><span>الإشعارات</span><i aria-hidden="true"></i><b>90 يومًا</b></li>
+              </ul>
+            </div>
+
+            <div class="stand">
+              <h3>ما يفعله Zukumi من أجل ذلك</h3>
+              <ul><li>لا يحمّل Zukumi أي شيء من شركات أخرى، ولا يحتوي على أدوات تتبّع.</li><li>لا تُخزَّن المؤشرات ولا حالة الحضور أبدًا. ولا يمكن لأحد، ولا حتى للمسؤولين، استخراج تقييم لشخص بعينه.</li><li>على المسؤولين ذكر سبب قبل فتح لوحة تخص فريقًا لا ينتمون إليه. وتسري صلاحية الوصول 60 دقيقة وتُدوَّن في سجل التدقيق.</li><li>لا يقل تباين النص عن 4.5:1. وهناك اختبار يفحص كل زوج من الألوان.</li></ul>
+              <p><strong>القانون الأوروبي هو هدفنا. ولم تمنح أي جهة Zukumi شهادة مطابقة.</strong> <a href="#missing">ما ينقص حتى الآن</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="together" id="together">
+        <div class="wide">
+          <div class="lead">
+            <h2>الجميع يكتبون في الوقت نفسه، حتى في الجملة نفسها.</h2>
+            <div>
+              <p>يعمل ثلاثة أشخاص على هذه الملاحظة الآن. انقر داخل النص واكتب معهم، فلا أحد يضطر إلى الانتظار ولا يضيع أي حرف.</p>
+              <p>ترى على اللوحة مؤشر كل شخص مع اسمه. ويمكنك متابعة شخص ما والتعليق والتفاعل.</p>
+            </div>
+          </div>
+          <div class="sheet" role="group" aria-label="ملاحظة للجميع">
+            <div class="same" data-label="نص الملاحظة، ويكتب فيها آخرون أيضًا" data-start="يوم السبت| نصلح ما تحضرونه|." data-parts=" من 10 صباحًا إلى 4 مساءً| إلى مستودع الترام القديم| محامص خبز ومصابيح وحتى صناديق موسيقى.">يوم السبت من 10 صباحًا إلى 4 مساءً نصلح ما تحضرونه إلى مستودع الترام القديم. محامص خبز ومصابيح وحتى صناديق موسيقى.</div>
+            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="reactions" role="group" aria-label="التفاعل مع الملاحظة" hidden>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">إعجاب</span><b>2</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">قلب</span><b>1</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">🎉</i><span class="spoken">احتفال</span><b>0</b></button>
+              <button type="button" aria-pressed="false"><i aria-hidden="true">💡</i><span class="spoken">فكرة</span><b>0</b></button>
+            </div>
+          </div>
+          <p class="halt" hidden><button type="button" data-pause="إيقاف الآخرين مؤقتًا" data-go="السماح للآخرين بالمتابعة">إيقاف الآخرين مؤقتًا</button></p>
+        </div>
+      </section>
+
+      <section class="offline" id="offline">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>ينقطع الاتصال.</span> <span>وتواصل أنت الكتابة.</span></h2>
+            <div>
+              <p>تظل اللوحة المفتوحة تعمل دون اتصال. تنتظر تغييراتك في المتصفح وتُرسَل فور عودة الاتصال.</p>
+              <p>اقطع الاتصال، وغيّر شيئًا على شاشتك، ثم أعد الاتصال.</p>
+            </div>
+          </div>
+          <div class="link" role="group" aria-label="شاشتان عليهما الملاحظات نفسها" data-saved="تم الحفظ" data-off="دون اتصال" data-counts="دون اتصال، كل العناصر محفوظة|دون اتصال، عنصر واحد لم يُحفظ بعد|دون اتصال، عنصران لم يُحفظا بعد|دون اتصال، 3 عناصر لم تُحفظ بعد|دون اتصال، 4 عناصر لم تُحفظ بعد|دون اتصال، 5 عناصر لم تُحفظ بعد|دون اتصال، 6 عناصر لم تُحفظ بعد|دون اتصال، 7 عناصر لم تُحفظ بعد|دون اتصال، 8 عناصر لم تُحفظ بعد|دون اتصال، 9 عناصر لم تُحفظ بعد" data-back="جارٍ إعادة الاتصال" data-text="نص الملاحظة" data-new="لمبات للمصابيح|حليب|أكواب ورقية">
+            <div class="device mine">
+              <p>شاشتك</p>
+              <p class="state" role="status">تم الحفظ</p>
+              <ul><li class="straw">قهوة، عبوتان</li><li class="mint">كعك البرقوق، ثلاث صوانٍ</li><li class="sky">قصدير لحام</li></ul>
+              <button type="button" class="more" hidden>ملاحظة جديدة</button>
+            </div>
+            <div class="between">
+              <div class="cable" aria-hidden="true"><i class="plug"></i><i class="socket"></i><b></b><b class="back"></b></div>
+              <button type="button" class="cut" data-cut="قطع الاتصال" data-join="إعادة الاتصال" hidden>قطع الاتصال</button>
+            </div>
+            <div class="device theirs">
+              <p>شاشة Aylin</p>
+              <p class="state">تم الحفظ</p>
+              <ul><li class="straw">قهوة، عبوتان</li><li class="mint">كعك البرقوق، ثلاث صوانٍ</li><li class="sky">قصدير لحام</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workshop" id="workshop">
+        <div class="wide">
+          <div class="lead">
+            <h2><span>أنت تدير الورشة.</span> <span>ويتولى Zukumi ضبط الوقت وعدّ الأصوات.</span></h2>
+            <div>
+              <p>جهّز خطوات ورشة العمل، ثم ابدأها واحدة تلو الأخرى: الكتابة ثم التصويت ثم العرض. ويظهر المؤقت وشرح المهمة على شاشات الجميع.</p>
+              <p>حتى النهاية لا يرى أحد سوى أصواته. ولا يُظهر Zukumi أبدًا ما الذي صوّت له كل شخص.</p>
+            </div>
+          </div>
+          <div class="session" role="group" aria-label="تصويت للتجربة" data-step="1" data-left="الأصوات المتبقية: {n} من 3" data-done="انتهى {n} من 4" data-over="انتهى التصويت." data-votes="لا أصوات|صوت واحد|صوتان|3 أصوات|4 أصوات|5 أصوات|6 أصوات|7 أصوات|8 أصوات|9 أصوات" data-given="سُجّل صوتك، بقي {n} من 3." data-taken="سُحب صوتك، بقي {n} من 3." data-none="لم تبقَ لديك أصوات." data-winner="انتهى التصويت. في الصدارة: {text}، {votes}.">
+            <div class="lead-side">
+              <ol class="steps"><li aria-current="step">شرح المهمة</li><li>التصويت</li><li>الترتيب</li></ol>
+              <p class="question">ما الذي نصلحه أولًا؟</p>
+              <div class="clock">
+                <p class="spoken">الوقت المتبقي</p>
+                <p class="time">1:00</p>
+              </div>
+              <p class="clock-buttons" hidden>
+                <button type="button" class="hold" data-pause="إيقاف مؤقت" data-go="استئناف">إيقاف مؤقت</button>
+                <button type="button" class="longer">دقيقة إضافية</button>
+              </p>
+            </div>
+            <div class="ballot">
+              <p class="progress"><span>لكل شخص ثلاثة أصوات، وصوت واحد على الأكثر لكل ملاحظة.</span><span class="finished"></span></p>
+              <ul>
+                <li class="straw"><span>صندوق الموسيقى</span></li>
+                <li class="sky"><span>آلة القهوة</span></li>
+                <li class="mint"><span>ثلاث دراجات</span></li>
+                <li class="lilac"><span>راديو عام 1974</span></li>
+                <li class="salmon"><span>بنطال جينز</span></li>
+                <li class="straw"><span>ساعة الجدة</span></li>
+              </ul>
+              <button type="button" class="next" data-start="بدء التصويت" data-end="إنهاء التصويت" data-again="البدء من جديد" hidden>بدء التصويت</button>
+            </div>
+            <p class="spoken said-vote" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="everything" id="everything">
+        <div class="wide">
+          <div class="lead">
+            <h2>لوحة واحدة تتسع لكل ما في المشروع</h2>
+            <div>
+              <p>اجمع ورتّب وقرّر ووزّع المهام دون الانتقال إلى أداة أخرى. تتسع اللوحة لما يصل إلى 20,000 عنصر.</p>
+              <p>هذه لوحة حقيقية. اختر ما تود رؤيته.</p>
+            </div>
+          </div>
+          <div class="parts" role="group" aria-label="لوحة واحدة تتسع لكل ما في المشروع" hidden>
+            <button type="button" aria-pressed="true" data-view="0 0 1600 900" data-about="ملاحظات ومخطط انسيابي ومهام وجدول وخريطة ذهنية ليوم تصليح واحد، جنبًا إلى جنب.">اللوحة كاملة</button>
+            <button type="button" aria-pressed="false" data-view="40 222 660 356" data-about="اكتب وعلّق وارسم بالقلم دائرة حول ما يرتبط بعضه ببعض.">ملاحظات</button>
+            <button type="button" aria-pressed="false" data-view="690 90 830 270" data-about="تبقى الموصلات متصلة بالشكل عند نقله.">مخطط انسيابي</button>
+            <button type="button" aria-pressed="false" data-view="695 352 522 276" data-about="لكل بطاقة تاريخ استحقاق وشخص يتولاها. وقد حدّد Jonas إحدى البطاقات للتو.">لوحة Kanban</button>
+            <button type="button" aria-pressed="false" data-view="1205 272 348 356" data-about="تصبح الأشكال داخل إطار مخططًا للمستودع. وتشير Lotte إلى المساحة الخالية.">مخطط المكان</button>
+            <button type="button" aria-pressed="false" data-view="695 632 506 176" data-about="يمكن نقل الصفوف والأعمدة، ويكتب عدة أشخاص في الخلايا.">جدول</button>
+            <button type="button" aria-pressed="false" data-view="36 612 548 134" data-about="يضيف مفتاح Tab موضوعًا فرعيًا، ويضيف مفتاح Enter موضوعًا بجواره.">خريطة ذهنية</button>
+          </div>
+          <figure class="shot">
+            <div class="stage">
+              <div class="scene" role="img" aria-label="لوحة في Zukumi باسم «يوم التصليح»: ملاحظات لاصقة عن أشياء تحتاج إلى تصليح، ومخطط انسيابي، ولوحة Kanban، ومخطط للمكان، وجدول، وخريطة ذهنية. وعليها مؤشرات ثلاثة أشخاص آخرين.">
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="ink" d="M823 184.5H862.6M854.6 180.5L862.6 184.5L854.6 188.5M981.4 184.5H1023.6M1015.6 180.5L1023.6 184.5L1015.6 188.5M1164.8 184.5H1220.3M1212.3 180.5L1220.3 184.5L1212.3 188.5M1345.7 184.5H1385.3M1377.3 180.5L1385.3 184.5L1377.3 188.5M1094.2 234.7V276.9M1090.2 268.9L1094.2 276.9L1098.2 268.9"/><path class="brick" d="M136 679.5H162M252 679.5H280"/><path class="petrol" d="M378 679.5C396 679.5 390 661.5 408 661.5M478 661.5C490 661.5 488 643 500 643M478 661.5C490 661.5 488 679.5 500 679.5"/><path class="green" d="M378 679.5C396 679.5 390 716.5 408 716.5"/></svg>
+                <div class="part at-0 title"><span class="f-42">يوم التصليح</span></div>
+                <div class="part at-1 subtitle"><span class="f-14">السبت 16 يناير، من 10 صباحًا إلى 4 مساءً، في مستودع الترام القديم</span></div>
+                <div class="part at-2 heading"><span class="f-16">ما سيحضره الناس</span></div>
+                <div class="part at-3 paper straw"><span class="f-20">محامص خبز. دائمًا محامص خبز.</span><small>Mira Sandhoff</small></div>
+                <div class="part at-4 paper straw right"><span class="f-20">المصباح ذو السلك المرتخي</span><small>Aylin Torun</small></div>
+                <div class="part at-5 paper salmon left"><span class="f-16">صندوق موسيقى يعزف أبطأ مما ينبغي</span><small>Jonas Perlich</small></div>
+                <div class="part at-6 paper mint left"><span class="f-20">بنطال جينز ممزق عند الركبة</span><small>Aylin Torun</small></div>
+                <div class="part at-7 paper straw"><span class="f-24">راديو من عام 1974</span><small>Jonas Perlich</small></div>
+                <div class="part at-8 paper sky right"><span class="f-20">دراجات، لكن بعجلات مثقوبة فقط</span><small>Mira Sandhoff</small></div>
+                <div class="part at-9 paper lilac right"><span class="f-18">ساعة الجدة. إنها أطول مني</span><small>Lotte Winkelried</small></div>
+                <svg class="strokes" viewBox="0 0 1600 900"><path class="pen" d="M354.4 302C357.7 295 361 268.4 374.2 259.8C387.4 251.2 413.8 250.1 433.6 250.5C453.4 250.9 480.7 248.3 493 262.4C505.3 276.5 507.5 311.7 507.5 335C507.5 358.3 507.5 389.3 493 402.3C478.5 415.3 442.8 414.2 420.4 412.9C398 411.6 370.7 407.4 358.4 394.4C346.1 381.4 345.9 354.6 346.5 335C347.1 315.4 354.4 289.9 362.3 276.9C370.2 263.9 388.7 260.4 394 257.1M576.2 325.8C574.9 329.8 573.5 343.4 568.2 349.5C562.9 355.6 552.4 360.5 544.5 362.7C536.6 364.9 524.7 362.7 520.7 362.7M533.9 352.2C531.5 353.9 519.2 359 519.4 362.7C519.6 366.4 532.6 372.6 535.2 374.6"/></svg>
+                <div class="part at-10 scrawl"><span class="f-14">من يجيد تصليح هذه؟</span></div>
+                <div class="part at-11 pin">2</div>
+                <div class="part at-12 pin">1</div>
+                <div class="part at-13 heading"><span class="f-16">كيف يسير اليوم</span></div>
+                <div class="part at-14 box blank oval"><span class="f-12">أخذ رقم</span></div>
+                <div class="part at-15 box mist"><span class="f-12">شرح العطل</span></div>
+                <div class="part at-16 box straw diamond"><span class="f-12">هل يمكن إنقاذه؟</span></div>
+                <div class="part at-17 box mint"><span class="f-12">التصليح معًا</span></div>
+                <div class="part at-18 box mint"><span class="f-12">التجربة</span></div>
+                <div class="part at-19 box sand"><span class="f-12">صندوق قطع الغيار</span></div>
+                <div class="part at-20 caption"><span class="f-10">نعم</span></div>
+                <div class="part at-21 caption"><span class="f-10">لا</span></div>
+                <div class="part at-22 kanban"><span class="f-11">قبل يوم السبت</span></div>
+                <div class="part at-23 column"><span class="f-10">لم تبدأ بعد</span></div>
+                <div class="part at-24 column"><span class="f-10">قيد التنفيذ</span></div>
+                <div class="part at-25 column"><span class="f-10">مكتملة</span></div>
+                <div class="part at-26 card straw"><span class="f-11">استعارة 40 كرسيًا من المدرسة</span><small>08‏/01‏/2027<b><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg>Aylin</b></small></div>
+                <div class="part at-27 card white"><span class="f-11">طباعة أرقام الدور</span><small>14‏/01‏/2027</small></div>
+                <div class="part at-28 card white chosen"><span class="f-11">فرز صندوق البراغي</span><small><b><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg>Jonas</b></small></div>
+                <div class="part at-29 card lilac"><span class="f-11">العثور على ماكينة خياطة ثانية</span><small>12‏/01‏/2027<b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-30 card white"><span class="f-11">إحضار مفتاح المستودع</span><small><svg class="tick" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.8 2.8 5.4-6"/></svg><b><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg>Mira</b></small></div>
+                <div class="part at-31 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-32 plan-name"><span class="f-12">المستودع، الطابق الأرضي</span></div>
+                <div class="part at-33 plan"></div>
+                <div class="part at-34 box straw"><span class="f-13">كهرباء</span></div>
+                <div class="part at-35 box sand"><span class="f-13">خشب</span></div>
+                <div class="part at-36 box lilac"><span class="f-13">خياطة</span></div>
+                <div class="part at-37 box sky"><span class="f-13">دراجات</span></div>
+                <div class="part at-38 box salmon"><span class="f-13">قهوة وكعك</span></div>
+                <div class="part at-39 box white"><span class="f-13">باب</span></div>
+                <div class="part at-40 heading"><span class="f-16">عند طاولة التقديم</span></div>
+                <div class="part at-41 table-part"><span class="f-11">ماذا</span><span class="f-11">كم</span><span class="f-11">من</span><span class="f-11">حساء</span><span class="f-11">قِدران</span><span class="f-11">Lotte</span><span class="f-11">كعك البرقوق</span><span class="f-11">3 صوانٍ</span><span class="f-11">Jonas</span><span class="f-11">قهوة</span><span class="f-11">حتى تنفد</span><span class="f-11">Mira</span></div>
+                <div class="part at-42 topic brick"><span class="f-9">حدائق الأهالي</span></div>
+                <div class="part at-43 topic brick"><span class="f-11">من شخص لآخر</span></div>
+                <div class="part at-44 topic ink"><span class="f-11">إخبار الناس</span></div>
+                <div class="part at-45 topic petrol"><span class="f-11">ملصقات</span></div>
+                <div class="part at-46 topic green"><span class="f-11">جريدة الحي</span></div>
+                <div class="part at-47 topic petrol"><span class="f-11">مداخل المباني</span></div>
+                <div class="part at-48 topic petrol"><span class="f-11">واجهة المخبز</span></div>
+                <div class="part at-49 hand is-aylin"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-50 tag is-aylin"><span>Aylin Torun</span></div>
+                <div class="part at-51 hand is-lotte"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-52 tag is-lotte"><span>Lotte Winkelried</span></div>
+                <div class="part at-53 hand is-jonas"><svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg></div><div class="part at-54 tag is-jonas"><span>Jonas Perlich</span></div>
+                <div class="part at-55 head"><svg class="sign" viewBox="0 0 64 64"><g transform="rotate(-4 32 32)"><path class="sheet-front" d="M5 15Q5 6 14 6L38 6 58 26 58 50Q58 59 49 59L14 59Q5 59 5 50Z"/><path class="corner" d="M38.4 6L58 25.6L43.4 25.6Q38.4 25.6 38.4 20.6Z"/><circle class="eye" cx="19.5" cy="39" r="7.6"/><circle class="eye" cx="42" cy="39" r="7.6"/><circle class="pupil" cx="22" cy="36.8" r="3.9"/><circle class="pupil" cx="44.5" cy="36.8" r="3.9"/></g></svg><span class="name"><b>يوم التصليح</b><small>شخصي</small></span><small>تم الحفظ</small><span class="crowd"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg><svg class="figure is-aylin" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z"/></svg><svg class="figure is-jonas" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z"/></svg><svg class="figure is-lotte" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z"/></svg><small>أنت</small></span><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M14.4 7.3a6 6 0 1 0 1.5 2.9M10 7.6v3.5l2.3 1.4M8.4 3h3.2"/></svg>ورشة عمل</span><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01"/></svg><span class="push"><svg class="icon" viewBox="0 0 20 20"><path d="M10 6.2a3 3 0 1 0 .2 2M2.4 16.2c0-2.8 2-4.4 4.8-4.4 2.2 0 3.8.9 4.5 2.5M15.4 6.4v4.8M13 8.8h4.8"/></svg>مشاركة</span><svg class="icon" viewBox="0 0 20 20"><path d="M5 10h.01M10 10h.01M15 10h.01"/></svg><span class="me"><svg class="figure is-mira" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="M14 13.5a10 10.5 0 0 1 20 0z"/></svg></span></div>
+                <div class="part at-56 tools-part"><span class="group"><svg class="icon" viewBox="0 0 20 20"><path d="M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01"/></svg><span class="tool on"><svg class="icon" viewBox="0 0 20 20"><path d="M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z"/></svg><span class="f-10">تحديد</span></span><span class="tool"><i></i><span class="f-10">ملاحظة</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 6.3V4.5h11v1.8M10 4.5v11M8 15.5h4"/></svg><span class="f-10">نص</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13"/></svg><span class="f-10">شكل</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2"/></svg><span class="f-10">موصل</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8"/></svg><span class="f-10">قلم</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13"/></svg><span class="f-10">تعليق</span></span><span class="tool"><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg><span class="f-10">المزيد</span></span><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 8.2h7.2a4 4 0 0 1 0 8H9.5M7.3 5.2l-3 3 3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1"/></svg></span></div>
+                <div class="part at-57 zoom"><svg class="icon" viewBox="0 0 20 20"><path d="M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z"/></svg><svg class="icon" viewBox="0 0 20 20"><path d="M4.5 10h11"/></svg><span>66‎%‎</span><svg class="icon" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></svg></div>
+              </div>
+            </div>
+            <figcaption><p class="about" role="status">ملاحظات ومخطط انسيابي ومهام وجدول وخريطة ذهنية ليوم تصليح واحد، جنبًا إلى جنب.</p><p class="small">لوحة نموذجية: «يوم التصليح»</p></figcaption>
+          </figure>
+          <h3 class="more-title">ما يتضمنه Zukumi أيضًا</h3>
+          <dl class="also">
+            <div><dt>الإصدارات</dt><dd>ارجع إلى حالة سابقة للوحة.</dd></div>
+            <div><dt>البحث</dt><dd>ابحث عن نص في اللوحة أو في جميع لوحاتك.</dd></div>
+            <div><dt>التصدير</dt><dd>خذ عملك معك كملف PDF أو PNG أو SVG أو CSV أو كملف لوحة.</dd></div>
+            <div><dt>القوالب</dt><dd>ابدأ بلوحة جاهزة أو احفظ لوحتك كقالب.</dd></div>
+            <div><dt>العرض التقديمي</dt><dd>يصبح كل إطار شريحة، ويتابع الآخرون العرض.</dd></div>
+            <div><dt>الضيوف</dt><dd>ادعُ أشخاصًا عبر رابط يمكنك إلغاؤه.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="free" id="free">
+        <div class="wide lead">
+          <h2><span>لا يكلّف شيئًا.</span> <span>وتحافظ على استقلاليتك.</span></h2>
+          <div>
+            <p>Zukumi مفتوح المصدر بموجب الترخيص Apache-2.0. يحق لك استخدامه وتعديله وتوزيعه، ولأغراض تجارية أيضًا.</p>
+            <p>أنت تشغّل Zukumi بنفسك. ولا يمكن لأي مزوّد خدمة إيقافه أو رفع سعره أو الاطلاع على لوحاتك.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missing" id="missing">
+        <div class="wide">
+          <div class="lead">
+            <h2>ما ينقص حتى الآن</h2>
+            <div>
+              <p><strong>لا تشغّل Zukumi في الوقت الحالي على شبكة ولا ببيانات حقيقية.</strong></p>
+              <ul>
+                <li>لا يعمل Zukumi إلا على حاسوبك الشخصي، ولا يعمل بعد على خادم ليستخدمه آخرون.</li>
+                <li>لا يوجد تسجيل دخول حقيقي، بل تختار شخصية وهمية.</li>
+                <li>يمكن قفل الحسابات، لكن لا يمكن حذفها.</li>
+                <li>تولّى وكلاء ذكاء اصطناعي فحص الأمان، ولم يفحصه أي خبير بشري بعد.</li>
+                <li>لم يجرّبه أحد يدويًا بعد في Safari ولا مع قارئ شاشة حقيقي ولا على جهاز لوحي.</li>
+              </ul>
+              <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">جميع المشكلات المعروفة (بالإنجليزية)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start" id="start">
+        <div class="wide lead">
+          <h2>البدء والمساهمة</h2>
+          <div>
+            <p>تحتاج إلى Git وإلى Docker مع Docker Compose. وبعدها تكفي ثلاثة أوامر.</p>
+            <p class="actions"><a class="button strong" href="https://github.com/zukumi-app/zukumi#start">الأوامر الثلاثة على GitHub (بالإنجليزية)</a></p>
+            <ul class="links">
+              <li><a href="https://github.com/zukumi-app/zukumi/issues">الإبلاغ عن مشكلة أو تقديم اقتراح</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/CONTRIBUTING.md">إعداد المشروع وتعديل الكود</a></li>
+              <li><a href="https://github.com/zukumi-app/zukumi/blob/main/SECURITY.md">الإبلاغ عن ثغرة أمنية بسرّية</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="end">
+      <div class="wide">
+        <div>
+          <p>Zukumi مرخّص بموجب <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
+          <p>الخط المستخدم هو Figtree، بموجب <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+          <p>كلمة Zu تعني باليابانية الرسم، وكلمة kumi تعني المجموعة. ومن الكلمتين كوّنّا اسم Zukumi.</p>
+          <p>أُنشئت نصوص هذا الموقع وصوره بالذكاء الاصطناعي، وكذلك الترجمة.</p>
+        </div>
+        <ul>
+          <li><a href="../legal-notice/" hreflang="en">إشعار قانوني (الإنجليزية)</a></li>
+          <li><a href="../privacy/" hreflang="en">الخصوصية (الإنجليزية)</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

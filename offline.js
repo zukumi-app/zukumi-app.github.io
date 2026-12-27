@@ -22,7 +22,7 @@ function show() {
   link.classList.toggle('off', !isOn);
   cut.textContent = isOn ? cut.dataset.cut : cut.dataset.join;
   const { size } = waiting.mine;
-  const text = { 0: link.dataset.off, 1: link.dataset.one }[size] ?? link.dataset.many.replace('{n}', String(size));
+  const text = size === 0 ? link.dataset.off : link.dataset.counts.split('|')[size];
   state.textContent = isOn ? link.dataset.saved : text;
   more.disabled = mine.querySelectorAll('li').length >= mostNotes;
 }

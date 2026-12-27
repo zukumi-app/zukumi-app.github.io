@@ -1,0 +1,19 @@
+{
+  "aboutTextTitle": "About this text",
+  "aboutText": "This privacy notice was written and translated with AI.",
+  "notFound": "This page does not exist",
+  "toStart": "Go to the start page",
+  "legalPath": "legal-notice",
+  "responsible": "Responsible for this website",
+  "contactTitle": "Contact",
+  "privacyPath": "privacy",
+  "privacyUs": "We set no cookies and count no visitors. This text is about this website, not about the application Zukumi.",
+  "privacyLanguage": "The start page looks at the language settings of your browser to choose the language it is shown in. If you switch the language yourself, your browser remembers your choice. It stays on your device until you clear the data of this website in your browser.",
+  "hostingTitle": "Hosting by GitHub",
+  "hosting": "This website is on GitHub Pages, a service of GitHub. When you open a page, GitHub stores your IP address for security purposes, even if you have no account there.",
+  "hostingMore": "What else GitHub does with data is in the {statement}. It also applies when you follow a link to GitHub.",
+  "statement": "privacy statement of GitHub",
+  "rightsTitle": "Your rights",
+  "rights": "You can ask for access to your data, for their correction, deletion or restriction, and object to their use. You can also complain to a data protection authority.",
+  "rightsContact": "Who is responsible is in the {legal}."
+}
