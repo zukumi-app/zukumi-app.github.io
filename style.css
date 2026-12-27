@@ -319,14 +319,6 @@ h3 {
 }
 
 /* Says what a reader has to know before the first sentence. */
-.translated {
-  padding: 0.5rem var(--side);
-  background: var(--straw);
-  color: var(--note-ink);
-  font-size: 0.9375rem;
-  --focus: #17383c;
-}
-
 /* The first screen is a board. The words lie on it like everything else. */
 .hero {
   --focus: #ffffff;
