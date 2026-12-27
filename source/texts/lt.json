@@ -343,7 +343,7 @@
   "joinIssues": "Pranešti apie problemą arba ką nors pasiūlyti",
   "joinCode": "Pasiruošti projektą ir keisti kodą",
   "joinSecurity": "Konfidencialiai pranešti apie saugumo spragą",
-  "name": "Japoniškai zu reiškia piešinį, o kumi – grupę. Iš šių dviejų žodžių sudarėme pavadinimą Zukumi.",
+  "name": "iš japonų kalbos: zu (piešinys) + kumi (grupė)",
   "writtenByAi": "Šios svetainės tekstai ir paveikslėliai sukurti naudojant DI, vertimas taip pat.",
   "translated": "Šį puslapį išvertė mašina, ir jo dar neskaitė nė vienas žmogus, kurio gimtoji kalba yra lietuvių. Pati programa Zukumi kol kas veikia tik anglų ir vokiečių kalbomis.",
   "licence": "Zukumi licencija: {apache}.",
