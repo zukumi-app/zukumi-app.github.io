@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 /** Links for search engines and previews have to be absolute, all others are relative. */
-const site = 'https://zukumi-app.github.io/';
+const site = 'https://zukumi.app/';
 const repository = 'https://github.com/zukumi-app/zukumi';
 /** The released version. No other place names it. */
 const version = '0.1.0';
@@ -205,20 +205,21 @@ for (const [page, { meta }] of Object.entries(pages)) {
   }
 }
 
-// Answers for every missing address, at any depth, so it cannot use relative paths.
+// Answers for every missing address, at any depth, so its links start at the root and everything else is inside.
 const style = read('not-found.css');
-const picture = (name) =>
-  `data:image/svg+xml;base64,${Buffer.from(read(`${name}.svg`)).toString('base64')}`;
+const picture = (path) =>
+  `data:image/svg+xml;base64,${Buffer.from(read(path)).toString('base64')}`;
 write(
   '404.html',
   fill(read('not-found.html'), {
     lang: first.code,
     dir: first.dir,
-    start: `${site}#${source}`,
+    start: `/#${source}`,
     style,
     styleHash: hashOf(style),
-    pictureLight: picture('mascot-search-light'),
-    pictureDark: picture('mascot-search-dark'),
+    icon: picture('../img/favicon.svg'),
+    pictureLight: picture('mascot-search-light.svg'),
+    pictureDark: picture('mascot-search-dark.svg'),
     notFound: escape(first.texts.notFound),
     toStart: escape(first.texts.toStart),
     others: languages
@@ -226,7 +227,7 @@ write(
       .map(
         ({ code, dir, path, texts }) => `      <div lang="${code}" dir="${dir}">
         <p>${escape(texts.notFound)}</p>
-        <p>${link(site + path, escape(texts.toStart))}</p>
+        <p>${link(`/${path}`, escape(texts.toStart))}</p>
       </div>`,
       )
       .join('\n'),
