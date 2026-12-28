@@ -2906,7 +2906,7 @@ ul {
   display: inline-block;
   border-radius: 2px;
   vertical-align: -2px;
-  margin-inline-end: 6px;
+  margin-inline-end: 2px;
 }
 
 .end p a,
@@ -2917,6 +2917,7 @@ ul {
 .end ul {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 0 1.5rem;
   padding: 0;
   list-style: none;
