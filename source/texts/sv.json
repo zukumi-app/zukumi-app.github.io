@@ -3,6 +3,7 @@
   "description": "Flera personer skriver samtidigt på samma tavla. Gratis, med öppen källkod och med europeisk rätt i åtanke.",
   "previewAlt": "En petrolblå tavla med klisterlappar och tre personers pekare, bredvid logotypen och de engelska orden: An online whiteboard for teams. Free and open source. You decide where your data is kept.",
   "languages": "Språk",
+  "skip": "Till innehållet",
   "heading": "En online-whiteboard för team.",
   "headingMore": "Gratis och med öppen källkod.",
   "headingData": "Du bestämmer var dina data lagras.",
@@ -213,7 +214,7 @@
   "idea3": "Tre cyklar",
   "idea4": "Radion från 1974",
   "idea5": "Ett par jeans",
-  "idea6": "Mormors klocka",
+  "idea6": "Mormors golvur",
   "votes": {
     "one": "1 röst",
     "other": "{n} röster"
@@ -228,7 +229,7 @@
   "colorLilac": "lila",
   "allTitle": "Allt för ett projekt får plats på en tavla",
   "all": "Samla, sortera, besluta och dela ut uppgifterna utan att byta verktyg. På en tavla får 20 000 objekt plats.",
-  "allHint": "Det här är en riktig tavla. Välj vad du vill titta på.",
+  "allHint": "Så här ser en tavla ut i Zukumi. Välj vad du vill titta på.",
   "partAll": "Hela tavlan",
   "partNotes": "Lappar",
   "partFlow": "Flödesschema",

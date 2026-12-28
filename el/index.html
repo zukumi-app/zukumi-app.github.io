@@ -62,6 +62,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Στο περιεχόμενο</a>
     <header class="top">
       <a class="logo" href="../el/">
         <picture>
@@ -115,7 +116,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Ένας διαδικτυακός ασπροπίνακας για ομάδες. <span>Δωρεάν και ανοιχτού κώδικα.</span> <span>Εσείς αποφασίζετε πού μένουν τα δεδομένα σας.</span></h1>
@@ -155,7 +156,7 @@
             <h2>Ένα ολόκληρο έργο χωράει σε έναν πίνακα</h2>
             <div>
               <p>Συγκεντρώστε και ταξινομήστε ιδέες, πάρτε αποφάσεις και μοιράστε τις εργασίες χωρίς να αλλάξετε εργαλείο. Ένας πίνακας χωράει 20.000 αντικείμενα.</p>
-              <p>Αυτός είναι ένας πραγματικός πίνακας. Επιλέξτε τι θέλετε να δείτε.</p>
+              <p>Έτσι μοιάζει ένας πίνακας στο Zukumi. Επιλέξτε τι θέλετε να δείτε.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Ένα ολόκληρο έργο χωράει σε έναν πίνακα" hidden>
@@ -254,9 +255,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Μια σημείωση για όλους">
             <div class="same" data-label="Κείμενο της σημείωσης, γράφουν και άλλοι σε αυτό" data-start="Το Σάββατο| επισκευάζουμε ό,τι φέρετε|." data-parts=" από τις 10 έως τις 4| στο παλιό αμαξοστάσιο του τραμ| Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.">Το Σάββατο από τις 10 έως τις 4 επισκευάζουμε ό,τι φέρετε στο παλιό αμαξοστάσιο του τραμ. Τοστιέρες, φωτιστικά, ως και μουσικά κουτιά.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Αντίδραση στη σημείωση" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Αντίχειρας πάνω</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Καρδιά</span><b>1</b></button>

@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Naar de inhoud</a>
     <header class="top">
       <a class="logo" href="../nl/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Een online whiteboard voor teams. <span>Gratis en open source.</span> <span>Jij bepaalt waar je gegevens staan.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Alles voor een project past op één bord</h2>
             <div>
               <p>Verzamel, sorteer, beslis en verdeel de taken zonder van programma te wisselen. Op een bord passen 20.000 objecten.</p>
-              <p>Dit is een echt bord. Kies wat je wilt bekijken.</p>
+              <p>Zo ziet een bord in Zukumi eruit. Kies wat je wilt bekijken.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Alles voor een project past op één bord" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Een notitie voor iedereen">
             <div class="same" data-label="Tekst van de notitie, ook anderen schrijven erin" data-start="Zaterdag| repareren we wat je meebrengt|." data-parts=" van 10 tot 16 uur| naar de oude tramremise| Broodroosters, lampen, zelfs speeldozen.">Zaterdag van 10 tot 16 uur repareren we wat je meebrengt naar de oude tramremise. Broodroosters, lampen, zelfs speeldozen.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Op de notitie reageren" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Duim omhoog</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hart</span><b>1</b></button>
@@ -373,7 +374,7 @@
                 <li class="mint"><span>Drie fietsen</span></li>
                 <li class="lilac"><span>De radio uit 1974</span></li>
                 <li class="salmon"><span>Een spijkerbroek</span></li>
-                <li class="straw"><span>Oma’s klok</span></li>
+                <li class="straw"><span>Oma’s staande klok</span></li>
               </ul>
               <button type="button" class="next" data-start="Stemronde starten" data-end="Stemronde beëindigen" data-again="Opnieuw beginnen" hidden>Stemronde starten</button>
             </div>

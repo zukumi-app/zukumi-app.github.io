@@ -62,6 +62,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">跳到正文</a>
     <header class="top">
       <a class="logo" href="../zh-hans/">
         <picture>
@@ -115,7 +116,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>面向团队的在线白板。 <span>免费且开源。</span> <span>数据存放在哪里，由您决定。</span></h1>
@@ -155,7 +156,7 @@
             <h2>一块白板，容得下整个项目</h2>
             <div>
               <p>收集、整理、决定、分配任务，无需更换工具。一块白板可容纳 20,000 个对象。</p>
-              <p>这是一块真实的白板。选择您想看的部分。</p>
+              <p>Zukumi 的白板就是这个样子。选择您想看的部分。</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="一块白板，容得下整个项目" hidden>
@@ -254,9 +255,9 @@
           </div>
           <div class="sheet" role="group" aria-label="大家共用的便签">
             <div class="same" data-label="便签文字，其他人也在其中书写" data-start="周六|，我们|修理您带来的东西。" data-parts="上午 10 点到下午 4 点|在老电车库|烤面包机、灯具，连八音盒也修。">周六上午 10 点到下午 4 点，我们在老电车库修理您带来的东西。烤面包机、灯具，连八音盒也修。</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="对便签作出回应" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">点赞</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">爱心</span><b>1</b></button>
@@ -372,7 +373,7 @@
                 <li class="mint"><span>三辆自行车</span></li>
                 <li class="lilac"><span>1974 年的收音机</span></li>
                 <li class="salmon"><span>一条牛仔裤</span></li>
-                <li class="straw"><span>奶奶的钟</span></li>
+                <li class="straw"><span>奶奶的落地钟</span></li>
               </ul>
               <button type="button" class="next" data-start="开始投票" data-end="结束投票" data-again="从头开始" hidden>开始投票</button>
             </div>

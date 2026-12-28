@@ -3,6 +3,7 @@
   "description": "Többen írnak egyszerre ugyanarra a táblára. Ingyenes, nyílt forráskódú, és szem előtt tartja az európai jogot.",
   "previewAlt": "Petrolkék tábla cetlikkel és három ember kurzorával, mellette a logó és az angol szöveg: An online whiteboard for teams. Free and open source. You decide where your data is kept.",
   "languages": "Nyelv",
+  "skip": "Ugrás a tartalomhoz",
   "heading": "Online tábla csapatoknak.",
   "headingMore": "Ingyenes és nyílt forráskódú.",
   "headingData": "Ön dönti el, hol tárolja az adatait.",
@@ -213,7 +214,7 @@
   "idea3": "Három kerékpár",
   "idea4": "Az 1974-es rádió",
   "idea5": "Egy farmernadrág",
-  "idea6": "Nagymama órája",
+  "idea6": "Nagymama állóórája",
   "votes": {
     "one": "1 szavazat",
     "other": "{n} szavazat"
@@ -228,7 +229,7 @@
   "colorLilac": "lila",
   "allTitle": "Egy egész projekt elfér egyetlen táblán",
   "all": "Gyűjtsön, rendezzen, döntsön, és ossza ki a feladatokat eszközváltás nélkül. Egy táblán 20 000 objektum fér el.",
-  "allHint": "Ez egy valódi tábla. Válassza ki, mit szeretne megnézni.",
+  "allHint": "Így néz ki egy tábla a Zukumiban. Válassza ki, mit szeretne megnézni.",
   "partAll": "Teljes tábla",
   "partNotes": "Cetlik",
   "partFlow": "Folyamatábra",

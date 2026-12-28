@@ -3,6 +3,7 @@
   "description": "Valkotaulu, jolle useat ihmiset kirjoittavat yhtä aikaa. Ilmainen, avointa lähdekoodia ja tehty eurooppalainen lainsäädäntö mielessä.",
   "previewAlt": "Petrolinsininen taulu, jolla on muistilappuja ja kolmen ihmisen osoittimet, vieressä logo ja englanninkielinen teksti: An online whiteboard for teams. Free and open source. You decide where your data is kept.",
   "languages": "Kieli",
+  "skip": "Siirry sisältöön",
   "heading": "Tiimien valkotaulu verkossa.",
   "headingMore": "Ilmainen ja avointa lähdekoodia.",
   "headingData": "Sinä päätät, missä tietosi ovat.",
@@ -213,7 +214,7 @@
   "idea3": "Kolme polkupyörää",
   "idea4": "Radio vuodelta 1974",
   "idea5": "Farkut",
-  "idea6": "Mummin kello",
+  "idea6": "Mummin kaappikello",
   "votes": {
     "one": "1 ääni",
     "other": "{n} ääntä"
@@ -228,7 +229,7 @@
   "colorLilac": "violetti",
   "allTitle": "Koko projekti mahtuu yhdelle taululle",
   "all": "Kerää, järjestä, päätä ja jaa tehtävät vaihtamatta työkalua. Taululle mahtuu 20 000 kohdetta.",
-  "allHint": "Tämä on oikea taulu. Valitse, mitä haluat katsoa.",
+  "allHint": "Tältä taulu näyttää Zukumissa. Valitse, mitä haluat katsoa.",
   "partAll": "Koko taulu",
   "partNotes": "Laput",
   "partFlow": "Vuokaavio",

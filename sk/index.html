@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Prejsť na obsah</a>
     <header class="top">
       <a class="logo" href="../sk/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Online tabuľa pre tímy. <span>Zadarmo a open source.</span> <span>Vy rozhodujete, kde sú vaše údaje.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Celý projekt sa zmestí na jednu tabuľu</h2>
             <div>
               <p>Zbierajte, trieďte, rozhodujte a rozdeľujte úlohy bez toho, aby ste menili nástroj. Na tabuľu sa zmestí 20 000 objektov.</p>
-              <p>Toto je skutočná tabuľa. Vyberte si, čo si chcete pozrieť.</p>
+              <p>Takto vyzerá tabuľa v Zukumi. Vyberte si, čo si chcete pozrieť.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Celý projekt sa zmestí na jednu tabuľu" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Poznámka pre všetkých">
             <div class="same" data-label="Text poznámky, píšu do nej aj iní" data-start="V sobotu| opravíme|, čo prinesiete." data-parts=" od 10.00 do 16.00| v starej električkovej vozovni| Hriankovače, lampy, ba aj hracie skrinky.">V sobotu od 10.00 do 16.00 opravíme v starej električkovej vozovni, čo prinesiete. Hriankovače, lampy, ba aj hracie skrinky.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagovať na poznámku" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Palec hore</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Srdce</span><b>1</b></button>

@@ -3,6 +3,7 @@
   "description": "Mehrere Personen schreiben gleichzeitig auf demselben Board. Kostenlos, Open Source und mit europäischem Recht im Blick.",
   "previewAlt": "Ein petrolfarbenes Board mit Haftnotizen und den Zeigern von drei Personen, daneben das Logo und die englischen Worte: An online whiteboard for teams. Free and open source. You decide where your data is kept.",
   "languages": "Sprache",
+  "skip": "Zum Inhalt",
   "heading": "Ein Online-Whiteboard für Teams.",
   "headingMore": "Kostenlos und Open Source.",
   "headingData": "Sie entscheiden, wo Ihre Daten liegen.",
@@ -213,7 +214,7 @@
   "idea3": "Drei Fahrräder",
   "idea4": "Das Radio von 1974",
   "idea5": "Eine Jeans",
-  "idea6": "Großmutters Uhr",
+  "idea6": "Omas Standuhr",
   "votes": {
     "one": "1 Stimme",
     "other": "{n} Stimmen"
@@ -228,7 +229,7 @@
   "colorLilac": "violett",
   "allTitle": "Ein ganzes Projekt passt auf ein Board",
   "all": "Sammeln, ordnen, entscheiden und Aufgaben verteilen, ohne das Werkzeug zu wechseln. Auf ein Board passen 20.000 Objekte.",
-  "allHint": "Das ist ein echtes Board. Wählen Sie, was Sie sich ansehen möchten.",
+  "allHint": "So sieht ein Board in Zukumi aus. Wählen Sie, was Sie sich ansehen möchten.",
   "partAll": "Ganzes Board",
   "partNotes": "Notizen",
   "partFlow": "Ablauf",

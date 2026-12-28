@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Siirry sisältöön</a>
     <header class="top">
       <a class="logo" href="../fi/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Tiimien valkotaulu verkossa. <span>Ilmainen ja avointa lähdekoodia.</span> <span>Sinä päätät, missä tietosi ovat.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Koko projekti mahtuu yhdelle taululle</h2>
             <div>
               <p>Kerää, järjestä, päätä ja jaa tehtävät vaihtamatta työkalua. Taululle mahtuu 20 000 kohdetta.</p>
-              <p>Tämä on oikea taulu. Valitse, mitä haluat katsoa.</p>
+              <p>Tältä taulu näyttää Zukumissa. Valitse, mitä haluat katsoa.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Koko projekti mahtuu yhdelle taululle" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Kaikkien yhteinen lappu">
             <div class="same" data-label="Lapun teksti, myös muut kirjoittavat siihen" data-start="Lauantaina| korjaamme tuomasi tavarat|." data-parts=" klo 10–16| vanhassa raitiovaunuhallissa| Leivänpaahtimet, lamput, jopa soittorasiat.">Lauantaina klo 10–16 korjaamme tuomasi tavarat vanhassa raitiovaunuhallissa. Leivänpaahtimet, lamput, jopa soittorasiat.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagoi lappuun" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Peukku ylös</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Sydän</span><b>1</b></button>
@@ -373,7 +374,7 @@
                 <li class="mint"><span>Kolme polkupyörää</span></li>
                 <li class="lilac"><span>Radio vuodelta 1974</span></li>
                 <li class="salmon"><span>Farkut</span></li>
-                <li class="straw"><span>Mummin kello</span></li>
+                <li class="straw"><span>Mummin kaappikello</span></li>
               </ul>
               <button type="button" class="next" data-start="Aloita äänestys" data-end="Lopeta äänestys" data-again="Aloita alusta" hidden>Aloita äänestys</button>
             </div>

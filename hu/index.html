@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Ugrás a tartalomhoz</a>
     <header class="top">
       <a class="logo" href="../hu/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Online tábla csapatoknak. <span>Ingyenes és nyílt forráskódú.</span> <span>Ön dönti el, hol tárolja az adatait.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Egy egész projekt elfér egyetlen táblán</h2>
             <div>
               <p>Gyűjtsön, rendezzen, döntsön, és ossza ki a feladatokat eszközváltás nélkül. Egy táblán 20 000 objektum fér el.</p>
-              <p>Ez egy valódi tábla. Válassza ki, mit szeretne megnézni.</p>
+              <p>Így néz ki egy tábla a Zukumiban. Válassza ki, mit szeretne megnézni.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Egy egész projekt elfér egyetlen táblán" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Egy cetli mindenkinek">
             <div class="same" data-label="A cetli szövege, mások is írják" data-start="Szombaton| megjavítjuk|, amit elhoznak." data-parts=" 10-től 16 óráig| a régi villamosremízben| Kenyérpirítót, lámpát, akár zenedobozt is.">Szombaton 10-től 16 óráig megjavítjuk a régi villamosremízben, amit elhoznak. Kenyérpirítót, lámpát, akár zenedobozt is.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagálás a cetlire" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tetszik</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Szív</span><b>1</b></button>
@@ -373,7 +374,7 @@
                 <li class="mint"><span>Három kerékpár</span></li>
                 <li class="lilac"><span>Az 1974-es rádió</span></li>
                 <li class="salmon"><span>Egy farmernadrág</span></li>
-                <li class="straw"><span>Nagymama órája</span></li>
+                <li class="straw"><span>Nagymama állóórája</span></li>
               </ul>
               <button type="button" class="next" data-start="Szavazás indítása" data-end="Szavazás lezárása" data-again="Újrakezdés" hidden>Szavazás indítása</button>
             </div>
