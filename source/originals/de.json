@@ -8,7 +8,7 @@
   "contactTitle": "Kontakt",
   "privacyPath": "datenschutz",
   "privacyUs": "Wir setzen keine Cookies und zählen keine Besucher. Dieser Hinweis gilt für die Webseite, nicht für die Anwendung Zukumi.",
-  "privacyLanguage": "Die Startseite richtet sich nach den Spracheinstellungen Ihres Browsers. Wählen Sie die Sprache selbst, speichert Ihr Browser diese Auswahl auf Ihrem Gerät. Dort bleibt sie, bis Sie die Daten dieser Webseite im Browser löschen.",
+  "privacyLanguage": "Die Startseite wählt ihre Sprache nach den Spracheinstellungen Ihres Browsers. Wählen Sie die Sprache selbst, speichert Ihr Browser diese Auswahl auf Ihrem Gerät. Dort bleibt sie, bis Sie die Daten dieser Webseite im Browser löschen.",
   "hostingTitle": "Hosting bei GitHub",
   "hosting": "Die Webseite wird bei GitHub Pages gehostet, einem Dienst von GitHub. Wenn Sie eine Seite aufrufen, speichert GitHub aus Sicherheitsgründen Ihre IP-Adresse, auch wenn Sie dort kein Konto haben.",
   "hostingMore": "Wie GitHub Daten sonst verarbeitet, steht in der {statement}. Sie gilt auch, wenn Sie einem Link zu GitHub folgen.",
