@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Till innehållet</a>
     <header class="top">
       <a class="logo" href="../sv/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>En online-whiteboard för team. <span>Gratis och med öppen källkod.</span> <span>Du bestämmer var dina data lagras.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Allt för ett projekt får plats på en tavla</h2>
             <div>
               <p>Samla, sortera, besluta och dela ut uppgifterna utan att byta verktyg. På en tavla får 20 000 objekt plats.</p>
-              <p>Det här är en riktig tavla. Välj vad du vill titta på.</p>
+              <p>Så här ser en tavla ut i Zukumi. Välj vad du vill titta på.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Allt för ett projekt får plats på en tavla" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="En lapp för alla">
             <div class="same" data-label="Lappens text, andra skriver också i den" data-start="På lördag| lagar vi det du tar med dig|." data-parts=" kl. 10–16| till den gamla spårvagnshallen| Brödrostar, lampor, till och med speldosor.">På lördag kl. 10–16 lagar vi det du tar med dig till den gamla spårvagnshallen. Brödrostar, lampor, till och med speldosor.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagera på lappen" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tummen upp</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjärta</span><b>1</b></button>
@@ -373,7 +374,7 @@
                 <li class="mint"><span>Tre cyklar</span></li>
                 <li class="lilac"><span>Radion från 1974</span></li>
                 <li class="salmon"><span>Ett par jeans</span></li>
-                <li class="straw"><span>Mormors klocka</span></li>
+                <li class="straw"><span>Mormors golvur</span></li>
               </ul>
               <button type="button" class="next" data-start="Starta omröstning" data-end="Avsluta omröstning" data-again="Börja om" hidden>Starta omröstning</button>
             </div>

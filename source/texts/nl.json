@@ -3,6 +3,7 @@
   "description": "Meerdere mensen schrijven tegelijk op hetzelfde bord. Gratis, open source en gemaakt met het Europese recht in gedachten.",
   "previewAlt": "Een petrolkleurig bord met plaknotities en de cursors van drie mensen, naast het logo en de Engelse woorden: An online whiteboard for teams. Free and open source. You decide where your data is kept.",
   "languages": "Taal",
+  "skip": "Naar de inhoud",
   "heading": "Een online whiteboard voor teams.",
   "headingMore": "Gratis en open source.",
   "headingData": "Jij bepaalt waar je gegevens staan.",
@@ -213,7 +214,7 @@
   "idea3": "Drie fietsen",
   "idea4": "De radio uit 1974",
   "idea5": "Een spijkerbroek",
-  "idea6": "Oma’s klok",
+  "idea6": "Oma’s staande klok",
   "votes": {
     "one": "1 stem",
     "other": "{n} stemmen"
@@ -228,7 +229,7 @@
   "colorLilac": "paars",
   "allTitle": "Alles voor een project past op één bord",
   "all": "Verzamel, sorteer, beslis en verdeel de taken zonder van programma te wisselen. Op een bord passen 20.000 objecten.",
-  "allHint": "Dit is een echt bord. Kies wat je wilt bekijken.",
+  "allHint": "Zo ziet een bord in Zukumi eruit. Kies wat je wilt bekijken.",
   "partAll": "Hele bord",
   "partNotes": "Notities",
   "partFlow": "Stroomschema",

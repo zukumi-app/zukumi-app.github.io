@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Přejít k obsahu</a>
     <header class="top">
       <a class="logo" href="../cs/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Online tabule pro týmy. <span>Zdarma a open source.</span> <span>Kde budou vaše data, určujete vy.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Vše k projektu se vejde na jednu tabuli</h2>
             <div>
               <p>Sbírejte, třiďte, rozhodujte a rozdělujte úkoly, aniž byste měnili nástroj. Na tabuli je místo pro 20 000 objektů.</p>
-              <p>Tohle je skutečná tabule. Zvolte, co si chcete prohlédnout.</p>
+              <p>Takhle vypadá tabule v Zukumi. Zvolte, co si chcete prohlédnout.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Vše k projektu se vejde na jednu tabuli" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Lístek pro všechny">
             <div class="same" data-label="Text lístku, píšou do něj i ostatní" data-start="V sobotu| opravíme, co přinesete|." data-parts=" od 10 do 16| do staré tramvajové vozovny| Toustovače, lampy, dokonce i hrací skříňky.">V sobotu od 10 do 16 opravíme, co přinesete do staré tramvajové vozovny. Toustovače, lampy, dokonce i hrací skříňky.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagovat na lístek" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Palec nahoru</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Srdce</span><b>1</b></button>

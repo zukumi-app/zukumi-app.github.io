@@ -3,6 +3,7 @@
   "description": "多人同时在同一块白板上书写。免费、开源，并以欧洲法律为重点。",
   "previewAlt": "一块深蓝绿色的白板，上面有便签和三个人的光标，旁边是标志和英文字样：An online whiteboard for teams. Free and open source. You decide where your data is kept.",
   "languages": "语言",
+  "skip": "跳到正文",
   "heading": "面向团队的在线白板。",
   "headingMore": "免费且开源。",
   "headingData": "数据存放在哪里，由您决定。",
@@ -211,7 +212,7 @@
   "idea3": "三辆自行车",
   "idea4": "1974 年的收音机",
   "idea5": "一条牛仔裤",
-  "idea6": "奶奶的钟",
+  "idea6": "奶奶的落地钟",
   "votes": {
     "other": "{n} 票"
   },
@@ -225,7 +226,7 @@
   "colorLilac": "紫色",
   "allTitle": "一块白板，容得下整个项目",
   "all": "收集、整理、决定、分配任务，无需更换工具。一块白板可容纳 20,000 个对象。",
-  "allHint": "这是一块真实的白板。选择您想看的部分。",
+  "allHint": "Zukumi 的白板就是这个样子。选择您想看的部分。",
   "partAll": "整块白板",
   "partNotes": "便签",
   "partFlow": "流程图",

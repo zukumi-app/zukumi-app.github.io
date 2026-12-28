@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Przejdź do treści</a>
     <header class="top">
       <a class="logo" href="../pl/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Tablica online dla zespołów. <span>Za darmo i open source.</span> <span>Ty decydujesz, gdzie leżą Twoje dane.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Cały projekt mieści się na jednej tablicy</h2>
             <div>
               <p>Zbieraj, porządkuj, decyduj i rozdzielaj zadania bez zmiany narzędzia. Na tablicy mieści się 20 000 obiektów.</p>
-              <p>To prawdziwa tablica. Wybierz, co chcesz obejrzeć.</p>
+              <p>Tak wygląda tablica w Zukumi. Wybierz, co chcesz obejrzeć.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Cały projekt mieści się na jednej tablicy" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Notatka dla wszystkich">
             <div class="same" data-label="Tekst notatki, inni też w niej piszą" data-start="W sobotę| naprawiamy to, co przyniesiesz|." data-parts=" od 10 do 16| do starej zajezdni tramwajowej| Tostery, lampy, a nawet pozytywki.">W sobotę od 10 do 16 naprawiamy to, co przyniesiesz do starej zajezdni tramwajowej. Tostery, lampy, a nawet pozytywki.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Zareaguj na notatkę" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Kciuk w górę</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Serce</span><b>1</b></button>

@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Gå til indholdet</a>
     <header class="top">
       <a class="logo" href="../da/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Et online-whiteboard til teams. <span>Gratis og open source.</span> <span>Du bestemmer, hvor dine data ligger.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Der er plads til et helt projekt på én tavle</h2>
             <div>
               <p>Saml, sortér, beslut og fordel opgaverne uden at skifte værktøj. En tavle har plads til 20.000 objekter.</p>
-              <p>Det her er en rigtig tavle. Vælg, hvad du vil se på.</p>
+              <p>Sådan ser en tavle ud i Zukumi. Vælg, hvad du vil se på.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Der er plads til et helt projekt på én tavle" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="En note til alle">
             <div class="same" data-label="Notens tekst, andre skriver også i den" data-start="På lørdag| reparerer vi det, du tager med|." data-parts=" fra kl. 10 til 16| til det gamle sporvognsdepot| Brødristere, lamper, endda spilledåser.">På lørdag fra kl. 10 til 16 reparerer vi det, du tager med til det gamle sporvognsdepot. Brødristere, lamper, endda spilledåser.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagér på noten" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Tommel op</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Hjerte</span><b>1</b></button>

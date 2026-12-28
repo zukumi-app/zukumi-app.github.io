@@ -63,6 +63,7 @@
     <script type="module" src="../look.js"></script>
   </head>
   <body>
+    <a class="skip" href="#content">Vai al contenuto</a>
     <header class="top">
       <a class="logo" href="../it/">
         <picture>
@@ -116,7 +117,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main id="content">
       <section class="hero" id="board">
         <div class="wide intro">
           <h1>Una lavagna online per i team. <span>Gratuita e open source.</span> <span>Decidi tu dove stanno i tuoi dati.</span></h1>
@@ -156,7 +157,7 @@
             <h2>Un intero progetto sta su una sola board</h2>
             <div>
               <p>Raccogli, ordina, decidi e assegna i compiti senza cambiare strumento. Una board ha spazio per 20.000 oggetti.</p>
-              <p>Questa è una board vera. Scegli cosa vuoi guardare.</p>
+              <p>Ecco come si presenta una board in Zukumi. Scegli cosa vuoi guardare.</p>
             </div>
           </div>
           <div class="parts" role="group" aria-label="Un intero progetto sta su una sola board" hidden>
@@ -255,9 +256,9 @@
           </div>
           <div class="sheet" role="group" aria-label="Una nota per tutti">
             <div class="same" data-label="Testo della nota, ci stanno scrivendo anche altri" data-start="Sabato| ripariamo ciò che porti|." data-parts=" dalle 10 alle 16| al vecchio deposito dei tram| Tostapane, lampade, perfino carillon.">Sabato dalle 10 alle 16 ripariamo ciò che porti al vecchio deposito dei tram. Tostapane, lampade, perfino carillon.</div>
-            <div class="caret aylin" aria-hidden="true"><span>Aylin<i> Torun</i></span></div>
-            <div class="caret lotte" aria-hidden="true"><span>Lotte<i> Winkelried</i></span></div>
-            <div class="caret jonas" aria-hidden="true"><span>Jonas<i> Perlich</i></span></div>
+            <div class="caret aylin" aria-hidden="true" hidden><span>Aylin<i> Torun</i></span></div>
+            <div class="caret lotte" aria-hidden="true" hidden><span>Lotte<i> Winkelried</i></span></div>
+            <div class="caret jonas" aria-hidden="true" hidden><span>Jonas<i> Perlich</i></span></div>
             <div class="reactions" role="group" aria-label="Reagisci alla nota" hidden>
               <button type="button" aria-pressed="false"><i aria-hidden="true">👍</i><span class="spoken">Pollice in su</span><b>2</b></button>
               <button type="button" aria-pressed="false"><i aria-hidden="true">❤️</i><span class="spoken">Cuore</span><b>1</b></button>

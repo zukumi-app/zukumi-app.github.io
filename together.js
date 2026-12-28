@@ -126,6 +126,7 @@ for (const reaction of reactions) {
   });
 }
 sheet.querySelector('.reactions').hidden = false;
+for (const { caret } of people) caret.hidden = false;
 
 function label() {
   button.textContent = isPaused ? button.dataset.go : button.dataset.pause;
