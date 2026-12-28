@@ -2902,6 +2902,13 @@ ul {
 }
 
 /* Names and short links stay in one piece. */
+.end .origin svg {
+  display: inline-block;
+  border-radius: 2px;
+  vertical-align: -2px;
+  margin-inline-end: 6px;
+}
+
 .end p a,
 .intro .small a {
   white-space: nowrap;
