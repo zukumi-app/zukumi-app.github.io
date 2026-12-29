@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
-    <title>Zukumi, o quadro branco online de código aberto</title>
+    <title>Zukumi: quadro branco online open source no seu servidor</title>
     <link rel="canonical" href="https://zukumi.app/pt/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -33,10 +33,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="../scene.css">
-    <meta name="description" content="Várias pessoas escrevem ao mesmo tempo no mesmo quadro. Gratuito, de código aberto e a pensar no direito europeu.">
+    <meta name="description" content="O Zukumi é um quadro branco online gratuito e de código aberto para workshops e retrospetivas. A sua equipa escreve em conjunto, e o alojamento é seu.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi, o quadro branco online de código aberto">
-    <meta property="og:description" content="Várias pessoas escrevem ao mesmo tempo no mesmo quadro. Gratuito, de código aberto e a pensar no direito europeu.">
+    <meta property="og:title" content="Zukumi: quadro branco online open source no seu servidor">
+    <meta property="og:description" content="O Zukumi é um quadro branco online gratuito e de código aberto para workshops e retrospetivas. A sua equipa escreve em conjunto, e o alojamento é seu.">
     <meta property="og:url" content="https://zukumi.app/pt/">
     <meta property="og:locale" content="pt">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -44,6 +44,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Um quadro azul-petróleo com notas autocolantes e os cursores de três pessoas, ao lado do logótipo e das palavras em inglês: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/pt/","description":"O Zukumi é um quadro branco online gratuito e de código aberto para workshops e retrospetivas. A sua equipa escreve em conjunto, e o alojamento é seu.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Todos escrevem ao mesmo tempo, até na mesma frase","Escrita oculta, revelação em conjunto","Continue a escrever, mesmo sem ligação","Conduza workshops com temporizador e votação","Os seus dados ficam consigo, e pode trabalhar sem rato","Gratuito e independente de qualquer fornecedor"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
@@ -127,7 +128,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">Ver no GitHub</a>
             <a class="button quiet" href="#start">Como começar</a>
           </p>
-          <p class="small">A versão 0.1.3 serve para experimentar. <a href="#missing">O que falta</a></p>
+          <p class="small">A versão 0.2.0 serve para experimentar. <a href="#missing">O que falta</a></p>
         </div>
         <div class="play" role="group" aria-label="Quadro de demonstração para experimentar" data-text="Texto da nota" data-move="Mover a nota, também com as teclas de seta" data-moved="Nota movida" data-typed="Um rádio de 1974|Calças de ganga rotas no joelho">
           <div class="frame" aria-hidden="true"><span>Antes de sábado</span></div>
@@ -240,7 +241,7 @@
             <div><dt>Exportação</dt><dd>Leve o seu trabalho em PDF, PNG, SVG, CSV ou num ficheiro de quadro.</dd></div>
             <div><dt>Modelos</dt><dd>Comece com um quadro pronto ou guarde o seu como modelo.</dd></div>
             <div><dt>Apresentação</dt><dd>Cada moldura torna-se um diapositivo e os outros acompanham.</dd></div>
-            <div><dt>Convidados</dt><dd>Convide pessoas através de um link que pode revogar.</dd></div>
+            <div><dt>Convidados</dt><dd>Convide pessoas através de um link. Escolhe durante quanto tempo é válido e pode revogá-lo.</dd></div>
           </dl>
         </div>
       </section>
@@ -515,12 +516,12 @@
           <div class="lead">
             <h2>O que falta</h2>
             <div>
-              <p><strong>Por enquanto, não utilize o Zukumi numa rede nem com dados reais.</strong></p>
+              <p><strong>Por enquanto, não utilize o Zukumi com pessoas reais nem com dados reais.</strong></p>
               <ul>
-                <li>O Zukumi só funciona no seu próprio computador, ainda não num servidor para outras pessoas.</li>
-                <li>Não há um verdadeiro início de sessão, escolhe-se uma pessoa fictícia.</li>
-                <li>As contas podem ser bloqueadas, mas não eliminadas.</li>
                 <li>A segurança foi verificada por agentes de IA, mas ainda não por um especialista humano.</li>
+                <li>Existe um guia para instalar o Zukumi num servidor. Ainda ninguém o experimentou num servidor novo.</li>
+                <li>O início de sessão com a conta da sua organização só foi experimentado, até agora, com o Keycloak numa única máquina. No seu próprio computador, continua a escolher uma pessoa fictícia.</li>
+                <li>O Zukumi não envia e-mails, nem mesmo para convites.</li>
                 <li>Ainda ninguém experimentou o Zukumi manualmente no Safari, com um leitor de ecrã real ou num tablet.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Todos os problemas conhecidos (em inglês)</a></p>
@@ -549,9 +550,9 @@
         <div>
           <p>O Zukumi é disponibilizado sob a licença <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
           <p>O tipo de letra é o Figtree, sob a <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>do japonês: zu (desenho) + kumi (grupo)</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>do japonês: <span lang="ja">図</span> zu (desenho) + <span lang="ja">組</span> kumi (grupo)</p>
           <p>Os textos e as imagens deste site foram criados com IA, tal como a tradução.</p>
-          <p>Esta página foi traduzida por uma máquina e ainda não foi lida por nenhum falante nativo. Por enquanto, o próprio Zukumi só está disponível em inglês e alemão. <a href="../#en" lang="en" hreflang="en">English</a></p>
+          <p>Esta página foi traduzida por uma máquina e ainda não foi lida por nenhum falante nativo. O próprio Zukumi está disponível em onze línguas, e esses textos também ainda não foram lidos por nenhum falante nativo. <a href="../#en" lang="en" hreflang="en">English</a></p>
         </div>
         <ul>
           <li><a href="../legal-notice/" hreflang="en">Aviso legal (inglês)</a></li>

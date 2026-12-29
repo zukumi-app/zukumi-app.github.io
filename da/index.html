@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
-    <title>Zukumi, online-whiteboardet med åben kildekode</title>
+    <title>Zukumi: online-whiteboard med open source, du selv hoster</title>
     <link rel="canonical" href="https://zukumi.app/da/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -33,10 +33,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="../scene.css">
-    <meta name="description" content="Flere skriver på den samme tavle på samme tid. Gratis, open source og skabt med europæisk ret for øje.">
+    <meta name="description" content="Zukumi er et gratis online-whiteboard med open source til workshops og retrospektiver. Dit team skriver på samme tavle på samme tid, og du hoster det selv.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi, online-whiteboardet med åben kildekode">
-    <meta property="og:description" content="Flere skriver på den samme tavle på samme tid. Gratis, open source og skabt med europæisk ret for øje.">
+    <meta property="og:title" content="Zukumi: online-whiteboard med open source, du selv hoster">
+    <meta property="og:description" content="Zukumi er et gratis online-whiteboard med open source til workshops og retrospektiver. Dit team skriver på samme tavle på samme tid, og du hoster det selv.">
     <meta property="og:url" content="https://zukumi.app/da/">
     <meta property="og:locale" content="da">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -44,6 +44,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="En petroleumsfarvet tavle med klæbesedler og markørerne fra tre personer, ved siden af logoet og de engelske ord: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/da/","description":"Zukumi er et gratis online-whiteboard med open source til workshops og retrospektiver. Dit team skriver på samme tavle på samme tid, og du hoster det selv.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Alle skriver på samme tid, selv i den samme sætning","Skriv skjult, afslør sammen","Skriv videre, også uden forbindelse","Led workshops med timer og afstemning","Dine data bliver hos dig, og du kan arbejde uden mus","Gratis og uafhængig af udbydere"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
@@ -127,7 +128,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">Se på GitHub</a>
             <a class="button quiet" href="#start">Sådan starter du</a>
           </p>
-          <p class="small">Version 0.1.3 er til at prøve af. <a href="#missing">Det, der stadig mangler</a></p>
+          <p class="small">Version 0.2.0 er til at prøve af. <a href="#missing">Det, der stadig mangler</a></p>
         </div>
         <div class="play" role="group" aria-label="Demotavle, du kan prøve" data-text="Notens tekst" data-move="Flyt noten, også med piletasterne" data-moved="Note flyttet" data-typed="En radio fra 1974|Jeans med hul på knæet">
           <div class="frame" aria-hidden="true"><span>Inden lørdag</span></div>
@@ -240,7 +241,7 @@
             <div><dt>Eksport</dt><dd>Tag dit arbejde med dig som PDF, PNG, SVG, CSV eller en tavlefil.</dd></div>
             <div><dt>Skabeloner</dt><dd>Start med en færdig tavle, eller gem din egen som skabelon.</dd></div>
             <div><dt>Præsentation</dt><dd>Hver ramme bliver til et dias, og de andre følger med.</dd></div>
-            <div><dt>Gæster</dt><dd>Invitér folk med et link, som du kan tilbagekalde.</dd></div>
+            <div><dt>Gæster</dt><dd>Invitér folk med et link. Du bestemmer, hvor længe det gælder, og kan tilbagekalde det.</dd></div>
           </dl>
         </div>
       </section>
@@ -515,12 +516,12 @@
           <div class="lead">
             <h2>Det, der stadig mangler</h2>
             <div>
-              <p><strong>Brug ikke Zukumi på et netværk eller med rigtige data endnu.</strong></p>
+              <p><strong>Brug ikke Zukumi med rigtige personer eller rigtige data endnu.</strong></p>
               <ul>
-                <li>Zukumi kører indtil videre kun på din egen computer, ikke på en server til andre.</li>
-                <li>Der er ikke noget rigtigt login, du vælger en opdigtet person.</li>
-                <li>Konti kan låses, men ikke slettes.</li>
                 <li>AI-agenter har tjekket sikkerheden, men det har ingen menneskelig ekspert gjort endnu.</li>
+                <li>Der er en vejledning til at installere Zukumi på en server. Ingen har prøvet den på en ny server endnu.</li>
+                <li>Login med din organisations konto er indtil videre kun afprøvet med Keycloak på en enkelt computer. På din egen computer vælger du stadig en opdigtet person.</li>
+                <li>Zukumi sender ingen e-mails, heller ikke ved invitationer.</li>
                 <li>Ingen har afprøvet det manuelt i Safari, med en rigtig skærmlæser eller på en tablet.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Alle kendte fejl (engelsk)</a></p>
@@ -549,9 +550,9 @@
         <div>
           <p>Zukumi er udgivet under licensen <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
           <p>Skrifttypen er Figtree, under <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>fra japansk: zu (tegning) + kumi (gruppe)</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>fra japansk: <span lang="ja">図</span> zu (tegning) + <span lang="ja">組</span> kumi (gruppe)</p>
           <p>Teksterne og billederne på dette website er lavet med AI, og det er oversættelsen også.</p>
-          <p>En maskine har oversat denne side, og ingen med dansk som modersmål har læst den endnu. Selve Zukumi findes indtil videre kun på engelsk og tysk. <a href="../#en" lang="en" hreflang="en">English</a></p>
+          <p>En maskine har oversat denne side, og ingen med dansk som modersmål har læst den endnu. Selve Zukumi findes på elleve sprog, og heller ikke de tekster er endnu læst af nogen med sproget som modersmål. <a href="../#en" lang="en" hreflang="en">English</a></p>
         </div>
         <ul>
           <li><a href="../legal-notice/" hreflang="en">Juridiske oplysninger (engelsk)</a></li>

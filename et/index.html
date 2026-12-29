@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
-    <title>Zukumi, avatud lähtekoodiga veebitahvel</title>
+    <title>Zukumi: avatud lähtekoodiga veebitahvel oma serveris</title>
     <link rel="canonical" href="https://zukumi.app/et/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -33,10 +33,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="../scene.css">
-    <meta name="description" content="Veebitahvel, millele saab korraga kirjutada mitu inimest. Tasuta, avatud lähtekoodiga ja loodud Euroopa õigust silmas pidades.">
+    <meta name="description" content="Zukumi on tasuta avatud lähtekoodiga veebitahvel töötubade ja retrospektiivide jaoks. Teie meeskond kirjutab korraga ühel tahvlil, mida majutate ise.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi, avatud lähtekoodiga veebitahvel">
-    <meta property="og:description" content="Veebitahvel, millele saab korraga kirjutada mitu inimest. Tasuta, avatud lähtekoodiga ja loodud Euroopa õigust silmas pidades.">
+    <meta property="og:title" content="Zukumi: avatud lähtekoodiga veebitahvel oma serveris">
+    <meta property="og:description" content="Zukumi on tasuta avatud lähtekoodiga veebitahvel töötubade ja retrospektiivide jaoks. Teie meeskond kirjutab korraga ühel tahvlil, mida majutate ise.">
     <meta property="og:url" content="https://zukumi.app/et/">
     <meta property="og:locale" content="et">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -44,6 +44,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Sinakasroheline tahvel kleepmärkmete ja kolme inimese kursoritega, kõrval logo ja ingliskeelne tekst: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/et/","description":"Zukumi on tasuta avatud lähtekoodiga veebitahvel töötubade ja retrospektiivide jaoks. Teie meeskond kirjutab korraga ühel tahvlil, mida majutate ise.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Kõik kirjutavad korraga, isegi samas lauses","Kirjutage varjatult, avaldage koos","Kirjutage edasi, ka ilma ühenduseta","Juhtige töötube taimeri ja hääletusega","Teie andmed jäävad teie kätte ja töötada saab ka hiireta","Tasuta ja ühestki pakkujast sõltumatu"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
@@ -127,7 +128,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">Vaata GitHubis</a>
             <a class="button quiet" href="#start">Kuidas alustada</a>
           </p>
-          <p class="small">Versioon 0.1.3 on mõeldud proovimiseks. <a href="#missing">Mis on veel puudu</a></p>
+          <p class="small">Versioon 0.2.0 on mõeldud proovimiseks. <a href="#missing">Mis on veel puudu</a></p>
         </div>
         <div class="play" role="group" aria-label="Demotahvel proovimiseks" data-text="Märkme tekst" data-move="Teisalda märge, ka nooleklahvidega" data-moved="Märge teisaldatud" data-typed="1974. aasta raadio|Teksad, põlv katki">
           <div class="frame" aria-hidden="true"><span>Enne laupäeva</span></div>
@@ -240,7 +241,7 @@
             <div><dt>Eksport</dt><dd>Võtke oma töö kaasa PDF-, PNG-, SVG-, CSV- või tahvlifailina.</dd></div>
             <div><dt>Mallid</dt><dd>Alustage valmis tahvlist või salvestage enda oma mallina.</dd></div>
             <div><dt>Esitlemine</dt><dd>Igast raamist saab slaid ja teised jälgivad esitlust.</dd></div>
-            <div><dt>Külalised</dt><dd>Kutsuge inimesi lingiga, mille saate tühistada.</dd></div>
+            <div><dt>Külalised</dt><dd>Kutsuge inimesi lingiga. Teie määrate, kui kaua see kehtib, ja saate selle tühistada.</dd></div>
           </dl>
         </div>
       </section>
@@ -515,12 +516,12 @@
           <div class="lead">
             <h2>Mis on veel puudu</h2>
             <div>
-              <p><strong>Ärge kasutage Zukumit veel arvutivõrgus ega päris andmetega.</strong></p>
+              <p><strong>Ärge kasutage Zukumit veel päris inimeste ega päris andmetega.</strong></p>
               <ul>
-                <li>Zukumi töötab ainult teie enda arvutis, mitte veel serveris teiste jaoks.</li>
-                <li>Päris sisselogimist ei ole, valite väljamõeldud isiku.</li>
-                <li>Kontosid saab lukustada, aga mitte kustutada.</li>
                 <li>Turvalisust on kontrollinud tehisintellekti agendid, aga mitte veel ükski inimekspert.</li>
+                <li>Zukumi serverisse paigaldamiseks on juhend. Uues serveris ei ole seda veel keegi proovinud.</li>
+                <li>Teie organisatsiooni kontoga sisselogimist on seni proovitud ainult Keycloakiga ühes arvutis. Oma arvutis valite endiselt väljamõeldud isiku.</li>
+                <li>Zukumi ei saada e-kirju, ka mitte kutsete jaoks.</li>
                 <li>Keegi ei ole Zukumit veel käsitsi proovinud Safaris, päris ekraanilugejaga ega tahvelarvutis.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Kõik teadaolevad probleemid (inglise keeles)</a></p>
@@ -549,9 +550,9 @@
         <div>
           <p>Zukumi litsents on <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
           <p>Kirjatüüp on Figtree, selle litsents on <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>jaapani keelest: zu (joonistus) + kumi (rühm)</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>jaapani keelest: <span lang="ja">図</span> zu (joonistus) + <span lang="ja">組</span> kumi (rühm)</p>
           <p>Selle veebisaidi tekstid ja pildid on loodud tehisintellektiga, tõlge samuti.</p>
-          <p>Selle lehe on tõlkinud masin ja ükski eesti emakeelega inimene ei ole seda veel lugenud. Zukumi ise on seni ainult inglise ja saksa keeles. <a href="../#en" lang="en" hreflang="en">English</a></p>
+          <p>Selle lehe on tõlkinud masin ja ükski eesti emakeelega inimene ei ole seda veel lugenud. Zukumi ise on olemas üheteistkümnes keeles ja ka neid tekste ei ole veel lugenud ükski inimene, kelle emakeel see on. <a href="../#en" lang="en" hreflang="en">English</a></p>
         </div>
         <ul>
           <li><a href="../legal-notice/" hreflang="en">Õigusteave (inglise)</a></li>

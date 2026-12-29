@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
-    <title>Zukumi：开源在线白板</title>
+    <title>Zukumi：可自行托管的开源在线白板</title>
     <link rel="canonical" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -33,10 +33,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="../scene.css">
-    <meta name="description" content="多人同时在同一块白板上书写。免费、开源，并以欧洲法律为重点。">
+    <meta name="description" content="Zukumi 是一款免费的开源在线白板，适合工作坊和回顾会议。您的团队可以同时在同一块白板上书写，白板由您自行托管。">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi：开源在线白板">
-    <meta property="og:description" content="多人同时在同一块白板上书写。免费、开源，并以欧洲法律为重点。">
+    <meta property="og:title" content="Zukumi：可自行托管的开源在线白板">
+    <meta property="og:description" content="Zukumi 是一款免费的开源在线白板，适合工作坊和回顾会议。您的团队可以同时在同一块白板上书写，白板由您自行托管。">
     <meta property="og:url" content="https://zukumi.app/zh-hans/">
     <meta property="og:locale" content="zh-Hans">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -44,6 +44,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="一块深蓝绿色的白板，上面有便签和三个人的光标，旁边是标志和英文字样：An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/zh-hans/","description":"Zukumi 是一款免费的开源在线白板，适合工作坊和回顾会议。您的团队可以同时在同一块白板上书写，白板由您自行托管。","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["所有人同时书写，甚至在同一句话里","先隐藏书写，再一起揭晓","没有网络连接，也能继续书写","用计时器和投票主持工作坊","数据留在您手中，没有鼠标也能用","免费，且不依赖任何供应商"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
@@ -126,7 +127,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">在 GitHub 上查看</a>
             <a class="button quiet" href="#start">如何开始</a>
           </p>
-          <p class="small">版本 0.1.3 仅供试用。<a href="#missing">还缺什么</a></p>
+          <p class="small">版本 0.2.0 仅供试用。<a href="#missing">还缺什么</a></p>
         </div>
         <div class="play" role="group" aria-label="可试用的演示白板" data-text="便签文字" data-move="移动便签，也可使用方向键" data-moved="便签已移动" data-typed="1974 年的收音机|膝盖破洞的牛仔裤">
           <div class="frame" aria-hidden="true"><span>周六之前</span></div>
@@ -239,7 +240,7 @@
             <div><dt>导出</dt><dd>将您的成果导出为 PDF、PNG、SVG、CSV 或白板文件。</dd></div>
             <div><dt>模板</dt><dd>从现成的白板开始，或将自己的白板保存为模板。</dd></div>
             <div><dt>演示</dt><dd>每个画框变成一张幻灯片，其他人跟随观看。</dd></div>
-            <div><dt>访客</dt><dd>通过可以撤销的链接邀请他人。</dd></div>
+            <div><dt>访客</dt><dd>通过链接邀请他人。您可以决定链接的有效期，也可以撤销链接。</dd></div>
           </dl>
         </div>
       </section>
@@ -514,12 +515,12 @@
           <div class="lead">
             <h2>还缺什么</h2>
             <div>
-              <p><strong>目前请勿在网络中运行 Zukumi，也请勿将它用于真实数据。</strong></p>
+              <p><strong>目前请勿让真实人员使用 Zukumi，也请勿将它用于真实数据。</strong></p>
               <ul>
-                <li>Zukumi 目前只能在您自己的电脑上运行，还不能在服务器上供他人使用。</li>
-                <li>没有真正的登录功能，您选择的是一个虚构的人物。</li>
-                <li>账号可以锁定，但不能删除。</li>
                 <li>AI 智能体检查过安全性，但还没有人类专家检查过。</li>
+                <li>我们提供了在服务器上安装 Zukumi 的指南，但还没有人在新服务器上试过。</li>
+                <li>使用您所在组织的账号登录，目前只在一台电脑上配合 Keycloak 试过。在您自己的电脑上，您选择的仍是一个虚构的人物。</li>
+                <li>Zukumi 不会发送电子邮件，邀请他人时也不会。</li>
                 <li>还没有人在 Safari 中、在平板电脑上或配合真正的屏幕阅读器亲手试用过。</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">所有已知问题（英文）</a></p>
@@ -548,9 +549,9 @@
         <div>
           <p>Zukumi 采用 <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a> 许可证。</p>
           <p>字体为 Figtree，采用 <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a> 许可。</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>源自日语：zu（图）+ kumi（组）</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>源自日语：<span lang="ja">図</span> zu（绘图）+ <span lang="ja">組</span> kumi（小组）</p>
           <p>本网站的文字和图片是用 AI 制作的，翻译也是。</p>
-          <p>本页由机器翻译，还没有母语人士读过。目前 Zukumi 本身只有英文版和德文版。 <a href="../#en" lang="en" hreflang="en">English</a></p>
+          <p>本页由机器翻译，还没有母语人士读过。Zukumi 本身有十一种语言，这些文字同样还没有母语人士读过。 <a href="../#en" lang="en" hreflang="en">English</a></p>
         </div>
         <ul>
           <li><a href="../legal-notice/" hreflang="en">法律声明 (英语)</a></li>

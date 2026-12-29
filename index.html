@@ -26,7 +26,7 @@
   const path = paths[codes.find((code) => Object.hasOwn(paths, code))];
   if (path) location.replace(path);
 })();</script>
-    <title>Zukumi, the open-source online whiteboard</title>
+    <title>Zukumi: open-source online whiteboard you host yourself</title>
     <link rel="canonical" href="https://zukumi.app/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -55,10 +55,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="scene.css">
-    <meta name="description" content="Several people write on the same board at once. Free, open source and with European law in mind.">
+    <meta name="description" content="Zukumi is a free, open-source online whiteboard for workshops and retrospectives. Your team writes on one board at once, and you host it yourself.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi, the open-source online whiteboard">
-    <meta property="og:description" content="Several people write on the same board at once. Free, open source and with European law in mind.">
+    <meta property="og:title" content="Zukumi: open-source online whiteboard you host yourself">
+    <meta property="og:description" content="Zukumi is a free, open-source online whiteboard for workshops and retrospectives. Your team writes on one board at once, and you host it yourself.">
     <meta property="og:url" content="https://zukumi.app/">
     <meta property="og:locale" content="en">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -66,6 +66,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A petrol board with sticky notes and the pointers of three people, next to the logo and the words: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/","description":"Zukumi is a free, open-source online whiteboard for workshops and retrospectives. Your team writes on one board at once, and you host it yourself.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Everybody writes at the same time, even in the same sentence","Write hidden, reveal together","Keep writing, even without a connection","Run workshops with a timer and votes","Your data stays with you, and you can work without a mouse","Free and independent of any vendor"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
@@ -149,7 +150,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">View on GitHub</a>
             <a class="button quiet" href="#start">How to start</a>
           </p>
-          <p class="small">Version 0.1.3 is for trying it out. <a href="#missing">What is still missing</a></p>
+          <p class="small">Version 0.2.0 is for trying it out. <a href="#missing">What is still missing</a></p>
         </div>
         <div class="play" role="group" aria-label="Demo board to try out" data-text="Text of the note" data-move="Move the note, with the arrow keys as well" data-moved="Note moved" data-typed="A radio from 1974|Jeans, torn at the knee">
           <div class="frame" aria-hidden="true"><span>Before Saturday</span></div>
@@ -262,7 +263,7 @@
             <div><dt>Export</dt><dd>Take your work with you as PDF, PNG, SVG, CSV or a board file.</dd></div>
             <div><dt>Templates</dt><dd>Start with a finished board or save your own as a template.</dd></div>
             <div><dt>Present</dt><dd>Every frame becomes a slide, and the others follow.</dd></div>
-            <div><dt>Guests</dt><dd>Invite people with a link that you can revoke.</dd></div>
+            <div><dt>Guests</dt><dd>Invite people with a link. You choose how long it is valid and can revoke it.</dd></div>
           </dl>
         </div>
       </section>
@@ -371,13 +372,13 @@
           <div class="lead">
             <h2>Run workshops with a timer and votes</h2>
             <div>
-              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and brief are on everybody’s screen.</p>
+              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and instructions are on everybody’s screen.</p>
               <p>Until the end everybody sees only their own votes. Zukumi never shows who voted for what.</p>
             </div>
           </div>
           <div class="session" role="group" aria-label="A vote to try out" data-step="1" data-left="{n} of 3 votes left" data-done="{n} of 4 done" data-over="The vote has ended." data-votes="0 votes|1 vote|2 votes|3 votes|4 votes|5 votes|6 votes|7 votes|8 votes|9 votes" data-given="Vote given, {n} of 3 left." data-taken="Vote taken back, {n} of 3 left." data-none="You have no votes left." data-winner="The vote has ended. In front: {text}, {votes}.">
             <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Brief</li><li>Vote</li><li>Ranking</li></ol>
+              <ol class="steps"><li aria-current="step">Instructions</li><li>Vote</li><li>Ranking</li></ol>
               <p class="question">What do we repair first?</p>
               <div class="clock">
                 <p class="spoken">Time left</p>
@@ -537,12 +538,12 @@
           <div class="lead">
             <h2>What is not there yet</h2>
             <div>
-              <p><strong>Do not run Zukumi on a network or with real data yet.</strong></p>
+              <p><strong>Do not use Zukumi with real people or real data yet.</strong></p>
               <ul>
-                <li>Zukumi runs only on your own computer, not on a server for others yet.</li>
-                <li>There is no real sign-in, you pick a made-up person.</li>
-                <li>Accounts can be locked but not deleted.</li>
                 <li>AI agents have checked the security, no human expert has yet.</li>
+                <li>There is a guide for installing Zukumi on a server. Nobody has tried it on a new server yet.</li>
+                <li>Signing in with the account of your organisation has only been tried with Keycloak on a single machine so far. On your own computer you still pick a made-up person.</li>
+                <li>Zukumi sends no e-mails, not even for invitations.</li>
                 <li>Nobody has tried it by hand in Safari, with a real screen reader or on a tablet.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">All known issues</a></p>
@@ -571,7 +572,7 @@
         <div>
           <p>Zukumi is licensed under <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
           <p>The typeface is Figtree, under the <a href="fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>from Japanese: zu (drawing) + kumi (group)</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>from Japanese: <span lang="ja">図</span> zu (drawing) + <span lang="ja">組</span> kumi (group)</p>
           <p>The texts and pictures on this website were made with AI, and so was the translation.</p>
         </div>
         <ul>

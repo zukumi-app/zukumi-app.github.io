@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
-    <title>Zukumi, le tableau blanc en ligne open source</title>
+    <title>Zukumi : tableau blanc en ligne open source, auto-hébergé</title>
     <link rel="canonical" href="https://zukumi.app/fr/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -33,10 +33,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="../scene.css">
-    <meta name="description" content="Plusieurs personnes écrivent en même temps sur le même tableau. Gratuit, open source et conçu en tenant compte du droit européen.">
+    <meta name="description" content="Zukumi est un tableau blanc en ligne gratuit et open source pour les ateliers et les rétrospectives. Votre équipe écrit ensemble, et vous l’hébergez.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi, le tableau blanc en ligne open source">
-    <meta property="og:description" content="Plusieurs personnes écrivent en même temps sur le même tableau. Gratuit, open source et conçu en tenant compte du droit européen.">
+    <meta property="og:title" content="Zukumi : tableau blanc en ligne open source, auto-hébergé">
+    <meta property="og:description" content="Zukumi est un tableau blanc en ligne gratuit et open source pour les ateliers et les rétrospectives. Votre équipe écrit ensemble, et vous l’hébergez.">
     <meta property="og:url" content="https://zukumi.app/fr/">
     <meta property="og:locale" content="fr">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -44,6 +44,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Un tableau bleu pétrole avec des pense-bêtes et les pointeurs de trois personnes, à côté du logo et de ces mots en anglais : An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/fr/","description":"Zukumi est un tableau blanc en ligne gratuit et open source pour les ateliers et les rétrospectives. Votre équipe écrit ensemble, et vous l’hébergez.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Tout le monde écrit en même temps, même dans la même phrase","Écrire à l’aveugle, révéler ensemble","Continuez d’écrire, même sans connexion","Animez des ateliers avec minuteur et votes","Vos données restent chez vous, et vous pouvez travailler sans souris","Gratuit et indépendant de tout fournisseur"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
@@ -127,7 +128,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">Voir sur GitHub</a>
             <a class="button quiet" href="#start">Comment démarrer</a>
           </p>
-          <p class="small">La version 0.1.3 sert à faire des essais. <a href="#missing">Ce qui manque encore</a></p>
+          <p class="small">La version 0.2.0 sert à faire des essais. <a href="#missing">Ce qui manque encore</a></p>
         </div>
         <div class="play" role="group" aria-label="Tableau de démonstration à essayer" data-text="Texte de la note" data-move="Déplacer la note, aussi avec les touches fléchées" data-moved="Note déplacée" data-typed="Une radio de 1974|Un jean déchiré au genou">
           <div class="frame" aria-hidden="true"><span>Avant samedi</span></div>
@@ -240,7 +241,7 @@
             <div><dt>Exportation</dt><dd>Emportez votre travail en PDF, PNG, SVG, CSV ou sous forme de fichier de tableau.</dd></div>
             <div><dt>Modèles</dt><dd>Partez d’un tableau tout prêt ou enregistrez le vôtre comme modèle.</dd></div>
             <div><dt>Présentation</dt><dd>Chaque cadre devient une diapositive, et les autres suivent.</dd></div>
-            <div><dt>Invités</dt><dd>Invitez des personnes avec un lien que vous pouvez révoquer.</dd></div>
+            <div><dt>Invités</dt><dd>Invitez des personnes avec un lien. Vous choisissez sa durée de validité et pouvez le révoquer.</dd></div>
           </dl>
         </div>
       </section>
@@ -386,7 +387,7 @@
       <section class="law" id="law">
         <div class="wide keys-part">
           <div class="lead">
-            <h2>Vos données restent chez vous, et vous pouvez travailler sans souris</h2>
+            <h2>Vos données restent chez vous, et vous pouvez travailler sans souris</h2>
             <div>
               <p>Les exigences de l’UE en matière de protection des données et d’accessibilité orientent ce que nous développons et l’ordre dans lequel nous le faisons.</p>
               <p>Essayez ici même : d’abord le tableau sans souris, puis les droits d’accès à un tableau.</p>
@@ -515,12 +516,12 @@
           <div class="lead">
             <h2>Ce qui manque encore</h2>
             <div>
-              <p><strong>N’utilisez pas encore Zukumi sur un réseau ni avec des données réelles.</strong></p>
+              <p><strong>N’utilisez pas encore Zukumi avec de vraies personnes ni avec des données réelles.</strong></p>
               <ul>
-                <li>Pour l’instant, Zukumi ne tourne que sur votre ordinateur, pas encore sur un serveur pour d’autres personnes.</li>
-                <li>Il n’y a pas de véritable authentification, vous choisissez une personne fictive.</li>
-                <li>Les comptes peuvent être verrouillés, mais pas supprimés.</li>
                 <li>Des agents d’IA ont vérifié la sécurité, aucun spécialiste humain ne l’a encore fait.</li>
+                <li>Un guide explique comment installer Zukumi sur un serveur. Personne ne l’a encore essayé sur un nouveau serveur.</li>
+                <li>La connexion avec le compte de votre organisation n’a été essayée pour l’instant qu’avec Keycloak, sur une seule machine. Sur votre propre ordinateur, vous choisissez toujours une personne fictive.</li>
+                <li>Zukumi n’envoie aucun e-mail, pas même pour les invitations.</li>
                 <li>Personne n’a encore essayé Zukumi à la main dans Safari, ni avec un vrai lecteur d’écran, ni sur une tablette.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Tous les problèmes connus (en anglais)</a></p>
@@ -549,9 +550,9 @@
         <div>
           <p>Zukumi est distribué sous licence <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
           <p>La police de caractères est Figtree, sous licence <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>du japonais : zu (dessin) + kumi (groupe)</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>du japonais : <span lang="ja">図</span> zu (dessin) + <span lang="ja">組</span> kumi (groupe)</p>
           <p>Les textes et les images de ce site ont été créés avec l’IA, la traduction aussi.</p>
-          <p>Une machine a traduit cette page, et aucune personne de langue maternelle française ne l’a encore relue. Pour l’instant, Zukumi lui-même n’existe qu’en anglais et en allemand. <a href="../#en" lang="en" hreflang="en">English</a></p>
+          <p>Une machine a traduit cette page, et aucune personne de langue maternelle française ne l’a encore relue. Zukumi lui-même existe en onze langues, et aucune personne dont c’est la langue maternelle n’a encore relu ces textes non plus. <a href="../#en" lang="en" hreflang="en">English</a></p>
         </div>
         <ul>
           <li><a href="../legal-notice/" hreflang="en">Mentions légales (anglais)</a></li>

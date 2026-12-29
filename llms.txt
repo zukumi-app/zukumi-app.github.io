@@ -1,0 +1,45 @@
+# Zukumi
+
+> Zukumi is a free, open-source online whiteboard for teams. Several people write on the same board at once. You host it yourself, so you decide where your data is kept.
+
+Zukumi runs in the browser and is made for workshops, retrospectives, planning and everyday teamwork. The current version is 0.2.0, and it is for trying it out. The licence is Apache-2.0, commercial use is allowed too.
+
+**Do not use Zukumi with real people or real data yet.** AI agents have checked the security, no human expert has yet.
+
+What it can do:
+
+- Notes, text, shapes, connectors, frames, pen, images, tables, Kanban boards and mind maps on one board
+- Live pointers, comments, reactions and following a person
+- Hidden writing: others see your note only when all notes are revealed together
+- Workshops with an agenda, a timer, votes, templates and a presentation, and guests who join by link
+- Writing without a connection: changes wait in the browser and are sent later
+- Keyboard control and a list view of the board
+- Teams, projects, access rights, versions, search and an audit log
+- Export as PDF, PNG, SVG, CSV and board file
+- Sign-in with the account of an organisation through OpenID Connect
+- Installation on a server with encrypted backups and alarms
+- Menus and messages in eleven languages: Arabic, Chinese, English, French, German, Hindi, Italian, Japanese, Portuguese, Russian and Spanish
+- No trackers, and nothing is loaded from other companies
+
+What is missing:
+
+- The sign-in has only been tried with Keycloak on a single machine, and nobody has tried the installation on a new server.
+- Zukumi sends no e-mails, not even for invitations.
+- Nobody has tried it by hand in Safari, with a real screen reader or on a tablet.
+- No native speaker has read the texts yet. AI wrote and translated them.
+- If somebody writes in the same hidden note on two devices, text can get lost.
+- Nobody has certified Zukumi. European law, data protection and accessibility first, is the goal.
+
+## Documentation
+
+- [Start](https://github.com/zukumi-app/zukumi#start): try Zukumi on your own computer with Docker
+- [Operation](https://github.com/zukumi-app/zukumi/blob/main/docs/operation.md): install it on a server, backups, updates and settings
+- [Privacy and security](https://github.com/zukumi-app/zukumi/blob/main/docs/privacy-and-security.md): what is stored, for how long, and what has been checked
+- [Known issues](https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md): what does not work yet and what helps
+- [Roadmap](https://github.com/zukumi-app/zukumi/blob/main/docs/roadmap.md): what comes next
+- [Changelog](https://github.com/zukumi-app/zukumi/blob/main/CHANGELOG.md): what has changed in each version
+
+## Website
+
+- [Start page](https://zukumi.app/): demos to try out, in 25 languages
+- [Privacy](https://zukumi.app/privacy/): what happens to data on the website

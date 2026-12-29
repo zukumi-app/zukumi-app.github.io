@@ -38,6 +38,8 @@ const navigation = ['navHidden', 'navLaw', 'navTogether', 'navOffline', 'navWork
 const navigationRoom = 61.5;
 /** Whole sentences may grow more, nothing stands beside them. */
 const isSentence = (text) => lengthOf(text) > 40;
+/** Search engines cut off longer ones. */
+const searchRoom = { title: 60, description: 160 };
 /** Pieces of one text that several people write, so they begin and end with spaces on purpose. */
 const isPiece = (key) => /^together(A|B|C|Aylin|Lotte|Jonas)$/.test(key);
 
@@ -102,6 +104,11 @@ function checkOne({ code, texts }, languages) {
     if (text === original) same += 1;
   }
 
+  for (const [key, room] of Object.entries(searchRoom)) {
+    const { length } = [...texts[key]];
+    if (length > room) report(key, `has ${length} characters, search engines show about ${room}`);
+  }
+
   const name = new Intl.DisplayNames(code, { type: 'language' }).of(code);
   const row = navigation.reduce((sum, key) => sum + lengthOf(texts[key]) + 1.33, lengthOf(name));
   if (row > navigationRoom) report('nav…', `all chapters and “${name}” together are ${Math.round(row)} wide, there is room for ${navigationRoom}`);
@@ -136,6 +143,36 @@ export function check(languages, translated) {
     .filter((key) => JSON.stringify(source.texts[key]) !== JSON.stringify(translated[key]))
     .map((key) => `${key}: changed in ${source.code}. Update it in all languages, then copy the new text to source/translated.json`);
   return [...changed, ...measured.flatMap((language) => checkOne(language, measured))];
+}
+
+const alternatesIn = (markup) =>
+  [...markup.matchAll(/rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(([, code, href]) => `${code} ${href}`).join('\n');
+
+/** What search engines would misunderstand in the finished pages and in the list of them, one line for each problem. */
+export function checkSearch(pages, sitemap) {
+  const listed = new Map(
+    [...sitemap.matchAll(/<url>.*?<loc>([^<]+)<\/loc>.*?<\/url>/gs)].map(([entry, address]) => [address, alternatesIn(entry)]),
+  );
+  const problems = [];
+  const addresses = new Set();
+  for (const [path, html] of pages) {
+    const address = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
+    addresses.add(address);
+    const isListed = listed.has(address);
+    if (isListed === html.includes('<meta name="robots" content="noindex">')) {
+      problems.push(`${path || '/'}: ${isListed ? 'stays out of search engines, but is in the sitemap' : 'is missing in the sitemap'}`);
+    }
+    if (isListed && listed.get(address) !== alternatesIn(html)) problems.push(`${path || '/'}: names other languages than the sitemap`);
+    for (const [, facts] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
+      try {
+        JSON.parse(facts);
+      } catch (problem) {
+        problems.push(`${path || '/'}: the structured data cannot be read, ${problem.message}`);
+      }
+    }
+  }
+  for (const address of listed.keys()) if (!addresses.has(address)) problems.push(`${address}: is in the sitemap, but there is no such page`);
+  return problems;
 }
 
 if (import.meta.url === pathToFileURL(argv[1]).href) {

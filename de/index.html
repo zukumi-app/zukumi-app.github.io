@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'">
-    <title>Zukumi, das quelloffene Online-Whiteboard</title>
+    <title>Zukumi: Online-Whiteboard, Open Source und selbst gehostet</title>
     <link rel="canonical" href="https://zukumi.app/de/">
     <link rel="alternate" hreflang="en" href="https://zukumi.app/">
     <link rel="alternate" hreflang="cs" href="https://zukumi.app/cs/">
@@ -33,10 +33,10 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="../scene.css">
-    <meta name="description" content="Mehrere Personen schreiben gleichzeitig auf demselben Board. Kostenlos, Open Source und mit europäischem Recht im Blick.">
+    <meta name="description" content="Zukumi ist ein Online-Whiteboard für Workshops und Retrospektiven, kostenlos und Open Source. Ihr Team schreibt gemeinsam, und Sie hosten es selbst.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zukumi, das quelloffene Online-Whiteboard">
-    <meta property="og:description" content="Mehrere Personen schreiben gleichzeitig auf demselben Board. Kostenlos, Open Source und mit europäischem Recht im Blick.">
+    <meta property="og:title" content="Zukumi: Online-Whiteboard, Open Source und selbst gehostet">
+    <meta property="og:description" content="Zukumi ist ein Online-Whiteboard für Workshops und Retrospektiven, kostenlos und Open Source. Ihr Team schreibt gemeinsam, und Sie hosten es selbst.">
     <meta property="og:url" content="https://zukumi.app/de/">
     <meta property="og:locale" content="de">
     <meta property="og:image" content="https://zukumi.app/img/social-preview.png">
@@ -44,6 +44,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ein petrolfarbenes Board mit Haftnotizen und den Zeigern von drei Personen, daneben das Logo und die englischen Worte: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/de/","description":"Zukumi ist ein Online-Whiteboard für Workshops und Retrospektiven, kostenlos und Open Source. Ihr Team schreibt gemeinsam, und Sie hosten es selbst.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Alle schreiben gleichzeitig, sogar im selben Satz","Verdeckt schreiben, gemeinsam aufdecken","Weiterschreiben, auch ohne Verbindung","Workshops mit Timer und Abstimmung leiten","Ihre Daten bleiben bei Ihnen, und es geht auch ohne Maus","Kostenlos und unabhängig von einem Anbieter"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
@@ -127,7 +128,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">Auf GitHub ansehen</a>
             <a class="button quiet" href="#start">So starten Sie</a>
           </p>
-          <p class="small">Version 0.1.3 ist zum Ausprobieren da. <a href="#missing">Was noch fehlt</a></p>
+          <p class="small">Version 0.2.0 ist zum Ausprobieren da. <a href="#missing">Was noch fehlt</a></p>
         </div>
         <div class="play" role="group" aria-label="Demo-Board zum Ausprobieren" data-text="Text der Notiz" data-move="Notiz verschieben, auch mit den Pfeiltasten" data-moved="Notiz verschoben" data-typed="Ein Radio von 1974|Jeans mit Loch am Knie">
           <div class="frame" aria-hidden="true"><span>Bis Samstag</span></div>
@@ -240,7 +241,7 @@
             <div><dt>Export</dt><dd>Nehmen Sie Ihre Arbeit als PDF, PNG, SVG, CSV oder Board-Datei mit.</dd></div>
             <div><dt>Vorlagen</dt><dd>Beginnen Sie mit einem fertigen Board oder sichern Sie Ihr eigenes als Vorlage.</dd></div>
             <div><dt>Präsentieren</dt><dd>Jeder Rahmen wird zu einer Folie, und die anderen sehen zu.</dd></div>
-            <div><dt>Gäste</dt><dd>Laden Sie mit einem Link ein, den Sie widerrufen können.</dd></div>
+            <div><dt>Gäste</dt><dd>Laden Sie mit einem Link ein. Sie bestimmen, wie lange er gilt, und können ihn widerrufen.</dd></div>
           </dl>
         </div>
       </section>
@@ -349,13 +350,13 @@
           <div class="lead">
             <h2>Workshops mit Timer und Abstimmung leiten</h2>
             <div>
-              <p>Bereiten Sie den Ablauf vor und starten Sie dann einen Schritt nach dem anderen: schreiben, abstimmen, präsentieren. Timer und Auftrag stehen bei allen auf dem Bildschirm.</p>
+              <p>Bereiten Sie den Ablauf vor und starten Sie dann einen Schritt nach dem anderen: schreiben, abstimmen, präsentieren. Timer und Aufgabe stehen bei allen auf dem Bildschirm.</p>
               <p>Bis zum Ende sieht jede Person nur ihre eigenen Stimmen. Wer wofür gestimmt hat, zeigt Zukumi nie.</p>
             </div>
           </div>
           <div class="session" role="group" aria-label="Eine Abstimmung zum Ausprobieren" data-step="1" data-left="Noch {n} von 3 Stimmen" data-done="{n} von 4 fertig" data-over="Die Abstimmung ist beendet." data-votes="0 Stimmen|1 Stimme|2 Stimmen|3 Stimmen|4 Stimmen|5 Stimmen|6 Stimmen|7 Stimmen|8 Stimmen|9 Stimmen" data-given="Stimme gegeben, noch {n} von 3." data-taken="Stimme zurückgenommen, noch {n} von 3." data-none="Sie haben keine Stimmen mehr." data-winner="Die Abstimmung ist beendet. Vorn liegt: {text}, {votes}.">
             <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Auftrag</li><li>Abstimmung</li><li>Rangliste</li></ol>
+              <ol class="steps"><li aria-current="step">Aufgabe</li><li>Abstimmung</li><li>Rangliste</li></ol>
               <p class="question">Was reparieren wir zuerst?</p>
               <div class="clock">
                 <p class="spoken">Restzeit</p>
@@ -515,12 +516,12 @@
           <div class="lead">
             <h2>Was noch fehlt</h2>
             <div>
-              <p><strong>Setzen Sie Zukumi noch nicht in einem Netzwerk oder mit echten Daten ein.</strong></p>
+              <p><strong>Setzen Sie Zukumi noch nicht mit echten Personen oder echten Daten ein.</strong></p>
               <ul>
-                <li>Zukumi läuft nur auf dem eigenen Rechner, noch nicht auf einem Server für andere.</li>
-                <li>Eine richtige Anmeldung fehlt, Sie wählen eine erfundene Person.</li>
-                <li>Konten lassen sich sperren, aber nicht löschen.</li>
                 <li>KI-Agenten haben die Sicherheit geprüft, menschliche Fachleute noch nicht.</li>
+                <li>Für die Installation auf einem Server gibt es eine Anleitung. Auf einem neuen Server hat sie noch niemand ausprobiert.</li>
+                <li>Die Anmeldung mit dem Konto Ihrer Organisation ist bisher nur mit Keycloak auf einem einzelnen Rechner ausprobiert. Auf dem eigenen Rechner wählen Sie weiter eine erfundene Person.</li>
+                <li>Zukumi verschickt keine E-Mails, auch nicht bei Einladungen.</li>
                 <li>In Safari, mit einem echten Screenreader oder auf einem Tablet hat es noch niemand von Hand ausprobiert.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Alle bekannten Fehler (Englisch)</a></p>
@@ -549,7 +550,7 @@
         <div>
           <p>Zukumi steht unter der Lizenz <a href="https://github.com/zukumi-app/zukumi/blob/main/LICENSE">Apache-2.0</a>.</p>
           <p>Die Schrift ist Figtree, unter der <a href="../fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
-          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span><br>aus dem Japanischen: zu (Zeichnung) + kumi (Gruppe)</p>
+          <p><b lang="en" dir="ltr">Zukumi</b> <span lang="ja-Latn-fonipa" dir="ltr">[zuˈkuːmi]</span> <span lang="ja" dir="ltr">ズクミ</span><br>aus dem Japanischen: <span lang="ja">図</span> zu (Zeichnung) + <span lang="ja">組</span> kumi (Gruppe)</p>
           <p>Texte und Bilder dieser Webseite sind mit KI entstanden, auch die Übersetzung.</p>
         </div>
         <ul>
