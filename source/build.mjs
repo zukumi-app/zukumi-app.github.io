@@ -1,6 +1,6 @@
 // Writes the finished pages: node source/build.mjs
 // A new language needs a file with its texts in source/texts, named after its code. source/check.mjs says what is wrong with it.
-// What only exists in the languages people have read is in source/originals: the legal notice, privacy and the missing page.
+// What only exists in some languages is in source/originals: the legal notice, privacy and the missing page.
 // source/translated.json holds the English texts the translations were made from.
 // The legal notice comes from imprint-source.txt in a folder above: name and address, last the e-mail address.
 import { createHash } from 'node:crypto';
@@ -17,6 +17,8 @@ const licence = 'Apache-2.0';
 const statement =
   'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
 const source = 'en';
+/** The languages in which people have read the texts. All others are marked as translated by a machine. */
+const proofread = ['de', 'en'];
 /** The languages of the application, not those of this website. */
 const spoken = ['ar', 'de', 'en', 'es', 'fr', 'hi', 'it', 'ja', 'pt', 'ru', 'zh-Hans'];
 
@@ -65,8 +67,8 @@ const languages = [...textsIn('texts')]
   })
   .sort((one, other) => (other.code === source) - (one.code === source) || collator.compare(one.name, other.name));
 const [first] = languages;
-/** The languages in which people have read the texts. All others are marked as translated by a machine. */
-const proofread = languages.filter(({ original }) => original !== undefined);
+/** The languages that have every page. */
+const complete = languages.filter(({ original }) => original !== undefined);
 
 const problems = check(languages, JSON.parse(read('translated.json')));
 if (problems.length > 0) throw new Error(`The texts are not ready:\n${problems.join('\n')}`);
@@ -131,15 +133,15 @@ function formsOf(forms, code) {
   return countable.map((number) => forms[rules.select(number)].replace('{n}', String(number))).join('|');
 }
 
-/** The start page is in every language, the others only where people have read them. The legal notice stays out of search engines. */
+/** The start page is in every language, the others only in the complete ones. The legal notice stays out of search engines. */
 const pages = {
   home: { folder: () => '', meta: read('home-meta.html'), offered: languages },
   legal: {
     folder: ({ legalPath }) => `${legalPath}/`,
     meta: '    <meta name="robots" content="noindex">',
-    offered: proofread,
+    offered: complete,
   },
-  privacy: { folder: ({ privacyPath }) => `${privacyPath}/`, meta: '', offered: proofread },
+  privacy: { folder: ({ privacyPath }) => `${privacyPath}/`, meta: '', offered: complete },
 };
 const scripts = {
   home: read('demos.html'),
@@ -218,7 +220,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
       privacyHref: to('privacy', legalLanguage),
       legalLang: legalLanguage === language ? '' : ` hreflang="${source}"`,
       inEnglish: legalLanguage === language ? '' : ` (${escape(english)})`,
-      note: original === undefined
+      note: !proofread.includes(code)
         ? `          <p>${values.translated} <a href="${to(page, first)}" lang="${source}" hreflang="${source}">${first.name}</a></p>\n`
         : '',
       title: page === 'home' ? values.title : `${values[`${page}Title`]} – Zukumi`,
@@ -277,7 +279,7 @@ const unfindable = checkSearch(written, sitemap);
 if (unfindable.length > 0) throw new Error(`Search engines would misunderstand the pages:\n${unfindable.join('\n')}`);
 write('sitemap.xml', sitemap);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
-write('llms.txt', fill(read('llms.txt'), { site, repository, version, licence }));
+write('llms.txt', fill(read('llms.txt'), { site, repository, version, licence, languages: String(languages.length) }));
 
 /** Every link inside of the website has to lead to a page and a place that exist. */
 for (const [path, html] of written) {
@@ -308,7 +310,7 @@ write(
     pictureDark: picture('mascot-search-dark.svg'),
     notFound: escape(first.original.notFound),
     toStart: escape(first.original.toStart),
-    others: proofread
+    others: complete
       .filter((language) => language !== first)
       .map(
         ({ code, dir, path, original }) => `      <div lang="${code}" dir="${dir}">

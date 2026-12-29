@@ -101,7 +101,11 @@
   word-break: keep-all;
 }
 
-:is(h1, h2, h3):lang(ja) {
+:lang(ja) {
+  line-break: strict;
+}
+
+:is(h1, h2, h3, .note .text, .cards .text, .words, [class^="f-"]):lang(ja) {
   word-break: auto-phrase;
 }
 
