@@ -127,7 +127,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">Auf GitHub ansehen</a>
             <a class="button quiet" href="#start">So starten Sie</a>
           </p>
-          <p class="small">Version 0.1.3 ist zum Ausprobieren da. <a href="#missing">Was noch fehlt</a></p>
+          <p class="small">Version 0.2.0 ist zum Ausprobieren da. <a href="#missing">Was noch fehlt</a></p>
         </div>
         <div class="play" role="group" aria-label="Demo-Board zum Ausprobieren" data-text="Text der Notiz" data-move="Notiz verschieben, auch mit den Pfeiltasten" data-moved="Notiz verschoben" data-typed="Ein Radio von 1974|Jeans mit Loch am Knie">
           <div class="frame" aria-hidden="true"><span>Bis Samstag</span></div>
@@ -240,7 +240,7 @@
             <div><dt>Export</dt><dd>Nehmen Sie Ihre Arbeit als PDF, PNG, SVG, CSV oder Board-Datei mit.</dd></div>
             <div><dt>Vorlagen</dt><dd>Beginnen Sie mit einem fertigen Board oder sichern Sie Ihr eigenes als Vorlage.</dd></div>
             <div><dt>Präsentieren</dt><dd>Jeder Rahmen wird zu einer Folie, und die anderen sehen zu.</dd></div>
-            <div><dt>Gäste</dt><dd>Laden Sie mit einem Link ein, den Sie widerrufen können.</dd></div>
+            <div><dt>Gäste</dt><dd>Laden Sie mit einem Link ein. Sie bestimmen, wie lange er gilt, und können ihn widerrufen.</dd></div>
           </dl>
         </div>
       </section>
@@ -349,13 +349,13 @@
           <div class="lead">
             <h2>Workshops mit Timer und Abstimmung leiten</h2>
             <div>
-              <p>Bereiten Sie den Ablauf vor und starten Sie dann einen Schritt nach dem anderen: schreiben, abstimmen, präsentieren. Timer und Auftrag stehen bei allen auf dem Bildschirm.</p>
+              <p>Bereiten Sie den Ablauf vor und starten Sie dann einen Schritt nach dem anderen: schreiben, abstimmen, präsentieren. Timer und Aufgabe stehen bei allen auf dem Bildschirm.</p>
               <p>Bis zum Ende sieht jede Person nur ihre eigenen Stimmen. Wer wofür gestimmt hat, zeigt Zukumi nie.</p>
             </div>
           </div>
           <div class="session" role="group" aria-label="Eine Abstimmung zum Ausprobieren" data-step="1" data-left="Noch {n} von 3 Stimmen" data-done="{n} von 4 fertig" data-over="Die Abstimmung ist beendet." data-votes="0 Stimmen|1 Stimme|2 Stimmen|3 Stimmen|4 Stimmen|5 Stimmen|6 Stimmen|7 Stimmen|8 Stimmen|9 Stimmen" data-given="Stimme gegeben, noch {n} von 3." data-taken="Stimme zurückgenommen, noch {n} von 3." data-none="Sie haben keine Stimmen mehr." data-winner="Die Abstimmung ist beendet. Vorn liegt: {text}, {votes}.">
             <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Auftrag</li><li>Abstimmung</li><li>Rangliste</li></ol>
+              <ol class="steps"><li aria-current="step">Aufgabe</li><li>Abstimmung</li><li>Rangliste</li></ol>
               <p class="question">Was reparieren wir zuerst?</p>
               <div class="clock">
                 <p class="spoken">Restzeit</p>
@@ -515,12 +515,12 @@
           <div class="lead">
             <h2>Was noch fehlt</h2>
             <div>
-              <p><strong>Setzen Sie Zukumi noch nicht in einem Netzwerk oder mit echten Daten ein.</strong></p>
+              <p><strong>Setzen Sie Zukumi noch nicht mit echten Personen oder echten Daten ein.</strong></p>
               <ul>
-                <li>Zukumi läuft nur auf dem eigenen Rechner, noch nicht auf einem Server für andere.</li>
-                <li>Eine richtige Anmeldung fehlt, Sie wählen eine erfundene Person.</li>
-                <li>Konten lassen sich sperren, aber nicht löschen.</li>
                 <li>KI-Agenten haben die Sicherheit geprüft, menschliche Fachleute noch nicht.</li>
+                <li>Für die Installation auf einem Server gibt es eine Anleitung. Auf einem neuen Server hat sie noch niemand ausprobiert.</li>
+                <li>Die Anmeldung mit dem Konto Ihrer Organisation ist bisher nur mit Keycloak auf einem einzelnen Rechner ausprobiert. Auf dem eigenen Rechner wählen Sie weiter eine erfundene Person.</li>
+                <li>Zukumi verschickt keine E-Mails, auch nicht bei Einladungen.</li>
                 <li>In Safari, mit einem echten Screenreader oder auf einem Tablet hat es noch niemand von Hand ausprobiert.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">Alle bekannten Fehler (Englisch)</a></p>

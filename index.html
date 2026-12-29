@@ -149,7 +149,7 @@
             <a class="button" href="https://github.com/zukumi-app/zukumi">View on GitHub</a>
             <a class="button quiet" href="#start">How to start</a>
           </p>
-          <p class="small">Version 0.1.3 is for trying it out. <a href="#missing">What is still missing</a></p>
+          <p class="small">Version 0.2.0 is for trying it out. <a href="#missing">What is still missing</a></p>
         </div>
         <div class="play" role="group" aria-label="Demo board to try out" data-text="Text of the note" data-move="Move the note, with the arrow keys as well" data-moved="Note moved" data-typed="A radio from 1974|Jeans, torn at the knee">
           <div class="frame" aria-hidden="true"><span>Before Saturday</span></div>
@@ -262,7 +262,7 @@
             <div><dt>Export</dt><dd>Take your work with you as PDF, PNG, SVG, CSV or a board file.</dd></div>
             <div><dt>Templates</dt><dd>Start with a finished board or save your own as a template.</dd></div>
             <div><dt>Present</dt><dd>Every frame becomes a slide, and the others follow.</dd></div>
-            <div><dt>Guests</dt><dd>Invite people with a link that you can revoke.</dd></div>
+            <div><dt>Guests</dt><dd>Invite people with a link. You choose how long it is valid and can revoke it.</dd></div>
           </dl>
         </div>
       </section>
@@ -371,13 +371,13 @@
           <div class="lead">
             <h2>Run workshops with a timer and votes</h2>
             <div>
-              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and brief are on everybody’s screen.</p>
+              <p>Prepare the steps of a workshop, then start one after the other: write, vote, present. Timer and instructions are on everybody’s screen.</p>
               <p>Until the end everybody sees only their own votes. Zukumi never shows who voted for what.</p>
             </div>
           </div>
           <div class="session" role="group" aria-label="A vote to try out" data-step="1" data-left="{n} of 3 votes left" data-done="{n} of 4 done" data-over="The vote has ended." data-votes="0 votes|1 vote|2 votes|3 votes|4 votes|5 votes|6 votes|7 votes|8 votes|9 votes" data-given="Vote given, {n} of 3 left." data-taken="Vote taken back, {n} of 3 left." data-none="You have no votes left." data-winner="The vote has ended. In front: {text}, {votes}.">
             <div class="lead-side">
-              <ol class="steps"><li aria-current="step">Brief</li><li>Vote</li><li>Ranking</li></ol>
+              <ol class="steps"><li aria-current="step">Instructions</li><li>Vote</li><li>Ranking</li></ol>
               <p class="question">What do we repair first?</p>
               <div class="clock">
                 <p class="spoken">Time left</p>
@@ -537,12 +537,12 @@
           <div class="lead">
             <h2>What is not there yet</h2>
             <div>
-              <p><strong>Do not run Zukumi on a network or with real data yet.</strong></p>
+              <p><strong>Do not use Zukumi with real people or real data yet.</strong></p>
               <ul>
-                <li>Zukumi runs only on your own computer, not on a server for others yet.</li>
-                <li>There is no real sign-in, you pick a made-up person.</li>
-                <li>Accounts can be locked but not deleted.</li>
                 <li>AI agents have checked the security, no human expert has yet.</li>
+                <li>There is a guide for installing Zukumi on a server. Nobody has tried it on a new server yet.</li>
+                <li>Signing in with the account of your organisation has only been tried with Keycloak on a single machine so far. On your own computer you still pick a made-up person.</li>
+                <li>Zukumi sends no e-mails, not even for invitations.</li>
                 <li>Nobody has tried it by hand in Safari, with a real screen reader or on a tablet.</li>
               </ul>
               <p><a href="https://github.com/zukumi-app/zukumi/blob/main/docs/known-issues.md">All known issues</a></p>

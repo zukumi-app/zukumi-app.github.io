@@ -1,4 +1,4 @@
-// A small vote in three steps: the brief, the vote against the clock and the ranking.
+// A small vote in three steps: the instructions, the vote against the clock and the ranking.
 import { timeOf } from './time.js';
 
 const session = document.querySelector('.session');
