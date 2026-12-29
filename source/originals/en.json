@@ -7,13 +7,13 @@
   "responsible": "Responsible for this website",
   "contactTitle": "Contact",
   "privacyPath": "privacy",
-  "privacyUs": "We set no cookies and count no visitors. This text is about this website, not about the application Zukumi.",
-  "privacyLanguage": "The start page looks at the language settings of your browser to choose the language it is shown in. If you switch the language yourself, your browser remembers your choice. It stays on your device until you clear the data of this website in your browser.",
+  "privacyUs": "We set no cookies and do not count visitors. This notice covers this website, not the Zukumi application.",
+  "privacyLanguage": "The start page chooses its language from the language settings of your browser. If you choose a language yourself, your browser saves your choice on your device. It stays there until you clear this website’s data in your browser.",
   "hostingTitle": "Hosting by GitHub",
-  "hosting": "This website is on GitHub Pages, a service of GitHub. When you open a page, GitHub stores your IP address for security purposes, even if you have no account there.",
-  "hostingMore": "What else GitHub does with data is in the {statement}. It also applies when you follow a link to GitHub.",
-  "statement": "privacy statement of GitHub",
+  "hosting": "This website is hosted on GitHub Pages, a service of GitHub. When you open a page, GitHub stores your IP address for security purposes, even if you do not have a GitHub account.",
+  "hostingMore": "For everything else GitHub does with data, see the {statement}. It also applies when you follow a link to GitHub.",
+  "statement": "GitHub privacy statement",
   "rightsTitle": "Your rights",
-  "rights": "You can ask for access to your data, for their correction, deletion or restriction, and object to their use. You can also complain to a data protection authority.",
-  "rightsContact": "Who is responsible is in the {legal}."
+  "rights": "You can ask for access to your data and have it corrected or deleted. You can also ask for its use to be restricted, or object to it. If you want to complain, you can contact a data protection authority.",
+  "rightsContact": "The {legal} says who is responsible for this website and how to contact us."
 }
