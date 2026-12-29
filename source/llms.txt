@@ -42,4 +42,4 @@ What is missing:
 ## Website
 
 - [Start page]({{site}}): demos to try out, in {{languages}} languages, for example [German]({{site}}de/) and [Japanese]({{site}}ja/)
-- [Privacy]({{site}}privacy/): what happens to data on the website, also in [German]({{site}}de/datenschutz/) and [Japanese]({{site}}ja/privacy/)
+- [Privacy]({{site}}privacy/): what happens to data on the website, also in [German]({{site}}de/datenschutz/)

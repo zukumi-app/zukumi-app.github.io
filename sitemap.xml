@@ -784,21 +784,12 @@
     <loc>https://zukumi.app/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zukumi.app/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://zukumi.app/de/datenschutz/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://zukumi.app/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zukumi.app/privacy/"/>
   </url>
   <url>
     <loc>https://zukumi.app/de/datenschutz/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zukumi.app/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://zukumi.app/de/datenschutz/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://zukumi.app/ja/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://zukumi.app/privacy/"/>
-  </url>
-  <url>
-    <loc>https://zukumi.app/ja/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://zukumi.app/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://zukumi.app/de/datenschutz/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://zukumi.app/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zukumi.app/privacy/"/>
   </url>
 </urlset>
