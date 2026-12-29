@@ -30,13 +30,6 @@ function fill(template, values) {
   });
 }
 
-/** Gives every sentence of a heading its own element, so that a line can end between them. */
-const sentences = (html) =>
-  html.replace(/<h2>([^<]+)<\/h2>/g, (whole, text) => {
-    const parts = text.split(/(?<=[.:?؟।]) |(?<=[。？：])(?=.)/);
-    return parts.length === 1 ? whole : `<h2>${parts.map((each) => `<span>${each}</span>`).join(' ')}</h2>`;
-  });
-
 /** Keeps the last two words and numbers with their unit together, so that nothing stands alone on a line. */
 const keepTogether = (html) =>
   html.replace(/(<(p|li|dd|h2|h3|figcaption)\b[^>]*>)([^<]+)(?=<\/\2>)/g, (_, tag, _name, text) => {
@@ -211,7 +204,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
       switch: choiceOf(
         offered.map((other) => {
             const current = other.code === code ? ' aria-current="page"' : '';
-            return `          <li><a href="${to(page, other)}" lang="${other.code}" dir="${other.dir}" hreflang="${other.code}"${current}>${other.name}</a></li>`;
+            return `          <li><a href="${to(page, other)}" hreflang="${other.code}"${current}><span lang="${other.code}" dir="${other.dir}">${other.name}</span></a></li>`;
           }),
         language,
       ),
@@ -230,7 +223,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
     values.meta = fill(meta, values);
     values.content = fill(read(`${page}.html`), values);
     if (path !== '') mkdirSync(new URL(`../${path}`, import.meta.url), { recursive: true });
-    const html = keepTogether(sentences(fill(read('page.html'), values).replace(/\n\n(?=    <)/g, '\n')));
+    const html = keepTogether(fill(read('page.html'), values).replace(/\n\n(?=    <)/g, '\n'));
     write(`${path}index.html`, html);
     written.set(path, html);
   }
