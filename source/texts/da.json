@@ -341,7 +341,7 @@
   "joinIssues": "Meld en fejl, eller foreslå noget",
   "joinCode": "Sæt projektet op, og ret i koden",
   "joinSecurity": "Indberet en sårbarhed fortroligt",
-  "name": "fra japansk: zu (tegning) + kumi (gruppe)",
+  "name": "fra japansk: {zu} zu (tegning) + {kumi} kumi (gruppe)",
   "writtenByAi": "Teksterne og billederne på dette website er lavet med AI, og det er oversættelsen også.",
   "translated": "En maskine har oversat denne side, og ingen med dansk som modersmål har læst den endnu. Selve Zukumi findes på elleve sprog, og heller ikke de tekster er endnu læst af nogen med sproget som modersmål.",
   "licence": "Zukumi er udgivet under licensen {apache}.",

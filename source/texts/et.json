@@ -341,7 +341,7 @@
   "joinIssues": "Teata probleemist või paku midagi välja",
   "joinCode": "Sea projekt üles ja muuda koodi",
   "joinSecurity": "Teata turvanõrkusest privaatselt",
-  "name": "jaapani keelest: zu (joonistus) + kumi (rühm)",
+  "name": "jaapani keelest: {zu} zu (joonistus) + {kumi} kumi (rühm)",
   "writtenByAi": "Selle veebisaidi tekstid ja pildid on loodud tehisintellektiga, tõlge samuti.",
   "translated": "Selle lehe on tõlkinud masin ja ükski eesti emakeelega inimene ei ole seda veel lugenud. Zukumi ise on olemas üheteistkümnes keeles ja ka neid tekste ei ole veel lugenud ükski inimene, kelle emakeel see on.",
   "licence": "Zukumi litsents on {apache}.",

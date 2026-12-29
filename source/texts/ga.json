@@ -350,7 +350,7 @@
   "joinIssues": "Tuairiscigh fadhb nó mol rud éigin",
   "joinCode": "Socraigh an tionscadal agus athraigh an cód",
   "joinSecurity": "Tuairiscigh leochaileacht go príobháideach",
-  "name": "ón tSeapáinis: zu (líníocht) + kumi (grúpa)",
+  "name": "ón tSeapáinis: {zu} zu (líníocht) + {kumi} kumi (grúpa)",
   "writtenByAi": "Rinneadh téacsanna agus pictiúir an tsuímh seo le hintleacht shaorga, agus an t-aistriúchán freisin.",
   "translated": "Meaisín a d’aistrigh an leathanach seo, agus níor léigh aon chainteoir dúchais fós é. Tá Zukumi féin ar fáil in aon teanga dhéag, agus níor léigh aon chainteoir dúchais na téacsanna sin fós ach oiread.",
   "licence": "Tá Zukumi ceadúnaithe faoi {apache}.",

@@ -344,7 +344,7 @@
   "joinIssues": "Zgłoś problem lub zaproponuj coś",
   "joinCode": "Skonfiguruj projekt i zmieniaj kod",
   "joinSecurity": "Zgłoś poufnie lukę w zabezpieczeniach",
-  "name": "z japońskiego: zu (rysunek) + kumi (grupa)",
+  "name": "z japońskiego: {zu} zu (rysunek) + {kumi} kumi (grupa)",
   "writtenByAi": "Teksty i obrazy na tej stronie powstały z użyciem AI, tłumaczenie też.",
   "translated": "Tę stronę przetłumaczyła maszyna i nie przeczytał jej jeszcze nikt, dla kogo polski jest językiem ojczystym. Samo Zukumi jest dostępne w jedenastu językach i tych tekstów też nie przeczytał jeszcze nikt, dla kogo dany język jest ojczysty.",
   "licence": "Zukumi jest udostępniane na licencji {apache}.",

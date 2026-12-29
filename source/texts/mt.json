@@ -344,7 +344,7 @@
   "joinIssues": "Irrapporta problema jew issuġġerixxi xi ħaġa",
   "joinCode": "Ħejji l-proġett u ibdel il-kodiċi",
   "joinSecurity": "Irrapporta vulnerabbiltà b’mod kunfidenzjali",
-  "name": "mill-Ġappuniż: zu (tpinġija) + kumi (grupp)",
+  "name": "mill-Ġappuniż: {zu} zu (tpinġija) + {kumi} kumi (grupp)",
   "writtenByAi": "It-testi u l-istampi ta’ dan is-sit web saru bl-IA, u anke t-traduzzjoni.",
   "translated": "Din il-paġna ġiet tradotta minn magna, u għadu ma qraha ħadd li l-Malti huwa l-ewwel lingwa tiegħu. Zukumi nnifsu jitkellem ħdax-il lingwa, u lanqas dawk it-testi għadu ma qrahom ħadd li l-lingwa hija l-ewwel lingwa tiegħu.",
   "licence": "Zukumi huwa ppubblikat taħt il-liċenzja {apache}.",

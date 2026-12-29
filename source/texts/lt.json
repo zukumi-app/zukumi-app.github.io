@@ -344,7 +344,7 @@
   "joinIssues": "Pranešti apie problemą arba ką nors pasiūlyti",
   "joinCode": "Pasiruošti projektą ir keisti kodą",
   "joinSecurity": "Konfidencialiai pranešti apie saugumo spragą",
-  "name": "iš japonų kalbos: zu (piešinys) + kumi (grupė)",
+  "name": "iš japonų kalbos: {zu} zu (piešinys) + {kumi} kumi (grupė)",
   "writtenByAi": "Šios svetainės tekstai ir paveikslėliai sukurti naudojant DI, vertimas taip pat.",
   "translated": "Šį puslapį išvertė mašina, ir jo dar neskaitė nė vienas žmogus, kurio gimtoji kalba yra lietuvių. Pati programa Zukumi veikia vienuolika kalbų, ir šių tekstų taip pat dar neskaitė nė vienas žmogus, kuriam ta kalba gimtoji.",
   "licence": "Zukumi licencija: {apache}.",

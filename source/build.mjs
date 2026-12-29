@@ -93,6 +93,8 @@ const spelled = (text) =>
     .join('')
     .replace(/&#(?:46|64);/g, '<!-- -->$&<!-- -->');
 
+/** A Japanese sign in front of its reading, which stays on the same line. */
+const japanese = (sign) => `<span lang="ja">${sign}</span>\u00a0`;
 const link = (href, text) => `<a href="${href}">${text}</a>`;
 const hashOf = (text) => `sha256-${createHash('sha256').update(text).digest('base64')}`;
 
@@ -208,6 +210,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
           }),
         language,
       ),
+      name: values.name.replace('{zu} ', japanese('図')).replace('{kumi} ', japanese('組')),
       free: values.free.replace('{licence}', licence),
       licence: values.licence.replace('{apache}', link(`${repository}/blob/main/LICENSE`, licence)),
       typeface: values.typeface.replace('{ofl}', link(`${up}fonts/OFL.txt`, 'SIL Open Font License 1.1')),

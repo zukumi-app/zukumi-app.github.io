@@ -344,7 +344,7 @@
   "joinIssues": "Nahlásit problém nebo něco navrhnout",
   "joinCode": "Zprovoznit projekt a upravit kód",
   "joinSecurity": "Soukromě nahlásit zranitelnost",
-  "name": "z japonštiny: zu (kresba) + kumi (skupina)",
+  "name": "z japonštiny: {zu} zu (kresba) + {kumi} kumi (skupina)",
   "writtenByAi": "Texty a obrázky na tomto webu vznikly pomocí AI, a překlad také.",
   "translated": "Tuto stránku přeložil stroj a zatím ji nečetl žádný rodilý mluvčí. Samotné Zukumi mluví jedenácti jazyky a ani tyto texty zatím nečetl žádný rodilý mluvčí.",
   "licence": "Na Zukumi se vztahuje licence {apache}.",

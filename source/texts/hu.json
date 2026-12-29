@@ -341,7 +341,7 @@
   "joinIssues": "Hiba bejelentése vagy javaslat küldése",
   "joinCode": "A projekt beállítása és a kód módosítása",
   "joinSecurity": "Biztonsági rés bizalmas bejelentése",
-  "name": "a japánból: zu (rajz) + kumi (csoport)",
+  "name": "a japánból: {zu} zu (rajz) + {kumi} kumi (csoport)",
   "writtenByAi": "A webhely szövegei és képei MI-vel készültek, ahogy a fordítás is.",
   "translated": "Ezt az oldalt gép fordította, és magyar anyanyelvű még nem olvasta. Maga a Zukumi tizenegy nyelven érhető el, és ezeket a szövegeket sem olvasta még anyanyelvi beszélő.",
   "licence": "A Zukumi licence: {apache}.",

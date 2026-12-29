@@ -341,7 +341,7 @@
   "joinIssues": "Een probleem melden of iets voorstellen",
   "joinCode": "Het project opzetten en de code aanpassen",
   "joinSecurity": "Een kwetsbaarheid vertrouwelijk melden",
-  "name": "uit het Japans: zu (tekening) + kumi (groep)",
+  "name": "uit het Japans: {zu} zu (tekening) + {kumi} kumi (groep)",
   "writtenByAi": "De teksten en afbeeldingen op deze website zijn met AI gemaakt, en de vertaling ook.",
   "translated": "Deze pagina is door een machine vertaald en nog door geen enkele moedertaalspreker gelezen. Zukumi zelf is er in elf talen, en ook die teksten zijn nog door geen enkele moedertaalspreker gelezen.",
   "licence": "Zukumi valt onder de licentie {apache}.",

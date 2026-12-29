@@ -341,7 +341,7 @@
   "joinIssues": "Ilmoita ongelmasta tai ehdota jotain",
   "joinCode": "Asenna projekti ja muokkaa koodia",
   "joinSecurity": "Ilmoita haavoittuvuudesta luottamuksellisesti",
-  "name": "japanista: zu (piirros) + kumi (ryhmä)",
+  "name": "japanista: {zu} zu (piirros) + {kumi} kumi (ryhmä)",
   "writtenByAi": "Tämän sivuston tekstit ja kuvat on tehty tekoälyllä, samoin käännös.",
   "translated": "Tämän sivun on kääntänyt kone, eikä kukaan suomea äidinkielenään puhuva ole vielä lukenut sitä. Itse Zukumi on saatavilla yhdellätoista kielellä, eikä niitäkään tekstejä ole vielä lukenut kukaan, joka puhuu kieltä äidinkielenään.",
   "licence": "Zukumin lisenssi on {apache}.",

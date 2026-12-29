@@ -347,7 +347,7 @@
   "joinIssues": "Prijavite težavo ali podajte predlog",
   "joinCode": "Pripravite projekt in spreminjajte kodo",
   "joinSecurity": "Zaupno prijavite ranljivost",
-  "name": "iz japonščine: zu (risba) + kumi (skupina)",
+  "name": "iz japonščine: {zu} zu (risba) + {kumi} kumi (skupina)",
   "writtenByAi": "Besedila in slike na tem spletnem mestu so nastali z umetno inteligenco, prav tako prevod.",
   "translated": "To stran je prevedel stroj, prebral pa je še ni nihče, ki mu je slovenščina materni jezik. Sam Zukumi je na voljo v enajstih jezikih in tudi teh besedil še ni prebral nihče, ki mu je posamezni jezik materni.",
   "licence": "Zukumi je na voljo pod licenco {apache}.",
