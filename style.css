@@ -744,11 +744,6 @@ h3 {
   min-width: 0;
 }
 
-/* Each sentence of a heading starts on its own line if they do not all fit on one. */
-h2 span {
-  display: inline-block;
-}
-
 .lead p,
 .lead li,
 .lead dd {
