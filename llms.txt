@@ -42,4 +42,4 @@ What is missing:
 ## Website
 
 - [Start page](https://zukumi.app/): demos to try out, in 26 languages, for example [German](https://zukumi.app/de/) and [Japanese](https://zukumi.app/ja/)
-- [Privacy](https://zukumi.app/privacy/): what happens to data on the website, also in [German](https://zukumi.app/de/datenschutz/) and [Japanese](https://zukumi.app/ja/privacy/)
+- [Privacy](https://zukumi.app/privacy/): what happens to data on the website, also in [German](https://zukumi.app/de/datenschutz/)
