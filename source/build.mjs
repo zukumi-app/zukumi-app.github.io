@@ -5,7 +5,7 @@
 // The legal notice comes from imprint-source.txt in a folder above: name and address, last the e-mail address.
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { check, countable, lettersOf, rulesOf } from './check.mjs';
+import { check, checkSearch, countable, lettersOf, rulesOf } from './check.mjs';
 import { scene } from './scene.mjs';
 
 /** Links for search engines and previews have to be absolute, all others are relative. */
@@ -17,6 +17,8 @@ const licence = 'Apache-2.0';
 const statement =
   'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
 const source = 'en';
+/** The languages of the application, not those of this website. */
+const spoken = ['ar', 'de', 'en', 'es', 'fr', 'hi', 'it', 'ja', 'pt', 'ru', 'zh-Hans'];
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 const write = (path, content) => writeFileSync(new URL(`../${path}`, import.meta.url), content);
@@ -144,15 +146,42 @@ const scripts = {
   legal: '    <script src="{{up}}mail.js" defer></script>',
 };
 const pathOf = (page, { path, original }) => path + pages[page].folder(original);
+const isListed = ({ meta }) => !meta.includes('noindex');
+/** The same page in every language, as pages and the sitemap name it. */
+const alternatesOf = (page) =>
+  [...pages[page].offered, { ...first, code: 'x-default' }].map(
+    (language) => `rel="alternate" hreflang="${language.code}" href="${site}${pathOf(page, language)}"`,
+  );
+
+/** What the start page says, in the form that search engines read. Browsers do not run it, so it needs no exception in the policy. */
+const factsOf = ({ path, texts }) =>
+  JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebSite', '@id': `${site}#website`, url: site, name: 'Zukumi', inLanguage: languages.map(({ code }) => code) },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': `${site}#software`,
+        name: 'Zukumi',
+        alternateName: 'ズクミ',
+        url: site + path,
+        description: texts.description,
+        applicationCategory: 'BusinessApplication',
+        softwareVersion: version,
+        license: `${repository}/blob/main/LICENSE`,
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+        inLanguage: spoken,
+        featureList: ['togetherTitle', 'hiddenTitle', 'offlineTitle', 'workshopTitle', 'lawTitle', 'freeTitle'].map((key) => texts[key]),
+        image: `${site}img/social-preview.png`,
+        sameAs: repository,
+      },
+    ],
+  });
 const written = new Map();
 
 for (const [page, { meta, offered }] of Object.entries(pages)) {
-  const alternates = [...offered, { ...first, code: 'x-default' }]
-    .map(
-      (language) =>
-        `    <link rel="alternate" hreflang="${language.code}" href="${site}${pathOf(page, language)}">`,
-    )
-    .join('\n');
+  const alternates = alternatesOf(page).map((attributes) => `    <link ${attributes}>`).join('\n');
 
   for (const language of offered) {
     const { code, dir, letters, texts, original } = language;
@@ -183,6 +212,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
       repository,
       alternates,
       address: site + path,
+      facts: page === 'home' ? factsOf(language) : '',
       home: to('home'),
       legalHref: to('legal', legalLanguage),
       privacyHref: to('privacy', legalLanguage),
@@ -231,6 +261,23 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
     written.set(path, html);
   }
 }
+
+const entries = Object.entries(pages)
+  .filter(([, page]) => isListed(page))
+  .flatMap(([page, { offered }]) => {
+    const alternates = alternatesOf(page).map((attributes) => `    <xhtml:link ${attributes}/>`).join('\n');
+    return offered.map((language) => `  <url>\n    <loc>${site}${pathOf(page, language)}</loc>\n${alternates}\n  </url>`);
+  });
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${entries.join('\n')}
+</urlset>
+`;
+const unfindable = checkSearch(written, sitemap);
+if (unfindable.length > 0) throw new Error(`Search engines would misunderstand the pages:\n${unfindable.join('\n')}`);
+write('sitemap.xml', sitemap);
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
+write('llms.txt', fill(read('llms.txt'), { site, repository, version, licence }));
 
 /** Every link inside of the website has to lead to a page and a place that exist. */
 for (const [path, html] of written) {
