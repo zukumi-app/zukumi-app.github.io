@@ -204,7 +204,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
       switch: choiceOf(
         offered.map((other) => {
             const current = other.code === code ? ' aria-current="page"' : '';
-            return `          <li><a href="${to(page, other)}" lang="${other.code}" dir="${other.dir}" hreflang="${other.code}"${current}>${other.name}</a></li>`;
+            return `          <li><a href="${to(page, other)}" hreflang="${other.code}"${current}><span lang="${other.code}" dir="${other.dir}">${other.name}</span></a></li>`;
           }),
         language,
       ),
