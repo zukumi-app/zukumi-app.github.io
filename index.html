@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self' 'sha256-XqBqLdGf/hLfR2WoFsCQZZiQGTA2F2Ev5EEbAHU41BQ='">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self' 'sha256-pLwbnX1um+Tqwft/crUP+XZuVJTFGDf8LMm2fI4aKeo='">
     <script>(() => {
   // An address with an anchor was chosen on purpose, the switch to this language has one as well.
   if (location.hash) return;
-  const paths = {"en":"","cs":"cs/","da":"da/","de":"de/","et":"et/","es":"es/","fr":"fr/","ga":"ga/","hr":"hr/","it":"it/","lt":"lt/","hu":"hu/","mt":"mt/","nl":"nl/","pl":"pl/","pt":"pt/","ro":"ro/","sk":"sk/","sl":"sl/","fi":"fi/","sv":"sv/","el":"el/","bg":"bg/","ar":"ar/","zh-hans":"zh-hans/"};
+  const paths = {"en":"","cs":"cs/","da":"da/","de":"de/","et":"et/","es":"es/","fr":"fr/","ga":"ga/","hr":"hr/","it":"it/","lt":"lt/","hu":"hu/","mt":"mt/","nl":"nl/","pl":"pl/","pt":"pt/","ro":"ro/","sk":"sk/","sl":"sl/","fi":"fi/","sv":"sv/","el":"el/","bg":"bg/","ar":"ar/","ja":"ja/","zh-hans":"zh-hans/"};
   const wanted = [...navigator.languages];
   try {
     wanted.unshift(localStorage.getItem('zukumi-language') ?? '');
@@ -52,6 +52,7 @@
     <link rel="alternate" hreflang="el" href="https://zukumi.app/el/">
     <link rel="alternate" hreflang="bg" href="https://zukumi.app/bg/">
     <link rel="alternate" hreflang="ar" href="https://zukumi.app/ar/">
+    <link rel="alternate" hreflang="ja" href="https://zukumi.app/ja/">
     <link rel="alternate" hreflang="zh-Hans" href="https://zukumi.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://zukumi.app/">
     <link rel="stylesheet" href="scene.css">
@@ -66,7 +67,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A petrol board with sticky notes and the pointers of three people, next to the logo and the words: An online whiteboard for teams. Free and open source. You decide where your data is kept.">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/","description":"Zukumi is a free, open-source online whiteboard for workshops and retrospectives. Your team writes on one board at once, and you host it yourself.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Everybody writes at the same time, even in the same sentence","Write hidden, reveal together","Keep writing, even without a connection","Run workshops with a timer and votes","Your data stays with you, and you can work without a mouse","Free and independent of any vendor"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zukumi.app/#website","url":"https://zukumi.app/","name":"Zukumi","inLanguage":["en","cs","da","de","et","es","fr","ga","hr","it","lt","hu","mt","nl","pl","pt","ro","sk","sl","fi","sv","el","bg","ar","ja","zh-Hans"]},{"@type":"SoftwareApplication","@id":"https://zukumi.app/#software","name":"Zukumi","alternateName":"ズクミ","url":"https://zukumi.app/","description":"Zukumi is a free, open-source online whiteboard for workshops and retrospectives. Your team writes on one board at once, and you host it yourself.","applicationCategory":"BusinessApplication","softwareVersion":"0.2.0","license":"https://github.com/zukumi-app/zukumi/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["ar","de","en","es","fr","hi","it","ja","pt","ru","zh-Hans"],"featureList":["Everybody writes at the same time, even in the same sentence","Write hidden, reveal together","Keep writing, even without a connection","Run workshops with a timer and votes","Your data stays with you, and you can work without a mouse","Free and independent of any vendor"],"image":"https://zukumi.app/img/social-preview.png","sameAs":"https://github.com/zukumi-app/zukumi"}]}</script>
     <meta name="theme-color" content="#efece4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1719" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
@@ -135,6 +136,7 @@
           <li><a href="el/" hreflang="el"><span lang="el" dir="ltr">Ελληνικά</span></a></li>
           <li><a href="bg/" hreflang="bg"><span lang="bg" dir="ltr">Български</span></a></li>
           <li><a href="ar/" hreflang="ar"><span lang="ar" dir="rtl">العربية</span></a></li>
+          <li><a href="ja/" hreflang="ja"><span lang="ja" dir="ltr">日本語</span></a></li>
           <li><a href="zh-hans/" hreflang="zh-Hans"><span lang="zh-Hans" dir="ltr">简体中文</span></a></li>
         </ul>
         </div>
