@@ -12,7 +12,7 @@ import { scene } from './scene.mjs';
 const site = 'https://zukumi.app/';
 const repository = 'https://github.com/zukumi-app/zukumi';
 /** The released version. No other place names it. */
-const version = '0.2.0';
+const version = '0.3.0';
 const licence = 'Apache-2.0';
 const statement =
   'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
@@ -225,6 +225,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
       status: values.status
         .replace('{version}', version)
         .replace('{missing}', link('#missing', values.statusMissing)),
+      newTitle: values.newTitle.replace('{version}', version),
       scene: scenes.get(code).html,
       script: page === 'home' && language === first ? `    <script>${script}</script>` : '',
       scriptRule: `; script-src 'self'${page === 'home' && language === first ? ` '${hashOf(script)}'` : ''}`,

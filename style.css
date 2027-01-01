@@ -2564,15 +2564,11 @@ h3 {
   min-height: calc(12 * var(--u));
 }
 
-.scene .card b {
-  display: flex;
-  align-items: center;
-  gap: calc(2 * var(--u));
+.scene .card .figure {
+  width: calc(15.8 * var(--u));
   margin-inline-start: auto;
-  font-weight: inherit;
+  font-size: 15px;
 }
-
-.scene .card .figure { width: calc(8 * var(--u)); }
 
 .scene .tick {
   width: calc(11 * var(--u));
@@ -2636,18 +2632,19 @@ h3 {
 }
 
 .scene .figure {
-  width: calc(26 * var(--u));
+  width: calc(32 * var(--u));
   fill: var(--person);
+  font-size: 11px;
+  font-weight: 600;
 }
 
-.scene .figure .fold { fill: var(--pine); opacity: 0.2; }
-.scene .figure .face { fill: #e4d8c7; }
+.scene .figure .gap { fill: var(--raised); }
+.scene .figure .disc { fill: var(--sand); }
 
-.scene .figure .eyes {
-  fill: none;
-  stroke: var(--pine);
-  stroke-linecap: round;
-  stroke-width: 2.2;
+.scene .figure text {
+  fill: var(--note-ink);
+  dominant-baseline: central;
+  text-anchor: middle;
 }
 
 .scene .icon {
@@ -2697,16 +2694,16 @@ h3 {
 .scene .crowd {
   position: relative;
   display: flex;
-  align-self: end;
   margin-inline: auto calc(-14 * var(--u));
 }
 
-.scene .crowd .figure { margin-inline-start: calc(-5 * var(--u)); }
+.scene .crowd .figure:not(:first-child) { margin-inline-start: calc(-10 * var(--u)); }
 
 .scene .crowd small {
   position: absolute;
-  bottom: calc(6 * var(--u));
-  inset-inline-start: calc(-5 * var(--u));
+  bottom: calc(-6 * var(--u));
+  inset-inline-start: calc(16 * var(--u));
+  translate: -50%;
   padding-inline: calc(4 * var(--u));
   border-radius: calc(8 * var(--u));
   background: var(--raised);
@@ -2734,7 +2731,8 @@ h3 {
   background: var(--raised);
 }
 
-.scene .tools-part { justify-content: center; }
+/* In the middle of the board. Longer names push it away from the zoom. */
+.scene .tools-part { justify-content: end; }
 
 .scene :is(.group, .zoom) {
   border-radius: calc(20 * var(--u));
@@ -2744,6 +2742,8 @@ h3 {
 
 .scene .group {
   display: flex;
+  flex: none;
+  margin-inline: auto;
   align-items: center;
   gap: calc(8 * var(--u));
   height: 100%;
@@ -2751,6 +2751,12 @@ h3 {
 }
 
 .scene .group > .icon { margin-inline: calc(6 * var(--u)); }
+
+.scene .rule {
+  align-self: stretch;
+  margin-block: calc(18 * var(--u));
+  border-inline-start: calc(1 * var(--u)) solid var(--line);
+}
 
 .scene .tool {
   display: grid;
@@ -2779,7 +2785,7 @@ h3 {
 
 .scene .zoom {
   justify-content: space-between;
-  padding-inline: calc(14 * var(--u));
+  padding-inline: calc(20 * var(--u));
   font-size: calc(13 * var(--u));
   font-weight: 500;
 }
@@ -3215,6 +3221,8 @@ ul {
 [dir="rtl"] .scene .strokes {
   transform: scaleX(-1);
 }
+
+[dir="rtl"] .scene .crowd small { translate: 50%; }
 
 @media (min-width: 60rem) {
   [dir="rtl"] .cable {

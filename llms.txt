@@ -2,7 +2,7 @@
 
 > Zukumi is a free, open-source online whiteboard for teams. Several people write on the same board at once. You host it yourself, so you decide where your data is kept.
 
-Zukumi runs in the browser and is made for workshops, retrospectives, planning and everyday teamwork. The current version is 0.2.0, and it is for trying it out. The licence is Apache-2.0, commercial use is allowed too.
+Zukumi runs in the browser and is made for workshops, retrospectives, planning and everyday teamwork. The current version is 0.3.0, and it is for trying it out. The licence is Apache-2.0, commercial use is allowed too.
 
 **Do not use Zukumi with real people or real data yet.** AI agents have checked the security, no human expert has yet.
 
@@ -24,10 +24,9 @@ What it can do:
 What is missing:
 
 - The sign-in has only been tried with Keycloak on a single machine, and nobody has tried the installation on a new server.
-- Zukumi sends no e-mails, not even for invitations.
+- Zukumi sends e-mails only for invitations to a board, and only if the operator has set up a mail server.
 - Nobody has tried it by hand in Safari, with a real screen reader or on a tablet.
 - No native speaker has read the texts yet. AI wrote and translated them.
-- If somebody writes in the same hidden note on two devices, text can get lost.
 - Nobody has certified Zukumi. European law, data protection and accessibility first, is the goal.
 
 ## Documentation
