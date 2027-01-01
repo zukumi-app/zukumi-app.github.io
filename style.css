@@ -2833,6 +2833,41 @@ h3 {
   font-weight: 700;
 }
 
+/* The pictures are light in both schemes, so the line sets them apart. */
+.news img {
+  width: 100%;
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+@media (min-width: 64rem) {
+  .news {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* An odd number: the first one fills a row, with its text beside the picture. */
+  .news div:first-child {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto 1fr;
+  }
+
+  .news div:first-child dd {
+    display: contents;
+  }
+
+  .news div:first-child p {
+    grid-column: 1;
+  }
+
+  .news div:first-child img {
+    grid-area: 1 / 2 / span 2;
+    margin-top: 0;
+  }
+}
+
 .shot {
   margin-top: 1rem;
 }

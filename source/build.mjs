@@ -17,6 +17,8 @@ const licence = 'Apache-2.0';
 const statement =
   'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
 const source = 'en';
+/** The pictures of the application show these languages. All others get the source language. */
+const pictured = ['de', source];
 /** The languages of the application, not those of this website. */
 const spoken = ['ar', 'de', 'en', 'es', 'fr', 'hi', 'it', 'ja', 'pt', 'ru', 'zh-Hans'];
 
@@ -208,6 +210,7 @@ for (const [page, { meta, offered }] of Object.entries(pages)) {
         ? `    <link rel="preload" href="${up}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`
         : '',
       up,
+      pictures: pictured.includes(code) ? code : source,
       site,
       repository,
       alternates,
@@ -280,8 +283,11 @@ write('sitemap.xml', sitemap);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
 write('llms.txt', fill(read('llms.txt'), { site, repository, version, licence, languages: String(languages.length) }));
 
-/** Every link inside of the website has to lead to a page and a place that exist. */
+/** Every link inside of the website has to lead to a page and a place that exist, and every picture has to be there. */
 for (const [path, html] of written) {
+  for (const [, src] of html.matchAll(/<img [^>]*?src="([^"]*)"/g)) {
+    if (!existsSync(new URL(`..${new URL(src, site + path).pathname}`, import.meta.url))) throw new Error(`${path || '/'} shows ${src}, which does not exist`);
+  }
   for (const [, href] of html.matchAll(/<a [^>]*?href="(?!https:|mailto:)([^"]*)"/g)) {
     const { pathname, hash } = new URL(href, site + path);
     const target = written.get(pathname.slice(1));
