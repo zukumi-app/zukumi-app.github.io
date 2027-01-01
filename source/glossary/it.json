@@ -1,5 +1,5 @@
 {
-  "board": "board",
+  "board": "lavagna",
   "note": "nota",
   "sticky note": "nota adesiva",
   "frame": "riquadro",
@@ -25,7 +25,7 @@
   "administrator": "amministratore",
   "workshop": "workshop",
   "flow chart": "diagramma di flusso",
-  "Kanban board": "board Kanban",
+  "Kanban board": "bacheca Kanban",
   "mind map": "mappa mentale",
   "incognito": "in incognito",
   "whiteboard": "lavagna",

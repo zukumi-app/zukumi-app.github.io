@@ -6,16 +6,18 @@ const paths = {
   all: 'M4 7.4V5.2A1.2 1.2 0 0 1 5.2 4h2.2M12.6 4h2.2A1.2 1.2 0 0 1 16 5.2v2.2M16 12.6v2.2a1.2 1.2 0 0 1-1.2 1.2h-2.2M7.4 16H5.2A1.2 1.2 0 0 1 4 14.8M8.2 8.2h3.6v3.6H8.2z',
   comment: 'M12.6 15H9l-3.6 2.4V15a2 2 0 0 1-2-2V6.6a2 2 0 0 1 2-2h9.2a2 2 0 0 1 2 2V13',
   connect: 'M7 13.6a2.2 2.2 0 1 1-.7-.7M6.8 13.2l6.4-6.4M16.5 5a2.2 2.2 0 1 1-1.3-1.2',
-  frames: 'M16.5 8.6V4.7a1.2 1.2 0 0 0-1.2-1.2H8.2A1.2 1.2 0 0 0 7 4.7v4.1A1.2 1.2 0 0 0 8.2 10h5.6M13 13v2.3a1.2 1.2 0 0 1-1.2 1.2H4.7a1.2 1.2 0 0 1-1.2-1.2v-4.1A1.2 1.2 0 0 1 4.7 10',
+  frame: 'M16.5 9V5.2A1.2 1.2 0 0 0 15.3 4H4.7a1.2 1.2 0 0 0-1.2 1.2v9.6A1.2 1.2 0 0 0 4.7 16H13M3.5 7h13',
+  hand: 'M6.5 11V6.2a1.2 1.2 0 0 1 2.4 0V9.5M8.9 9V4.8a1.2 1.2 0 0 1 2.4 0V9M11.3 9V5.7a1.2 1.2 0 0 1 2.4 0v5.7c0 3-1.6 4.9-4.2 4.9-2 0-3-.9-3.9-2.5l-1.7-3a1.1 1.1 0 0 1 1.9-1.1l.7 1.2',
   handle: 'M8 5.5h.01M12 5.5h.01M8 10h.01M12 10h.01M8 14.5h.01M12 14.5h.01',
   help: 'M7.3 7.4a2.7 2.7 0 1 1 3.9 2.7c-.8.4-1.2.9-1.2 1.8M10 14.6v.1',
+  laser: 'M3.8 16.2l6.2-6.2M14.7 7.6a2 2 0 1 0-1.5 1.6M12.8 2.9v1.2M17.1 7.2h-1.2M15.9 4.1l-.9.9',
   list: 'M8 5.5h8M8 10h8M8 14.5h5M4.4 5.5h.01M4.4 10h.01M4.4 14.5h.01',
-  map: 'M13 16H4.7a1.2 1.2 0 0 1-1.2-1.2V5.2A1.2 1.2 0 0 1 4.7 4h10.6a1.2 1.2 0 0 1 1.2 1.2V13M9.4 8.4h4.4v3.8H9.4z',
   minus: 'M4.5 10h11',
   more: 'M5 10h.01M10 10h.01M15 10h.01',
   pen: 'M4 16.2l1-3.8L13.6 3.8a1.6 1.6 0 0 1 2.3 0l.4.4a1.6 1.6 0 0 1 0 2.3L7.8 15M12 5.4l2.8 2.8',
   pointers: 'M4 3.8l2.9 9.8 1.9-4.2 4.2-1.9zM11 13.2h4.4v3H11z',
   redo: 'M15.5 8.2H8.3a4 4 0 0 0 0 8h2.2M12.7 5.2l3 3-3 3',
+  room: 'M10 3.5v2M10 9v2M10 14.5v2M6.8 7l-3 3 3 3M13.2 7l3 3-3 3M3.8 10h3.4M12.8 10h3.4',
   search: 'M13.2 5.7a5 5 0 1 0 .9 4.7M12.8 12.8l3.7 3.7',
   select: 'M5 3.8l3.4 11.8 2.2-4.9 4.9-2.2z',
   shape: 'M16.5 9V6.3A1.3 1.3 0 0 0 15.2 5H4.8a1.3 1.3 0 0 0-1.3 1.3v7.4A1.3 1.3 0 0 0 4.8 15H13',
@@ -27,14 +29,15 @@ const paths = {
 const icon = (name) => `<svg class="icon" viewBox="0 0 20 20"><path d="${paths[name]}"/></svg>`;
 
 const people = {
-  mira: { name: 'Mira Sandhoff', hat: 'M14 13.5a10 10.5 0 0 1 20 0z' },
-  aylin: { name: 'Aylin Torun', hat: 'M14.5 13.5a9.5 9 0 0 1 19 0c-6-4-13-4-19 0zM19.5 4a4.5 3.5 0 0 1 9 0 4.5 3.5 0 0 1-9 0z' },
-  jonas: { name: 'Jonas Perlich', hat: 'M11 12.5h26l-4.5-3L31 3H17l-1.5 6.5z' },
-  lotte: { name: 'Lotte Winkelried', hat: 'M13 12C10 4 34-1 37 9c-7 4-17 4-24 3z' },
+  mira: 'Mira Sandhoff',
+  aylin: 'Aylin Torun',
+  jonas: 'Jonas Perlich',
+  lotte: 'Lotte Winkelried',
 };
-const firstName = (person) => people[person].name.split(' ')[0];
+const firstName = (person) => people[person].split(' ')[0];
+/** A person as a circle with their initials, in a ring of their colour. */
 const figure = (person) =>
-  `<svg class="figure is-${person}" viewBox="4 0 40 54"><path d="M24 20 43 54H5z"/><path class="fold" d="M24 20 43 54H24z"/><circle class="face" cx="24" cy="17" r="9.5"/><path class="eyes" d="M20.8 18h.01M27.2 18h.01"/><path d="${people[person].hat}"/></svg>`;
+  `<svg class="figure is-${person}" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17.5"/><circle class="gap" cx="18" cy="18" r="16"/><circle class="disc" cx="18" cy="18" r="15"/><text x="18" y="18">${people[person].replace(/(\p{L})\S*\s*/gu, '$1')}</text></svg>`;
 
 /** Rough widths of the letters of the typeface, in parts of the font size. */
 function widthOf(letter) {
@@ -129,19 +132,19 @@ export function scene({ code, letters, texts }, escape) {
   const percent = new Intl.NumberFormat(locale, { style: 'percent' }).format(0.66);
 
   const note = (key, person, look, x, y) =>
-    part(`paper ${look}`, [...onBoard(x, y), 132, 132], `${written(t(key), 112, 98, 26)}<small>${people[person].name}</small>`);
+    part(`paper ${look}`, [...onBoard(x, y), 132, 132], `${written(t(key), 112, 98, 26)}<small>${people[person]}</small>`);
   const box = (key, color, place, largest = 12) => words(`box ${color}`, place, t(key), largest, 6);
   const card = (key, look, x, y, foot, person) => {
-    const by = person ? `<b>${figure(person)}${firstName(person)}</b>` : '';
+    const by = person ? figure(person) : '';
     return part(`card ${look}`, [x, y, 138, 73], `${written(t(key), 120, 42, 11)}<small>${foot}${by}</small>`);
   };
   const column = (key, x) => part('column', [x, 399, 153, 207], written(t(key), 137, 16, 11));
   const topic = (key, color, place) => words(`topic ${color}`, place, t(key), 11, 7);
-  const tag = (person, x, y) => part(`tag is-${person}`, [x, y, 120, 20], `<span>${people[person].name}</span>`);
+  const tag = (person, x, y) => part(`tag is-${person}`, [x, y, 120, 20], `<span>${people[person]}</span>`);
   const pointer = (person, x, y) =>
     part(`hand is-${person}`, [x, y, 20, 20], '<svg viewBox="0 0 20 22"><path d="M2 2l15 7-6.5 2.5L7 18z"/></svg>') +
     tag(person, x + 11, y + 17);
-  const tool = (key, picture, kind = 'tool') => `<span class="${kind}">${picture}${written(t(key), 76, 16, 12)}</span>`;
+  const tool = (key, picture, kind = 'tool') => `<span class="${kind}">${picture}${written(t(key), 96, 16, 12)}</span>`;
 
   const table = [
     [t('What'), t('Much'), t('Who')],
@@ -232,19 +235,24 @@ export function scene({ code, letters, texts }, escape) {
       icon('more'),
       `<span class="me">${figure('mira')}</span>`,
     ].join('')),
-    part('tools-part', [0, 816, 1600, 72], `<span class="group">${[
+    part('tools-part', [248, 816, 1104, 72], `<span class="group">${[
       icon('handle'),
       tool('Select', icon('select'), 'tool on'),
+      tool('Hand', icon('hand')),
       tool('Note', '<i></i>'),
       tool('Text', icon('text')),
       tool('Shape', icon('shape')),
       tool('Connector', icon('connect')),
+      tool('Frame', icon('frame')),
       tool('Pen', icon('pen')),
+      tool('Room', icon('room')),
+      tool('Laser', icon('laser')),
       tool('Comment', icon('comment')),
       tool('More', icon('add')),
+      '<span class="rule"></span>',
       ...['undo', 'redo', 'help'].map(icon),
     ].join('')}</span>`),
-    part('zoom', [1316, 840, 272, 48], `${['frames', 'map', 'all', 'minus'].map(icon).join('')}<span>${percent}</span>${icon('add')}`),
+    part('zoom', [1368, 816, 220, 72], `${['all', 'minus'].map(icon).join('')}<span>${percent}</span>${icon('add')}`),
   ];
 
   const styles = [
